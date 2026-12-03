@@ -1,515 +1,233 @@
 <!DOCTYPE html>
-<html lang="ht" translate="no">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#000000">
-<meta name="google" content="notranslate">
-<meta name="description" content="BSS1815 PRO-MAX DMP — Yon sèl platfòm, yon sèl vizyon.">
-<title>BSS1815 PRO-MAX DMP</title>
+<title>Business Formation | MAXIMAX MULTI SERVICES</title>
 <style>
-:root{
---orange:#ff7900;
---apricot:#ffac57;
---panel:#130900;
---border:rgba(255,121,0,.45)
-}
+:root{--o:#ff7900;--a:#ffb366}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-margin:0;
-background:linear-gradient(140deg,#000,#1b0b00,#000);
-color:var(--orange);
-font-family:Arial,Helvetica,sans-serif
-}
+body{margin:0;background:linear-gradient(140deg,#000,#241000,#000);color:var(--a);font:16px Arial,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer}
-header{
-padding:22px;
-border-bottom:2px solid var(--orange);
-text-align:center;
-background:linear-gradient(180deg,#000,#190900,#000)
-}
-header h1{
-margin:8px 0;
-font-size:clamp(32px,6vw,60px)
-}
-header p{font-weight:bold;letter-spacing:2px}
-.main-logo{
-width:min(100%,800px);
-height:auto;
-margin:12px auto 24px;
-padding:0;
-border:2px solid var(--orange);
-border-radius:20px;
-overflow:hidden;
-background:#000;
-box-shadow:0 0 28px rgba(255,121,0,.35)
-}
-.main-logo img{
-display:block;
-width:100%;
-height:auto;
-max-height:none;
-object-fit:contain;
-margin:0;
-padding:0;
-border:0;
-border-radius:0;
-box-shadow:none;
-transform:none
-}
-.logo-box{
-width:min(100%,520px);
-margin:18px auto;
-border:2px solid var(--orange);
-border-radius:18px;
-overflow:hidden;
-background:#000;
-box-shadow:0 0 22px rgba(255,121,0,.30)
-}
-.logo-box img{
-display:block;
-width:100%;
-height:auto;
-object-fit:contain
-}
-.logo-box-circle{
-width:min(100%,520px);
-margin:18px auto;
-border:2px solid var(--orange);
-border-radius:50%;
-overflow:hidden;
-background:#000;
-box-shadow:0 0 28px rgba(255,121,0,.45)
-}
-.logo-box-circle img{
-display:block;
-width:100%;
-height:auto;
-object-fit:contain
-}
-.card-logo{
-width:100%;
-height:auto;
-border:2px solid var(--orange);
-border-radius:12px;
-margin-bottom:12px;
-display:block;
-background:#000;
-object-fit:contain
-}
-nav{
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-gap:9px;
-padding:16px
-}
-nav a,.btn,button{
-display:inline-block;
-padding:12px 18px;
-border:1px solid var(--orange);
-border-radius:10px;
-background:#100700;
-color:var(--orange);
-font-weight:bold
-}
-nav a:hover,.btn:hover,button:hover{
-background:var(--orange);
-color:#000
-}
-main{max-width:1250px;margin:auto;padding:20px}
-section{
-padding:45px 16px;
-border-bottom:1px solid var(--border)
-}
-h2{
-text-align:center;
-font-size:clamp(25px,4vw,40px)
-}
-.intro{
-max-width:800px;
-margin:12px auto 26px;
-text-align:center;
-line-height:1.7
-}
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:18px
-}
-.card{
-background:linear-gradient(140deg,#241000,#050505);
-padding:24px;
-border:1px solid var(--border);
-border-radius:17px
-}
+h1,h2,h3{color:var(--o);line-height:1.2}
+h1{font-size:clamp(28px,5vw,48px)}
+header,footer{text-align:center;background:#000;padding:22px;border-bottom:2px solid var(--o)}
+header img{width:110px;height:auto;border-radius:16px;border:2px solid var(--o)}
+nav,.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:15px 0}
+button,.btn{display:inline-block;background:#160800;color:var(--o);border:1px solid var(--o);border-radius:10px;padding:12px 18px;font:bold 15px Arial;cursor:pointer}
+button:hover,.btn:hover,button.active{background:var(--o);color:#000}
+main{max-width:1180px;margin:auto;padding:20px}
+section{padding:26px 0;border-bottom:1px solid #643000}
+.hero{text-align:center;padding:45px 18px;background:radial-gradient(ellipse,#371500,#000 75%);border:1px solid var(--o);border-radius:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:16px}
+.card,form,.panel{background:linear-gradient(135deg,#241000,#000);border:1px solid #a64d00;border-radius:15px;padding:20px}
 .card h3{margin-top:0}
-.card p{line-height:1.7;color:var(--apricot)}
-.card .btn{margin-top:15px}
-.hero{text-align:center;padding:55px 18px}
-.hero video{
-display:block;
-width:min(100%,680px);
-margin:20px auto;
-border:2px solid var(--orange);
-border-radius:22px
-}
-.hero h2{font-size:clamp(24px,5vw,44px)}
-.center{text-align:center}
-.actions{
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:12px;
-margin-top:22px
-}
-.radio-panel{
-border:2px solid var(--orange);
-border-radius:20px;
-overflow:hidden;
-background:#000
-}
-.radio-panel-header{
-padding:25px;
-text-align:center;
-background:linear-gradient(130deg,#281000,#000)
-}
-.radio-panel-header h3{font-size:30px}
-.radio-frame{
-width:100%;
-min-height:600px;
-height:850px;
-border:0;
-display:block;
-background:#000
-}
-.avatar-video{
-width:min(100%,700px);
-display:block;
-margin:15px auto;
-border:2px solid var(--orange);
-border-radius:18px;
-background:#000
-}
-.slideshow{
-max-width:1000px;
-margin:auto;
-text-align:center
-}
-.slideshow img{
-display:block;
-max-width:100%;
-max-height:600px;
-margin:auto;
-object-fit:contain;
-border:2px solid var(--orange);
-border-radius:15px
-}
-.lang-switch{
-display:flex;
-justify-content:center;
-gap:10px;
-margin:15px
-}
-.contact-grid{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:18px;
-margin:28px auto 40px
-}
-.contact-card{
-min-width:0;
-padding:25px 18px;
-background:linear-gradient(145deg,#190900,#000);
-border:2px solid var(--orange);
-border-radius:18px;
-text-align:center;
-box-shadow:0 0 18px rgba(255,121,0,.18)
-}
-.contact-card h3{
-margin:0 0 20px;
-font-size:24px;
-color:var(--apricot)
-}
-.contact-card p{margin:13px 0;line-height:1.5}
-.contact-card a{
-color:var(--apricot);
-font-weight:bold;
-overflow-wrap:anywhere
-}
-.contact-line{
-display:flex;
-align-items:center;
-justify-content:center;
-gap:10px
-}
-.socials{
-display:grid;
-grid-template-columns:repeat(5,minmax(0,1fr));
-gap:14px;
-margin-top:25px
-}
-.socials a{
---social-color:var(--orange);
-display:flex;
-align-items:center;
-justify-content:center;
-gap:10px;
-min-height:68px;
-min-width:0;
-padding:12px 10px;
-border:2px solid var(--social-color);
-border-radius:14px;
-background:linear-gradient(145deg,#190900,#000);
-color:var(--social-color);
-font-size:15px;
-font-weight:bold;
-text-align:center;
-transition:transform .2s,box-shadow .2s
-}
-.socials a:hover{
-transform:translateY(-3px);
-box-shadow:0 0 22px var(--social-color)
-}
-.socials img{
-display:block;
-width:29px;
-height:29px;
-object-fit:contain;
-flex-shrink:0
-}
-.socials span{overflow-wrap:anywhere}
-.facebook{--social-color:#1877f2!important}
-.whatsapp{--social-color:#25d366!important}
-.tiktok{--social-color:#fe2c55!important}
-.instagram{--social-color:#e4405f!important}
-.telegram{--social-color:#26a5e4!important}
-.youtube{--social-color:#ff0033!important}
-. 【entity-spotify¦canonical_name=Spotify】{--social-color:#1ed760!important}
-.twitter{--social-color:#aaa!important}
-.truth{--social-color:#7866ff!important}
-.linkedin{--social-color:#0a66c2!important}
-footer{
-padding:35px 18px;
-background:#000;
-border-top:2px solid var(--orange);
-text-align:center;
-line-height:1.8
-}
-@media(max-width:900px){
-.socials{grid-template-columns:repeat(3,minmax(0,1fr))}
-.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:650px){
-main{padding:8px}
-section{padding:30px 10px}
-.radio-frame{height:650px}
-.contact-grid{grid-template-columns:1fr}
-.socials{grid-template-columns:repeat(2,minmax(0,1fr))}
-.socials a{font-size:13px;min-height:60px;gap:7px}
-.socials img{width:25px;height:25px}
-}
+.card button{width:100%}
+label{display:block;margin:10px 0}
+input:not([type=checkbox]),select{display:block;width:100%;padding:12px;background:#000;color:var(--a);border:1px solid var(--o);border-radius:8px;font:inherit}
+input[type=checkbox]{accent-color:var(--o)}
+small{display:block;color:var(--a)}
+footer{border-top:2px solid var(--o);border-bottom:0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--a);outline-offset:3px}
 </style>
 </head>
 <body>
-<!-- BSS1815 PRO-MAX DMP — HEADER -->
-<header id="home">
-<!-- HEADER — LOGO RANPLASE — SE LI MENM POU METE — VRE NON: briyant-soley-signo-1815.png -->
-<div class="main-logo">
-<img
-id="bssMainLogo"
-src="./briyant-soley-signo-1815.png"
-alt="BRIYANT SOLÈY SIGNO 1815"
-width="800"
-loading="eager"
-decoding="async"
-fetchpriority="high">
-</div>
-<h1>BSS1815 PRO-MAX DMP</h1>
-<p>DEVAN DEVAN NÈT™</p>
-<p>BATI POU JODI A • PARE POU DEMEN</p>
-<div class="lang-switch">
-<button type="button" onclick="setLang('fr')">FRA</button>
-<button type="button" onclick="setLang('en')">ENG</button>
-<button type="button" onclick="setLang('ht')">KRE</button>
+<header>
+<img src="/maximax-multi-services.png" alt="MAXIMAX MULTI SERVICES">
+<h2>MAXIMAX MULTI SERVICES</h2>
+<div class="actions" aria-label="Language">
+<button type="button" data-lang="en">ENG</button>
+<button type="button" data-lang="es">ESP</button>
+<button type="button" data-lang="ht">KRE</button>
 </div>
 <nav>
-<a href="#home">AKÈY</a>
-<a href="#customer-service">CUSTOMER SERVICE</a>
-<a href="./ai-center.html">AI CENTER</a>
-<a href="#ecosystem">EKOSISTÈM</a>
-<a href="#modules">MODIL</a>
-<a href="#community">COMMUNITY</a>
-<a href="#promaxfm">PRO-MAX FM</a>
-<a href="#maximax">MAXIMAX</a>
-<a href="#academy">ACADÉMIE</a>
-<a href="#beat-lab">BEAT LAB</a>
-<a href="#leogane-info">LÉOGÂNE INFO</a>
-<a href="#ddn">DDN</a>
-<a href="#contact">KONTAK</a>
+<a class="btn" href="../index.html" data-t="Home|Inicio|Akèy"></a>
+<a class="btn" href="#services" data-t="Services|Servicios|Sèvis"></a>
+<a class="btn" href="#request" data-t="Contact|Contacto|Kontak"></a>
+<a class="btn" href="/ai-center.html">AI CENTER</a>
 </nav>
 </header>
 <main>
-<!-- FOTO #4 — LOGO ECOSYSTEM — VRE NON: ecosystem.png -->
-<section id="logo-5-ecosystem" style="text-align:center;padding:40px 16px;">
-<h2>5 ECOSYSTEM — YON SÈL VIZYON</h2>
-<div class="logo-box-circle">
-<img src="./ecosystem.png" alt="BSS1815 - 5 Ecosystem Logo - PRO-MAX FM, BSS1815 DMP, LEOGANE INFO, MAXIMAX MULTI SERVICES, PRO-MAX ACADEMIE">
-</div>
-<p class="intro">PRO-MAX FM 106.5 • BSS1815 DMP • LÉOGÂNE INFO • MAXIMAX MULTI SERVICES • PRO-MAX ACADÉMIE</p>
-</section>
-<!-- FIN LOGO ECOSYSTEM -->
-<!-- HERO -->
 <section class="hero">
-<h2>YON SÈL PLATFÒM • YON SÈL VIZYON</h2>
-<video id="heroVideo" autoplay muted loop playsinline controls>
-<source src="./bati-pou-jodi-a.mp4" type="video/mp4">
-</video>
-<p class="intro">
-BSS1815 PRO-MAX DMP konekte kominote BSS1815, PRO-MAX FM 106.5 FM, Maximax Multi Services, PRO-MAX Académie, PRO-MAX Beat Lab ak LÉOGÂNE INFO nan yon sèl ekosistèm dijital.
-</p>
-<div class="actions">
-<a class="btn" href="#ecosystem">DEKOUVRI PLATFÒM NAN</a>
-<a class="btn" href="#promaxfm">📻 PRO-MAX FM 106.5 FM LIVE</a>
-</div>
+<p>07 — MAXIMAX MULTI SERVICES</p>
+<h1 data-t="BUSINESS FORMATION|CREACIÓN DE EMPRESAS|KREYASYON BIZNIS"></h1>
+<p data-t="Administrative assistance for starting and managing your business.|Asistencia administrativa para iniciar y gestionar su empresa.|Asistans administratif pou kòmanse ak jere biznis ou."></p>
+<a class="btn" href="#request" data-t="Request assistance|Solicitar asistencia|Mande asistans"></a>
 </section>
-<!-- CUSTOMER SERVICE -->
-<section id="customer-service">
-<h2>PROF AVATAR — CUSTOMER SERVICE</h2>
-<p class="intro">
-Asistans ak oryantasyon pou vizitè platfòm BSS1815 la.
-</p>
-<!-- CUSTOMER SERVICE VIDEO AVATAR — VRE NON: customer-service-avatar.mp4 -->
-<video
-id="profAvatarMain"
-class="avatar-video"
-controls
-playsinline
-preload="metadata">
-<source src="./customer-service-avatar.mp4" type="video/mp4">
-</video>
-<div class="center">
-<p>Pou asistans, kontakte ekip BSS1815 PRO-MAX DMP la.</p>
-<a class="btn" href="#contact">
-CONTACT CUSTOMER SERVICE
-</a>
-<a class="btn" href="./ai-center.html">
-🤖 PALE AK AI CENTER — PROF AVATAR
-</a>
-</div>
+<section id="services">
+<h2 data-t="Business services|Servicios empresariales|Sèvis biznis"></h2>
+<div class="grid" id="cards"></div>
 </section>
-<!-- CENTRAL AI CENTER -->
-<section id="ai-center">
-<h2>🤖 BSS1815 PRO-MAX DMP — AI CENTER</h2>
-<p class="intro">
-YON SÈL AI CENTER • API SANTRAL. Chwazi yon pwojè.
-</p>
-<div style="max-width:900px;margin:auto;background:linear-gradient(140deg,#241000,#050505);border:2px solid var(--orange);border-radius:20px;padding:24px;text-align:center">
-<h3>BSS1815 PRO-MAX DMP — AI CENTER</h3>
-<p style="color:var(--apricot);font-size:13px">
-1 sèl AI • API santral • PRO-MAX ACADÉMIE: 1 Paran, 3 Lekòl Anba l
-</p>
-<!-- PROFESSOR VIDEO AVATAR — VRE NON: prof-avatar.mp4 -->
-<video
-id="aiProfAvatar"
-class="avatar-video"
-controls
-playsinline
-preload="metadata"
-style="width:min(100%,560px)">
-<source src="./prof-avatar.mp4" type="video/mp4">
-</video>
-<p>👤 PROF AVATAR — VIDEYO PREZANTASYON</p>
-<div class="actions">
-<button type="button" id="aiAvatarPlay">
-▶ JWE PROF AVATAR
-</button>
-<a class="btn" href="./ai-center.html">
-ALE NAN PROF AVATAR LIVE
-</a>
-<a class="btn" href="./ai-center.html">
-OUVRI CENTRAL AI CENTER
-</a>
-</div>
-<div style="display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:16px 0">
-<button class="ai-proj" data-proj="community">
-BSS1815 COMMUNITY
-</button>
-<button class="ai-proj" data-proj="fm">
-PRO-MAX FM 106.5 FM
-</button>
-<button class="ai-proj" data-proj="maximax">
-MAXIMAX MULTI SERVICES
-</button>
-<button class="ai-proj" data-proj="academie-parent">
-PRO-MAX ACADÉMIE ▼
-</button>
-<button class="ai-proj" data-proj="leogane">
-LÉOGÂNE INFO
-</button>
-</div>
-<div id="ecolesAcademie" style="display:none;gap:9px;flex-wrap:wrap;justify-content:center;margin:0 0 16px">
-<button class="ai-proj" data-proj="academie">
-LEKÒL 1: ACADÉMIE — Fòmasyon Jeneral
-</button>
-<button class="ai-proj" data-proj="beatmaker">
-LEKÒL 2: BEAT MAKER — Mizik &amp; Beat
-</button>
-<button class="ai-proj" data-proj="journalisme">
-LEKÒL 3: JOURNALISME — Jounalis &amp; Radyo
-</button>
-</div>
-<div
-id="aiChat"
-style="background:#000;border:2px solid var(--orange);border-radius:12px;padding:16px;min-height:180px;text-align:left;color:var(--apricot);font-size:14px;line-height:1.7;overflow-y:auto">
-Bonjou! Mwen se AI BSS1815 PRO-MAX DMP. Chwazi yon pwojè epi poze kesyon ou.
-</div>
-<div style="display:flex;gap:9px;margin-top:14px">
-<input
-id="aiInput"
-maxlength="8000"
-placeholder="Poze kesyon ou la..."
-style="flex:1;min-width:0;padding:12px;border-radius:10px;border:1px solid var(--orange);background:#000;color:var(--apricot)">
-<button type="button" id="aiSend">
-VOYE ▶
-</button>
-</div>
-<p style="font-size:12px;color:var(--apricot)">
-DEVAN DEVAN NÈT™ — ONE MAN • ONE VISION
-</p>
-</div>
+<section>
+<h2 data-t="Preparation checklist|Lista de preparación|Lis preparasyon"></h2>
+<div class="panel" id="checklist"></div>
+<p id="progress" aria-live="polite"></p>
 </section>
-<!-- ECOSYSTEM — FOTO #1 — LOGO ANDEDAN CHAK KAT -->
-<section id="ecosystem">
-<h2>YON SÈL EKOSISTÈM</h2>
-<p class="intro">Pwojè BSS1815 PRO-MAX DMP yo.</p>
+<section>
+<h2 data-t="Official resources|Recursos oficiales|Resous ofisyèl"></h2>
 <div class="grid">
-<article class="card">
-<img src="./briyant-soley-signo-1815.png" alt="BSS1815 COMMUNITY" class="card-logo">
-<h3>🏛 BSS1815 COMMUNITY</h3>
-<p>Manm, dirijan, mizisyen, fanatik, eritaj ak kominote.</p>
-<a href="#community" class="btn">ANTRE</a>
-</article>
-<article class="card">
-<img src="./pro-max-fm106.5" alt="PRO-MAX FM 106.5 FM" class="card-logo">
-<h3>📻 PRO-MAX FM 106.5 FM</h3>
-<p>Radyo LIVE, nouvèl, mizik, podcast ak medya dijital.</p>
-<a href="https://pro-maxfm.com/" class="btn">ENTER PRO-MAX FM</a>
-</article>
-<article class="card">
-<img src="./maximax-multi-services.png" alt="MAXIMAX MULTI SERVICES" class="card-logo">
-<h3>💼 MAXIMAX MULTI SERVICES</h3>
-<p>Imigrasyon, sèvis administratif ak asistans pwofesyonèl.</p>
-<a href="#maximax" class="btn">ANTRE</a>
-</article>
-<article class="card">
-<img src="./pro-max-academie.png" alt="PRO-MAX ACADÉMIE" class="card-logo">
-<h3>🎓 PRO-MAX ACADÉMIE</h3>
-<p>Fòmasyon, teknoloji, AI ak sètifikasyon.</p>
-<a href="#academy" class="btn">ANTRE</a>
-</article>
-<article class="card">
-<img src="./maxi-max-beatlab.png" alt="PRO-MAX BEAT LAB" class="card-logo">
-<h3>🎹 PRO-MAX BE
+<a class="card" href="https://www.sba.gov/counseling/launch-your-business/" target="_blank" rel="noopener noreferrer">SBA — Business Guide</a>
+<a class="card" href="https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number" target="_blank" rel="noopener noreferrer">IRS — EIN (Free)</a>
+<a class="card" href="https://dos.fl.gov/sunbiz/" target="_blank" rel="noopener noreferrer">FLORIDA — SUNBIZ</a>
+</div>
+</section>
+<section id="request">
+<h2 data-t="Request assistance|Solicitar asistencia|Mande asistans"></h2>
+<form id="requestForm">
+<label>
+<span data-t="Full name|Nombre completo|Non konplè"></span>
+<input name="fullName" required autocomplete="name" maxlength="120">
+</label>
+<label>
+<span data-t="Email|Correo electrónico|Imèl"></span>
+<input name="email" type="email" required autocomplete="email">
+</label>
+<label>
+<span data-t="State|Estado|Eta"></span>
+<input name="state" required maxlength="80">
+</label>
+<label>
+<span data-t="Service|Servicio|Sèvis"></span>
+<select name="service" id="service" required></select>
+</label>
+<p data-t="Do not send SSNs, passwords or financial documents.|No envíe números de seguro social, contraseñas ni documentos financieros.|Pa voye nimewo sekirite sosyal, modpas oswa dokiman finansye."></p>
+<button type="submit" data-t="Open email request|Abrir solicitud por correo|Ouvri demann pa imèl"></button>
+<small data-t="Opens your email app; no request is sent automatically.|Abre su aplicación de correo; no envía solicitudes automáticamente.|Ouvri aplikasyon imèl ou; li pa voye demann nan otomatikman."></small>
+</form>
+<div class="actions">
+<a class="btn" href="tel:+14076405166">(407) 640-5166</a>
+<a class="btn" href="tel:+13175381150">(317) 538-1150</a>
+</div>
+<p data-t="Administrative assistance only. No legal or tax advice, automatic filing or guaranteed approval.|Solo asistencia administrativa. Sin asesoramiento legal o fiscal, presentación automática ni aprobación garantizada.|Asistans administratif sèlman. Pa gen konsèy legal oswa fiskal, depo otomatik ni garanti apwobasyon."></p>
+</section>
+</main>
+<footer>
+<strong>MAXIMAX MULTI SERVICES</strong>
+<p>BSS1815 PRO-MAX DMP</p>
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+</footer>
+<script>
+const services=[
+"LLC Formation|Creación de LLC|Kreyasyon LLC",
+"Corporation|Corporación|Korporasyon",
+"Sole Proprietorship|Empresa individual|Biznis endividyèl",
+"Partnership|Sociedad|Patenarya",
+"EIN Assistance|Asistencia con EIN|Asistans EIN",
+"DBA / Fictitious Name|Nombre comercial|Non komèsyal",
+"State Registration|Registro estatal|Anrejistreman nan eta",
+"Annual Reports|Informes anuales|Rapò anyèl",
+"Business Documents|Documentos empresariales|Dokiman biznis"
+];
+
+const checks=[
+"Proposed business name|Nombre propuesto|Non biznis ou",
+"Business address|Dirección comercial|Adrès biznis",
+"State of registration|Estado de registro|Eta anrejistreman",
+"Business activity|Actividad comercial|Aktivite biznis",
+"Ownership information|Información de propietarios|Enfòmasyon pwopriyetè",
+"Licenses and permits to review|Licencias y permisos por revisar|Lisans ak pèmi pou verifye"
+];
+
+let lang="en";
+try{
+lang=localStorage.getItem("maximaxLanguage")||"en"
+}catch(e){}
+
+const $=id=>document.getElementById(id);
+const t=s=>s.split("|")[{en:0,es:1,ht:2}[lang]];
+
+function updateProgress(){
+const n=document.querySelectorAll('#checklist input:checked').length;
+$('progress').textContent=n+' / '+checks.length;
+}
+
+function render(){
+if(!['en','es','ht'].includes(lang))lang='en';
+document.documentElement.lang=lang;
+
+document.querySelectorAll('[data-t]').forEach(e=>{
+e.textContent=t(e.dataset.t);
+});
+
+document.querySelectorAll('[data-lang]').forEach(b=>{
+b.classList.toggle('active',b.dataset.lang===lang);
+b.setAttribute('aria-pressed',String(b.dataset.lang===lang));
+});
+
+const saved=$('service').value;
+$('cards').replaceChildren();
+$('service').replaceChildren();
+
+services.forEach((s,i)=>{
+const card=document.createElement('article');
+card.className='card';
+const h=document.createElement('h3');
+h.textContent=t(s);
+const b=document.createElement('button');
+b.type='button';
+b.textContent=t('Request|Solicitar|Mande');
+b.onclick=()=>{
+$('service').value=String(i);
+$('request').scrollIntoView();
+};
+card.append(h,b);
+$('cards').append(card);
+$('service').add(new Option(t(s),String(i)));
+});
+
+if(saved!=='')$('service').value=saved;
+
+const checked=Array.from(
+$('checklist').querySelectorAll('input'),
+e=>e.checked
+);
+
+$('checklist').replaceChildren();
+
+checks.forEach((s,i)=>{
+const label=document.createElement('label');
+const input=document.createElement('input');
+input.type='checkbox';
+input.checked=!!checked[i];
+input.onchange=updateProgress;
+label.append(input,' '+t(s));
+$('checklist').append(label);
+});
+
+updateProgress();
+}
+
+document.querySelectorAll('[data-lang]').forEach(b=>{
+b.onclick=()=>{
+lang=b.dataset.lang;
+try{
+localStorage.setItem('maximaxLanguage',lang)
+}catch(e){}
+render();
+};
+});
+
+$('requestForm').addEventListener('submit',e=>{
+e.preventDefault();
+const f=new FormData(e.currentTarget);
+const subject='MAXIMAX — Business Services';
+
+const body=[
+'Name: '+f.get('fullName'),
+'Email: '+f.get('email'),
+'State: '+f.get('state'),
+'Service: '+services[Number(f.get('service'))].split('|')[0],
+'Language: '+lang
+].join('\n');
+
+location.href=
+'mailto:bss1815promaxdmp@gmail.com?subject='+
+encodeURIComponent(subject)+
+'&body='+encodeURIComponent(body);
+});
+
+render();
+</script>
+</body>
+</html>
