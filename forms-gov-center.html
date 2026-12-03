@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>GOVERNMENT FORMS CENTER | MAXIMAX MULTI SERVICES</title>
+<style>
+:root{--o:#ff7900;--a:#ffac57}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#000,#251000,#000);color:var(--a);font:16px Arial,sans-serif;line-height:1.6}
+header,footer{text-align:center;background:#000;padding:24px;border-bottom:2px solid var(--o)}
+header img{width:140px;max-width:100%;border:2px solid var(--o);border-radius:16px}
+h1,h2,h3{color:var(--o);line-height:1.25}h1{font-size:clamp(28px,5vw,48px)}
+a{color:inherit;text-decoration:none}
+.actions,nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:16px 0}
+button,.btn{display:inline-block;padding:12px 16px;border:1px solid var(--o);border-radius:10px;background:#160800;color:var(--o);font:bold 15px Arial;cursor:pointer}
+button:hover,.btn:hover,button.active{background:var(--o);color:#000}
+button:focus-visible,a:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+main{max-width:1200px;margin:auto;padding:20px}
+.hero,.panel,.card{padding:22px;background:linear-gradient(140deg,#291000,#000);border:1px solid var(--o);border-radius:18px;margin-bottom:16px}
+.hero{text-align:center;border-width:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{margin:0}.card h3{margin-top:0}
+label{display:block;margin:8px 0}
+input,select{display:block;width:100%;padding:12px;background:#000;color:var(--a);border:1px solid var(--o);border-radius:8px;font:inherit;color-scheme:dark}
+[hidden]{display:none!important}
+footer{border-top:2px solid var(--o);border-bottom:0}
+@media(max-width:600px){main{padding:12px}.panel{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+<img src="/maximax-multi-services.png" alt="MAXIMAX MULTI SERVICES">
+<h2>MAXIMAX MULTI SERVICES</h2>
+<p>BSS1815 PRO-MAX DMP</p>
+<div class="actions">
+<button type="button" data-lang="en">ENG</button>
+<button type="button" data-lang="es">ESP</button>
+<button type="button" data-lang="ht">KRE</button>
+<button type="button" data-lang="fr">FRA</button>
+</div>
+<nav>
+<a class="btn" href="../index.html" data-t="HOME|INICIO|AKÈY|ACCUEIL"></a>
+<a class="btn" href="#directory" data-t="FORMS|FORMULARIOS|FÒM|FORMULAIRES"></a>
+<a class="btn" href="form-helper.html">FORM HELPER</a>
+<a class="btn" id="ai" href="https://bss1815promaxdmp.com/ai-center.html?project=maximax&amp;lang=en">AI CENTER</a>
+<a class="btn" href="#contact">CONTACT</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<strong>MAXIMAX DIGITAL &amp; SPECIALIZED CENTERS</strong>
+<h1>GOVERNMENT FORMS CENTER</h1>
+<p data-t="Find forms and public services from original government sources.|Encuentre formularios y servicios públicos en fuentes gubernamentales.|Jwenn fòm ak sèvis piblik nan sous gouvènman yo.|Trouvez les formulaires et services publics auprès des administrations."></p>
+<a class="btn" href="#directory" data-t="EXPLORE FORMS|EXPLORAR|DEKOUVRI FÒM YO|EXPLORER"></a>
+</section>
+<section class="panel" id="directory">
+<h2 data-t="SEARCH DIRECTORY|BUSCAR FORMULARIOS|CHÈCHE FÒM|RECHERCHER"></h2>
+<label for="search" data-t="Search by agency, topic or form number|Buscar por agencia, tema o número|Chèche pa ajans, sijè oswa nimewo fòm|Chercher par agence, sujet ou numéro"></label>
+<input id="search" type="search" placeholder="I-130, DS-11, SS-5, W-7, DMV...">
+<label for="category" data-t="Category|Categoría|Kategori|Catégorie"></label>
+<select id="category"></select>
+<div class="actions">
+<button type="button" id="reset" data-t="RESET SEARCH|REINICIAR|REKÒMANSE|RÉINITIALISER"></button>
+</div>
+<p id="count" role="status"></p>
+</section>
+<div id="groups"></div>
+<noscript>Enable JavaScript to use the directory. <a href="https://www.usa.gov/">USA.gov</a></noscript>
+<section class="panel" id="contact">
+<h2>CONTACT MAXIMAX</h2>
+<div class="actions">
+<a class="btn" href="tel:+14076405166">(407) 640-5166</a>
+<a class="btn" href="tel:+13175381150">(317) 538-1150</a>
+<a class="btn" href="tel:+15162168494">(516) 216-8494</a>
+<a class="btn" href="mailto:bss1815promaxdmp@gmail.com">EMAIL</a>
+</div>
+<p data-t="Independent administrative assistance. Not a government agency. Check current form editions, fees and instructions with the issuing agency. No legal advice or guaranteed approvals. Do not share confidential information with AI.|Asistencia administrativa independiente. No somos una agencia pública. Verifique versiones, tarifas e instrucciones vigentes. Sin asesoría legal ni garantías. No comparta datos confidenciales con IA.|Asistans administratif endepandan. Nou pa yon ajans gouvènman. Verifye vèsyon, frè ak enstriksyon aktyèl yo ak ajans lan. Pa gen konsèy legal ni garanti apwobasyon. Pa pataje done konfidansyèl ak AI.|Assistance administrative indépendante. Nous ne sommes pas une administration. Vérifiez les versions, frais et instructions en vigueur. Aucun conseil juridique ni garantie. Ne partagez pas de données confidentielles avec l’IA."></p>
+</section>
+</main>
+<footer>
+<strong>MAXIMAX MULTI SERVICES</strong>
+<p>BSS1815 PRO-MAX DMP</p>
+<p>DEVAN DEVAN NÈT™</p>
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+</footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const langs=["en","es","ht","fr"];
+let lang="en";
+try{lang=localStorage.getItem("maximaxLanguage")||"en"}catch(e){}
+if(!langs.includes(lang))lang="en";
+const t=s=>s.split("|")[langs.indexOf(lang)];
+const data=[
+["uscis","USCIS — IMMIGRATION","https://www.uscis.gov/forms/all-forms","immigration-services.html",[
+["I-130","Family petition|Petición familiar|Petisyon fanmi|Pétition familiale"],
+["I-485","Adjustment of status|Ajuste de estatus|Ajisteman estati|Ajustement de statut"],
+["I-765","Employment authorization|Permiso de trabajo|Pèmi travay|Autorisation de travail"],
+["I-821","Temporary Protected Status (TPS)|Estatus protegido temporal|Estati pwoteksyon tanporè|Statut de protection temporaire"],
+["I-589","Asylum|Asilo|Azil|Asile"],
+["I-131","Travel documents|Documentos de viaje|Dokiman vwayaj|Documents de voyage"],
+["N-400","Naturalization|Naturalización|Natiralizasyon|Naturalisation"]]],
+["eoir","EOIR + BIA","https://www.justice.gov/eoir/forms","eoir-bia.html",[
+["EOIR-26","Immigration judge appeal|Apelación de juez|Apèl desizyon jij|Appel d’une décision du juge"],
+["EOIR-29","DHS decision appeal|Apelación de DHS|Apèl desizyon DHS|Appel d’une décision du DHS"],
+["EOIR-33/IC • EOIR-33/BIA","Change of address|Cambio de dirección|Chanjman adrès|Changement d’adresse"]]],
+["irs","IRS — TAX FORMS","https://www.irs.gov/forms-instructions","taxes.html",[
+["1040","Individual tax return|Declaración individual|Deklarasyon taks pèsonèl|Déclaration individuelle"],
+["W-7","ITIN application|Solicitud ITIN|Demann ITIN|Demande ITIN"],
+["W-9","Taxpayer identification|Identificación fiscal|Idantifikasyon fiskal|Identification fiscale"],
+["SS-4","EIN application|Solicitud EIN|Demann EIN|Demande EIN"],
+["4506-T","Tax transcript|Transcripción fiscal|Transkripsyon taks|Relevé fiscal"]]],
+["passports","U.S. PASSPORTS","https://travel.state.gov/en/passports/apply/help/forms.html","travel-dmv.html",[
+["DS-11","Passport application|Solicitud de pasaporte|Demann paspò|Demande de passeport"],
+["DS-82","Passport renewal|Renovación|Renouvèlman paspò|Renouvellement"],
+["DS-64","Lost or stolen passport|Pasaporte perdido o robado|Paspò pèdi oswa vòlè|Passeport perdu ou volé"],
+["DS-3053","Statement of consent|Consentimiento|Deklarasyon konsantman|Déclaration de consentement"]]],
+["ssa","SOCIAL SECURITY — SSA","https://www.ssa.gov/forms/","form-helper.html",[
+["SS-5","Social Security card|Tarjeta de seguro social|Kat sekirite sosyal|Carte de sécurité sociale"],
+["SSA","All SSA forms|Todos los formularios SSA|Tout fòm SSA|Tous les formulaires SSA"]]],
+["dmv","FLORIDA DMV — FLHSMV","https://www.flhsmv.gov/resources/forms/","travel-dmv.html",[
+["DMV","Driver and vehicle forms|Formularios de conductor y vehículo|Fòm chofè ak machin|Formulaires conducteur et véhicule"]]],
+["unemployment","FLORIDA REEMPLOYMENT ASSISTANCE","https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/apply-for-benefits","career-tracker.html",[
+["UNEMPLOYMENT","Benefits application|Solicitud de desempleo|Demann chomaj|Demande d’allocation chômage"]]],
+["resume","RESUME HELP — CV","https://www.careeronestop.org/JobSearch/Resumes/resumes.aspx","career-tracker.html",[
+["CV / RESUME","Resume preparation resources|Recursos para currículos|Resous preparasyon CV|Ressources pour préparer un CV"]]],
+["federal-register","FEDERAL REGISTER","https://www.federalregister.gov/","",[
+["FEDERAL REGISTER","Rules and public notices|Reglas y avisos públicos|Règ ak avi piblik|Règles et avis publics"],
+["GOVINFO","Official legal editions|Ediciones legales oficiales|Edisyon legal ofisyèl|Éditions juridiques officielles","https://www.govinfo.gov/app/collection/FR"]]]
+];
+function node(tag,text,cls){
+const n=document.createElement(tag);
+n.textContent=text;
+if(cls)n.className=cls;
+return n
+}
+function link(text,url,external){
+const a=node("a",text,"btn");
+a.href=url;
+if(external){
+a.target="_blank";
+a.rel="noopener noreferrer"
+}
+return a
+}
+function normalize(s){
+return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+}
+function draw(){
+const q=normalize($("search").value.trim());
+const category=$("category").value;
+let total=0;
+$("groups").replaceChildren();
+
+data.forEach(([id,title,url,module,entries])=>{
+
+const section=node("section","","panel");
+section.id=id;
+
+const cards=node("div","","grid");
+
+entries.forEach(([code,desc,override])=>{
+
+if(category!=="all"&&category!==id)return;
+
+if(!normalize(title+" "+code+" "+desc).includes(q))return;
+
+total++;
+
+const card=node("article","","card");
+
+card.append(
+node("h3",code),
+node("p",t(desc)),
+link(
+t("OFFICIAL RESOURCE|RECURSO OFICIAL|RESOUS OFISYÈL|RESSOURCE OFFICIELLE"),
+override||url,
+true
+)
+);
+
+cards.append(card);
+
+});
+
+section.append(node("h2",title),cards);
+
+if(module){
+
+const actions=node("div","","actions");
+
+actions.append(
+link(
+t("MAXIMAX ASSISTANCE|ASISTENCIA MAXIMAX|ASISTANS MAXIMAX|ASSISTANCE MAXIMAX"),
+module,
+false
+)
+);
+
+section.append(actions)
+
+}
+
+section.hidden=!cards.children.length;
+
+$("groups").append(section);
+
+});
+
+$("count").textContent=
+total+" "+t("results|resultados|rezilta|résultats");
+
+}
+
+function render(){
+
+document.documentElement.lang=lang;
+
+document.querySelectorAll("[data-t]")
+.forEach(e=>e.textContent=t(e.dataset.t));
+
+document.querySelectorAll("[data-lang]")
+.forEach(b=>{
+
+const on=b.dataset.lang===lang;
+
+b.classList.toggle("active",on);
+
+b.setAttribute("aria-pressed",String(on))
+
+});
+
+const old=$("category").value||"all";
+
+$("category").replaceChildren(
+new Option(
+t("All categories|Todas|Tout kategori|Toutes les catégories"),
+"all"
+)
+);
+
+data.forEach(([id,title])=>
+
+$("category").add(new Option(title,id))
+
+);
+
+$("category").value=old;
+
+$("ai").href=
+"https://bss1815promaxdmp.com/ai-center.html?project=maximax&lang="+lang;
+
+draw();
+
+}
+
+function followHash(){
+
+const id=location.hash.slice(1);
+
+if(!data.some(row=>row[0]===id))return;
+
+$("search").value="";
+
+$("category").value="all";
+
+draw();
+
+$(id).scrollIntoView({block:"start"});
+
+}
+
+$("search").oninput=draw;
+
+$("category").onchange=draw;
+
+$("reset").onclick=()=>{
+
+$("search").value="";
+
+$("category").value="all";
+
+draw()
+
+};
+
+document.querySelectorAll("[data-lang]")
+.forEach(b=>b.onclick=()=>{
+
+lang=b.dataset.lang;
+
+try{
+
+localStorage.setItem("maximaxLanguage",lang)
+
+}catch(e){}
+
+render()
+
+});
+
+window.addEventListener("hashchange",followHash);
+
+render();
+
+followHash();
+
+</script>
+</body>
+</html>
