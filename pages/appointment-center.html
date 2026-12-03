@@ -1,1832 +1,682 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Appointment Center | Maximax Multi Services</title>
-
-<meta name="description" content="Maximax Multi Services Appointment Center — organize service requests, preferred appointment dates, contact information and appointment preparation.">
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#000000">
-
-<link rel="stylesheet" href="../style.css">
+<title>APPOINTMENT CENTER | MAXIMAX MULTI SERVICES</title>
 
 <style>
-:root{
-  --orange:#ff7900;
-  --apricot:#ffad4d;
-  --black:#000000;
-  --deep:#050200;
-  --soft:#120600;
-  --text:#ffd2a3;
-  --text-soft:#d9a77a;
-  --border:rgba(255,121,0,.30);
-  --border-strong:rgba(255,121,0,.70);
-  --glow:0 0 28px rgba(255,121,0,.18);
-}
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
+:root{--o:#ff7900;--a:#ffac57}
+*{box-sizing:border-box}
 
 body{
-  margin:0;
-  color:var(--text);
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.10),transparent 30%),
-    #000;
-  font-family:Arial,Helvetica,sans-serif;
+margin:0;
+background:linear-gradient(145deg,#000,#251000,#000);
+color:var(--a);
+font:16px Arial,sans-serif;
+line-height:1.6
+}
+
+header,footer{
+text-align:center;
+background:#000;
+padding:24px;
+border-bottom:2px solid var(--o)
+}
+
+header img{
+width:140px;
+max-width:100%;
+border:2px solid var(--o);
+border-radius:16px
+}
+
+h1,h2,h3{
+color:var(--o);
+line-height:1.25
+}
+
+h1{
+font-size:clamp(28px,5vw,48px)
 }
 
 a{
-  color:inherit;
-  text-decoration:none;
+color:inherit;
+text-decoration:none
 }
 
-button,
-input,
-select,
+nav,.actions{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin:16px 0
+}
+
+button,.btn{
+display:inline-block;
+padding:12px 16px;
+border:1px solid var(--o);
+border-radius:10px;
+background:#160800;
+color:var(--o);
+font:bold 15px Arial;
+cursor:pointer
+}
+
+button:hover,.btn:hover,button.active{
+background:var(--o);
+color:#000
+}
+
+button:focus-visible,a:focus-visible{
+outline:2px solid var(--a);
+outline-offset:3px
+}
+
+main{
+max-width:1000px;
+margin:auto;
+padding:20px
+}
+
+.hero,.panel{
+padding:24px;
+background:linear-gradient(140deg,#291000,#000);
+border:1px solid var(--o);
+border-radius:18px;
+margin-bottom:18px
+}
+
+.hero{
+text-align:center;
+border-width:2px
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px
+}
+
+label{
+display:block;
+font-weight:bold;
+margin:8px 0
+}
+
+input,select,textarea{
+display:block;
+width:100%;
+padding:12px;
+margin-top:5px;
+background:#000;
+color:var(--a);
+border:1px solid var(--o);
+border-radius:9px;
+font:inherit;
+color-scheme:dark
+}
+
 textarea{
-  font:inherit;
-}
-
-.container{
-  width:min(1180px,calc(100% - 32px));
-  margin:auto;
-}
-
-.top-bar{
-  padding:11px 15px;
-  color:#000;
-  background:linear-gradient(90deg,#ff7900,#ffad4d,#ff7900);
-  text-align:center;
-  font-size:.74rem;
-  font-weight:1000;
-  letter-spacing:.12em;
-}
-
-header{
-  position:sticky;
-  top:0;
-  z-index:1000;
-  border-bottom:1px solid rgba(255,121,0,.25);
-  background:rgba(0,0,0,.96);
-  backdrop-filter:blur(15px);
-}
-
-.header-inner{
-  min-height:84px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:13px;
-}
-
-.brand-mark{
-  width:58px;
-  height:58px;
-  display:grid;
-  place-items:center;
-  border:2px solid var(--orange);
-  border-radius:18px;
-  color:#000;
-  background:linear-gradient(145deg,var(--apricot),var(--orange));
-  box-shadow:0 0 24px rgba(255,121,0,.30);
-  font-size:1.8rem;
-  font-weight:1000;
-}
-
-.brand-text strong{
-  display:block;
-  color:var(--orange);
-  font-size:.88rem;
-  letter-spacing:.04em;
-}
-
-.brand-text span{
-  display:block;
-  margin-top:4px;
-  color:var(--apricot);
-  font-size:.57rem;
-  font-weight:900;
-  letter-spacing:.10em;
-}
-
-nav{
-  display:flex;
-  align-items:center;
-  gap:20px;
-}
-
-nav a{
-  color:var(--text);
-  font-size:.70rem;
-  font-weight:900;
-}
-
-nav a:hover{
-  color:var(--orange);
-}
-
-.header-actions{
-  display:flex;
-  align-items:center;
-  gap:10px;
-}
-
-.language-switch{
-  display:flex;
-  align-items:center;
-  padding:5px;
-  border:1px solid var(--border);
-  border-radius:999px;
-  background:#050200;
-}
-
-.lang-btn{
-  min-width:54px;
-  padding:10px 12px;
-  border:0;
-  border-radius:999px;
-  color:var(--apricot);
-  background:transparent;
-  cursor:pointer;
-  font-size:.67rem;
-  font-weight:1000;
-}
-
-.lang-btn.active{
-  color:#000;
-  background:linear-gradient(135deg,var(--apricot),var(--orange));
-}
-
-.menu-toggle{
-  display:none;
-  width:48px;
-  height:48px;
-  border:1px solid var(--orange);
-  border-radius:15px;
-  color:var(--orange);
-  background:#000;
-  cursor:pointer;
-  font-size:1.5rem;
-}
-
-.btn{
-  min-height:48px;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:13px 22px;
-  border:1px solid var(--orange);
-  border-radius:999px;
-  cursor:pointer;
-  font-size:.70rem;
-  font-weight:1000;
-  text-align:center;
-  transition:.25s;
-}
-
-.btn:hover{
-  transform:translateY(-2px);
-  box-shadow:0 0 22px rgba(255,121,0,.22);
-}
-
-.btn.primary{
-  color:#000;
-  background:linear-gradient(135deg,var(--apricot),var(--orange));
-}
-
-.btn.outline{
-  color:var(--orange);
-  background:#000;
-}
-
-.hero-buttons{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:12px;
-  margin-top:25px;
-}
-
-.eyebrow{
-  color:var(--apricot);
-  font-size:.70rem;
-  font-weight:1000;
-  letter-spacing:.16em;
-  text-transform:uppercase;
-}
-
-.appointment-page{
-  min-height:calc(100vh - 84px);
-  padding:70px 0 90px;
-}
-
-.appointment-hero{
-  padding:55px 25px;
-  border:1px solid var(--border-strong);
-  border-radius:30px;
-  text-align:center;
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.25),transparent 45%),
-    linear-gradient(145deg,#000,#120600,#000);
-  box-shadow:var(--glow);
-}
-
-.appointment-icon{
-  font-size:4.6rem;
-}
-
-.appointment-hero h1{
-  margin:18px 0 0;
-  color:var(--orange);
-  font-size:clamp(2.8rem,8vw,5.8rem);
-  line-height:.92;
-  text-transform:uppercase;
-}
-
-.appointment-hero p{
-  max-width:900px;
-  margin:20px auto 0;
-  line-height:1.75;
-}
-
-.service-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:14px;
-  margin-top:38px;
-}
-
-.service-box{
-  min-height:175px;
-  display:flex;
-  flex-direction:column;
-  padding:20px;
-  border:1px solid var(--border);
-  border-radius:18px;
-  background:
-    radial-gradient(circle at top right,rgba(255,121,0,.12),transparent 45%),
-    #050200;
-  transition:.25s;
-}
-
-.service-box:hover{
-  transform:translateY(-4px);
-  border-color:var(--orange);
-  box-shadow:var(--glow);
-}
-
-.service-box span{
-  font-size:2rem;
-}
-
-.service-box strong{
-  display:block;
-  margin-top:10px;
-  color:var(--orange);
-  font-size:.73rem;
-  text-transform:uppercase;
-}
-
-.service-box p{
-  margin-top:8px;
-  font-size:.67rem;
-  line-height:1.55;
-}
-
-.booking-section{
-  margin-top:40px;
-  padding:38px 25px;
-  border:1px solid var(--border-strong);
-  border-radius:28px;
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.16),transparent 45%),
-    #050200;
-  box-shadow:var(--glow);
-}
-
-.booking-header{
-  text-align:center;
-}
-
-.booking-header h2{
-  margin:10px 0 0;
-  color:var(--orange);
-  font-size:clamp(2rem,6vw,4rem);
-  text-transform:uppercase;
-}
-
-.booking-header p{
-  max-width:850px;
-  margin:14px auto 0;
-  line-height:1.7;
-}
-
-.booking-form{
-  max-width:1000px;
-  margin:30px auto 0;
-  padding:22px;
-  border:1px solid var(--border);
-  border-radius:22px;
-  background:#000;
-}
-
-.booking-form label{
-  display:block;
-  margin-bottom:8px;
-  color:var(--orange);
-  font-size:.69rem;
-  font-weight:1000;
-  text-transform:uppercase;
-}
-
-.booking-form input,
-.booking-form select,
-.booking-form textarea{
-  width:100%;
-  margin-bottom:15px;
-  padding:14px 15px;
-  border:1px solid var(--border);
-  border-radius:14px;
-  outline:none;
-  color:var(--text);
-  background:#050200;
-}
-
-.booking-form input:focus,
-.booking-form select:focus,
-.booking-form textarea:focus{
-  border-color:var(--orange);
-  box-shadow:0 0 15px rgba(255,121,0,.12);
-}
-
-.booking-form input::placeholder,
-.booking-form textarea::placeholder{
-  color:var(--text-soft);
-}
-
-.booking-form option{
-  color:var(--text);
-  background:#000;
-}
-
-.booking-form textarea{
-  min-height:115px;
-  resize:vertical;
-}
-
-.form-row{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
-}
-
-.booking-result{
-  display:none;
-  margin-top:20px;
-  padding:20px;
-  border:1px solid var(--border-strong);
-  border-radius:17px;
-  background:#0b0400;
-}
-
-.booking-result.show{
-  display:block;
-}
-
-.booking-result h3{
-  margin:0;
-  color:var(--orange);
-  text-transform:uppercase;
-}
-
-.booking-result p{
-  margin-top:10px;
-  font-size:.76rem;
-  line-height:1.7;
-}
-
-.saved-section,
-.preparation-section,
-.pathway,
-.resource-section{
-  margin-top:35px;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  background:#050200;
-}
-
-.saved-section h2,
-.preparation-section h2,
-.pathway h2,
-.resource-section h2{
-  margin:0;
-  color:var(--orange);
-  text-align:center;
-  text-transform:uppercase;
-}
-
-.saved-section > p{
-  max-width:850px;
-  margin:13px auto 0;
-  text-align:center;
-  line-height:1.7;
-}
-
-.appointment-list{
-  max-width:1000px;
-  display:grid;
-  gap:12px;
-  margin:25px auto 0;
-}
-
-.empty-message{
-  padding:22px;
-  border:1px dashed var(--border);
-  border-radius:15px;
-  text-align:center;
-  color:var(--text-soft);
-  background:#000;
-}
-
-.appointment-card{
-  padding:19px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  background:#000;
-}
-
-.appointment-top{
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  gap:15px;
-}
-
-.appointment-card h3{
-  margin:0;
-  color:var(--orange);
-  font-size:.88rem;
-  text-transform:uppercase;
-}
-
-.appointment-card p{
-  margin-top:7px;
-  font-size:.70rem;
-  line-height:1.55;
-}
-
-.appointment-meta{
-  margin-top:10px;
-  color:var(--text-soft);
-  font-size:.62rem;
-}
-
-.delete-btn{
-  flex-shrink:0;
-  padding:8px 11px;
-  border:1px solid var(--border);
-  border-radius:10px;
-  color:var(--orange);
-  background:#050200;
-  cursor:pointer;
-  font-weight:900;
-}
-
-.delete-btn:hover{
-  border-color:var(--orange);
-}
-
-.preparation-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:13px;
-  margin-top:25px;
-}
-
-.preparation-box{
-  padding:20px 15px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  text-align:center;
-  background:#000;
-}
-
-.preparation-box span{
-  display:block;
-  font-size:2rem;
-}
-
-.preparation-box strong{
-  display:block;
-  margin-top:9px;
-  color:var(--orange);
-  font-size:.70rem;
-}
-
-.preparation-box p{
-  margin-top:7px;
-  font-size:.66rem;
-  line-height:1.55;
-}
-
-.pathway-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:13px;
-  margin-top:25px;
-}
-
-.pathway-step{
-  padding:22px 15px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  text-align:center;
-  background:#000;
-}
-
-.step-number{
-  width:44px;
-  height:44px;
-  display:grid;
-  place-items:center;
-  margin:0 auto 12px;
-  border-radius:50%;
-  color:#000;
-  background:var(--orange);
-  font-weight:1000;
-}
-
-.pathway-step strong{
-  display:block;
-  color:var(--orange);
-  font-size:.72rem;
-}
-
-.pathway-step p{
-  margin-top:8px;
-  font-size:.67rem;
-  line-height:1.55;
-}
-
-.resource-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  margin-top:25px;
-}
-
-.resource-box{
-  min-height:165px;
-  display:flex;
-  flex-direction:column;
-  padding:22px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  background:#000;
-}
-
-.resource-box strong{
-  color:var(--orange);
-}
-
-.resource-box p{
-  margin-top:8px;
-  font-size:.72rem;
-  line-height:1.6;
-}
-
-.card-link{
-  display:inline-flex;
-  align-items:center;
-  margin-top:auto;
-  padding-top:15px;
-  color:var(--apricot);
-  font-size:.72rem;
-  font-weight:1000;
-}
-
-.card-link:hover{
-  color:var(--orange);
-}
-
-.notice{
-  margin-top:30px;
-  padding:20px;
-  border-left:4px solid var(--orange);
-  border-radius:10px;
-  background:#0b0400;
-  font-size:.75rem;
-  line-height:1.7;
-}
-
-.back-home{
-  margin-top:30px;
-  text-align:center;
+resize:vertical
 }
 
 footer{
-  padding:45px 0;
-  border-top:1px solid var(--border);
-  text-align:center;
-  background:#000;
+border-top:2px solid var(--o);
+border-bottom:0
 }
 
-.footer-logo{
-  width:55px;
-  height:55px;
-  display:grid;
-  place-items:center;
-  margin:0 auto 14px;
-  border-radius:17px;
-  color:#000;
-  background:linear-gradient(145deg,var(--apricot),var(--orange));
-  font-size:1.7rem;
-  font-weight:1000;
+[hidden]{
+display:none!important
 }
 
-footer h3{
-  margin:0;
-  color:var(--orange);
-}
-
-footer p{
-  color:var(--text-soft);
-  font-size:.68rem;
-  line-height:1.6;
-}
-
-.hub-link{
-  color:var(--apricot);
-  font-weight:900;
-}
-
-@media(max-width:1000px){
-  .service-grid,
-  .preparation-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .resource-grid,
-  .pathway-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  nav{
-    display:none;
-    position:absolute;
-    top:84px;
-    left:16px;
-    right:16px;
-    padding:18px;
-    border:1px solid var(--border-strong);
-    border-radius:20px;
-    background:#000;
-    box-shadow:var(--glow);
-  }
-
-  nav.open{
-    display:grid;
-    gap:8px;
-  }
-
-  nav a{
-    padding:12px;
-    border:1px solid var(--border);
-    border-radius:12px;
-  }
-
-  .menu-toggle{
-    display:grid;
-    place-items:center;
-  }
-}
-
-@media(max-width:700px){
-  .service-grid,
-  .preparation-grid,
-  .resource-grid,
-  .pathway-grid,
-  .form-row{
-    grid-template-columns:1fr;
-  }
-
-  .appointment-top{
-    flex-direction:column;
-  }
-
-  .appointment-page{
-    padding-top:35px;
-  }
-
-  .appointment-hero{
-    padding:40px 18px;
-  }
-
-  .booking-section,
-  .saved-section,
-  .preparation-section,
-  .pathway,
-  .resource-section{
-    padding:27px 17px;
-  }
-
-  .brand-text{
-    display:none;
-  }
-
-  .lang-btn{
-    min-width:47px;
-    padding:9px 8px;
-  }
+@media(max-width:600px){
+main{padding:12px}
+.grid{grid-template-columns:1fr}
+.panel{padding:14px}
 }
 </style>
+
 </head>
 
 <body>
 
-<div class="top-bar">
-MAXIMAX MULTI SERVICES • APPOINTMENT CENTER
-</div>
-
 <header>
-<div class="container header-inner">
 
-<a href="../index.html" class="brand">
-<div class="brand-mark">M</div>
-<div class="brand-text">
-<strong>MAXIMAX</strong>
-<span>MULTI SERVICES</span>
+<img src="/maximax-multi-services.png"
+alt="MAXIMAX MULTI SERVICES">
+
+<h2>MAXIMAX MULTI SERVICES</h2>
+
+<p>BSS1815 PRO-MAX DMP</p>
+
+<div class="actions">
+
+<button type="button" data-lang="en">ENG</button>
+
+<button type="button" data-lang="es">ESP</button>
+
+<button type="button" data-lang="ht">KRE</button>
+
+<button type="button" data-lang="fr">FRA</button>
+
 </div>
+
+<nav>
+
+<a class="btn" href="../index.html"
+data-t="HOME|INICIO|AKÈY|ACCUEIL"></a>
+
+<a class="btn" href="#booking"
+data-t="APPOINTMENT|CITA|RANDEVOU|RENDEZ-VOUS"></a>
+
+<a class="btn" id="ai"
+href="https://bss1815promaxdmp.com/ai-center.html?project=maximax&amp;lang=en">
+AI CENTER
 </a>
 
-<nav id="mainNav">
-<a href="../index.html" data-en="HOME" data-es="INICIO" data-ht="AKÈY">HOME</a>
-<a href="../index.html#services" data-en="SERVICES" data-es="SERVICIOS" data-ht="SÈVIS">SERVICES</a>
-<a href="#appointment-center" data-en="APPOINTMENT" data-es="CITA" data-ht="RANDEVOU">APPOINTMENT</a>
-<a href="./document-center.html" data-en="DOCUMENTS" data-es="DOCUMENTOS" data-ht="DOKIMAN">DOCUMENTS</a>
-<a href="../index.html#contact" data-en="CONTACT" data-es="CONTACTO" data-ht="KONTAK">CONTACT</a>
+<a class="btn" href="#contact">
+CONTACT
+</a>
+
 </nav>
 
-<div class="header-actions">
-<div class="language-switch">
-<button type="button" class="lang-btn active" data-lang="en">🇺🇸 ENG</button>
-<button type="button" class="lang-btn" data-lang="es">🇪🇸 ESP</button>
-<button type="button" class="lang-btn" data-lang="ht">🇭🇹 KRE</button>
-</div>
-
-<button type="button" id="menuToggle" class="menu-toggle" aria-label="Open menu">☰</button>
-</div>
-
-</div>
 </header>
 
-<main class="appointment-page">
-<div class="container">
+<main>
 
-<section class="appointment-hero">
+<section class="hero">
 
-<div class="appointment-icon">📅</div>
+<strong>30 — MAXIMAX MULTI SERVICES</strong>
 
-<div class="eyebrow">MAXIMAX SERVICE CENTER</div>
+<h1>APPOINTMENT CENTER</h1>
 
-<h1
-data-en="APPOINTMENT CENTER"
-data-es="CENTRO DE CITAS"
-data-ht="SANT RANDEVOU">
-APPOINTMENT CENTER
-</h1>
+<p data-t="Request an appointment with our team.|Solicite una cita con nuestro equipo.|Mande yon randevou ak ekip nou an.|Demandez un rendez-vous avec notre équipe."></p>
 
-<p
-data-en="Organize your Maximax service request, preferred appointment date, contact information and document-preparation needs in one place."
-data-es="Organice su solicitud de servicio Maximax, fecha preferida, información de contacto y necesidades de preparación de documentos en un solo lugar."
-data-ht="Òganize demann sèvis Maximax ou, dat randevou ou prefere, enfòmasyon kontak ak bezwen dokiman ou nan yon sèl kote.">
-Organize your Maximax service request, preferred appointment date, contact information and document-preparation needs in one place.
-</p>
-
-<div class="hero-buttons">
-
-<a href="#appointment-center" class="btn primary"
-data-en="REQUEST APPOINTMENT"
-data-es="SOLICITAR CITA"
-data-ht="MANDE RANDEVOU">
-REQUEST APPOINTMENT
-</a>
-
-<a href="tel:+14076405166" class="btn outline">
-📞 (407) 640-5166
-</a>
-
-</div>
+<a class="btn" href="#booking"
+data-t="REQUEST APPOINTMENT|SOLICITAR CITA|MANDE RANDEVOU|DEMANDER UN RENDEZ-VOUS"></a>
 
 </section>
 
-<section class="service-grid">
+<section class="panel" id="booking">
 
-<div class="service-box">
-<span>✍️</span>
-<strong>NOTARY</strong>
-<p>Notarial document service requests.</p>
+<h2 data-t="APPOINTMENT REQUEST|SOLICITUD DE CITA|DEMANN RANDEVOU|DEMANDE DE RENDEZ-VOUS"></h2>
+
+<p data-t="Choose your preferred date and time. Our team must confirm availability.|Elija fecha y hora preferidas. Nuestro equipo debe confirmar disponibilidad.|Chwazi dat ak lè ou prefere. Ekip nou an dwe konfime disponibilite.|Choisissez la date et l’heure souhaitées. Notre équipe doit confirmer la disponibilité."></p>
+
+<form id="bookingForm">
+
+<div class="grid">
+
+<label>
+
+<span data-t="Full name|Nombre completo|Non konplè|Nom complet"></span>
+
+<input name="name"
+autocomplete="name"
+required
+maxlength="120">
+
+</label>
+
+<label>
+
+<span data-t="Email|Correo electrónico|Imèl|Courriel"></span>
+
+<input type="email"
+name="email"
+autocomplete="email"
+required
+maxlength="150">
+
+</label>
+
+<label>
+
+<span data-t="Phone|Teléfono|Telefòn|Téléphone"></span>
+
+<input type="tel"
+name="phone"
+autocomplete="tel"
+required
+maxlength="40">
+
+</label>
+
+<label>
+
+<span data-t="Service|Servicio|Sèvis|Service"></span>
+
+<select name="service"
+id="service"
+required></select>
+
+</label>
+
+<label>
+
+<span data-t="Preferred date|Fecha preferida|Dat ou prefere|Date souhaitée"></span>
+
+<input type="date"
+name="date"
+id="date"
+required>
+
+</label>
+
+<label>
+
+<span data-t="Preferred time|Hora preferida|Lè ou prefere|Heure souhaitée"></span>
+
+<input type="time"
+name="time"
+required>
+
+</label>
+
+<label>
+
+<span data-t="Time zone|Zona horaria|Fizo orè|Fuseau horaire"></span>
+
+<input name="zone"
+id="zone"
+required
+maxlength="80">
+
+</label>
+
+<label>
+
+<span data-t="Appointment type|Tipo de cita|Kalite randevou|Type de rendez-vous"></span>
+
+<select name="method"
+id="method"
+required></select>
+
+</label>
+
 </div>
 
-<div class="service-box">
-<span>💰</span>
-<strong>TAXES</strong>
-<p>Tax-document preparation and organization.</p>
+<label>
+
+<span data-t="Brief description (optional)|Descripción breve (opcional)|Ti deskripsyon (opsyonèl)|Brève description (facultative)"></span>
+
+<textarea name="notes"
+rows="3"
+maxlength="500"></textarea>
+
+</label>
+
+<p data-t="Do not enter SSNs, A-Numbers, payment details or confidential documents.|No introduzca números de seguro social, números A, datos de pago ni documentos confidenciales.|Pa mete SSN, A-Number, enfòmasyon peman oswa dokiman konfidansyèl.|Ne saisissez pas de numéros sensibles, de données de paiement ni de documents confidentiels."></p>
+
+<div class="actions">
+
+<button type="submit"
+data-t="PREPARE REQUEST|PREPARAR SOLICITUD|PREPARE DEMANN|PRÉPARER LA DEMANDE"></button>
+
+<button type="reset"
+data-t="CLEAR|BORRAR|EFASE|EFFACER"></button>
+
 </div>
 
-<div class="service-box">
-<span>🗽</span>
-<strong>IMMIGRATION</strong>
-<p>Immigration document-preparation services.</p>
-</div>
-
-<div class="service-box">
-<span>⚖️</span>
-<strong>EOIR + BIA</strong>
-<p>Administrative case-document organization.</p>
-</div>
-
-<div class="service-box">
-<span>🛡️</span>
-<strong>INSURANCE</strong>
-<p>Insurance service navigation and appointments.</p>
-</div>
-
-<div class="service-box">
-<span>🏠</span>
-<strong>REAL ESTATE</strong>
-<p>Property and real-estate service requests.</p>
-</div>
-
-<div class="service-box">
-<span>💼</span>
-<strong>BUSINESS</strong>
-<p>Business administrative service requests.</p>
-</div>
-
-<div class="service-box">
-<span>🌎</span>
-<strong>APOSTILLE</strong>
-<p>Apostille document-preparation requests.</p>
-</div>
-
-<div class="service-box">
-<span>✈️</span>
-<strong>TRAVEL + DMV</strong>
-<p>Travel and DMV administrative support.</p>
-</div>
-
-<div class="service-box">
-<span>📈</span>
-<strong>CREDIT</strong>
-<p>Credit-report organization and support.</p>
-</div>
-
-<div class="service-box">
-<span>📑</span>
-<strong>DIVORCE DOCUMENTS</strong>
-<p>Supported administrative document preparation.</p>
-</div>
-
-<div class="service-box">
-<span>🤖</span>
-<strong>AI SERVICES</strong>
-<p>Digital AI assistance and service navigation.</p>
-</div>
+</form>
 
 </section>
 
-<section class="booking-section" id="appointment-center">
+<section class="panel" id="preview" hidden>
 
-<div class="booking-header">
+<h2 data-t="REVIEW YOUR REQUEST|REVISAR SOLICITUD|VERIFYE DEMANN OU|VÉRIFIER LA DEMANDE"></h2>
 
-<div class="eyebrow">MAXIMAX APPOINTMENT REQUEST</div>
+<textarea id="summary"
+rows="12"
+readonly
+aria-label="Appointment request"></textarea>
 
-<h2
-data-en="REQUEST AN APPOINTMENT"
-data-es="SOLICITAR UNA CITA"
-data-ht="MANDE YON RANDEVOU">
-REQUEST AN APPOINTMENT
-</h2>
+<div class="actions">
 
-<p
-data-en="Enter your service request and preferred date. This form saves an appointment request on your device; it does not automatically confirm an appointment."
-data-es="Ingrese el servicio que necesita y su fecha preferida. Este formulario guarda una solicitud de cita en su dispositivo; no confirma automáticamente una cita."
-data-ht="Antre sèvis ou bezwen ak dat ou prefere. Fòm sa a sove yon demann randevou sou aparèy ou; li pa konfime randevou a otomatikman.">
-Enter your service request and preferred date. This form saves an appointment request on your device; it does not automatically confirm an appointment.
-</p>
+<a class="btn"
+id="emailRequest"
+href="mailto:bss1815promaxdmp@gmail.com"
+data-t="OPEN EMAIL TO SEND|ABRIR CORREO PARA ENVIAR|OUVRI IMÈL POU VOYE|OUVRIR LE COURRIEL"></a>
 
-</div>
-
-<div class="booking-form">
-
-<div class="form-row">
-
-<div>
-<label for="clientName" data-en="FULL NAME" data-es="NOMBRE COMPLETO" data-ht="NON KONPLÈ">FULL NAME</label>
-<input type="text" id="clientName" autocomplete="name" placeholder="Your name">
-</div>
-
-<div>
-<label for="clientPhone" data-en="PHONE" data-es="TELÉFONO" data-ht="TELEFÒN">PHONE</label>
-<input type="tel" id="clientPhone" autocomplete="tel" placeholder="Phone number">
-</div>
+<button type="button"
+id="copy"
+data-t="COPY REQUEST|COPIAR SOLICITUD|KOPYE DEMANN|COPIER LA DEMANDE"></button>
 
 </div>
 
-<div class="form-row">
+<p id="status" role="status"></p>
 
-<div>
-<label for="clientEmail">EMAIL</label>
-<input type="email" id="clientEmail" autocomplete="email" placeholder="Email address">
-</div>
+<p data-t="This is a request, not a confirmed booking. Send the email yourself and wait for confirmation.|Es una solicitud, no una cita confirmada. Envíe el correo y espere confirmación.|Se yon demann, se pa yon randevou konfime. Voye imèl la epi tann konfimasyon.|Ceci est une demande, pas une réservation confirmée. Envoyez le courriel et attendez la confirmation."></p>
 
-<div>
-<label for="appointmentService" data-en="SERVICE" data-es="SERVICIO" data-ht="SÈVIS">SERVICE</label>
+</section>
 
-<select id="appointmentService">
-<option value="">Select Service</option>
-<option value="Notary">Notary</option>
-<option value="Taxes">Taxes</option>
-<option value="Immigration">Immigration</option>
-<option value="EOIR + BIA">EOIR + BIA</option>
-<option value="Insurance">Insurance</option>
-<option value="Real Estate">Real Estate</option>
-<option value="Business">Business</option>
-<option value="Apostille">Apostille</option>
-<option value="Travel + DMV">Travel + DMV</option>
-<option value="Form Help">Form Help</option>
-<option value="Credit Review">Credit Review</option>
-<option value="Non-Contested Divorce Documents">Non-Contested Divorce Documents</option>
-<option value="Translation">Translation</option>
-<option value="AI Assistance">AI Assistance</option>
-<option value="Other">Other</option>
-</select>
+<section class="panel" id="contact">
 
-</div>
+<h2>CONTACT MAXIMAX</h2>
 
-</div>
+<div class="actions">
 
-<div class="form-row">
-
-<div>
-<label for="appointmentDate"
-data-en="PREFERRED DATE"
-data-es="FECHA PREFERIDA"
-data-ht="DAT OU PREFERE">
-PREFERRED DATE
-</label>
-
-<input type="date" id="appointmentDate">
-</div>
-
-<div>
-<label for="appointmentTime"
-data-en="PREFERRED TIME"
-data-es="HORA PREFERIDA"
-data-ht="LÈ OU PREFERE">
-PREFERRED TIME
-</label>
-
-<select id="appointmentTime">
-<option value="">Select Time</option>
-<option value="Morning">Morning</option>
-<option value="Afternoon">Afternoon</option>
-<option value="Evening">Evening</option>
-</select>
-</div>
-
-</div>
-
-<div class="form-row">
-
-<div>
-<label for="appointmentType"
-data-en="APPOINTMENT TYPE"
-data-es="TIPO DE CITA"
-data-ht="TIP RANDEVOU">
-APPOINTMENT TYPE
-</label>
-
-<select id="appointmentType">
-<option value="Phone">Phone</option>
-<option value="Virtual">Virtual</option>
-<option value="In Person">In Person</option>
-</select>
-</div>
-
-<div>
-<label for="languagePreference"
-data-en="PREFERRED LANGUAGE"
-data-es="IDIOMA PREFERIDO"
-data-ht="LANG OU PREFERE">
-PREFERRED LANGUAGE
-</label>
-
-<select id="languagePreference">
-<option value="English">English</option>
-<option value="Spanish">Español</option>
-<option value="Haitian Creole">Kreyòl Ayisyen</option>
-</select>
-</div>
-
-</div>
-
-<label for="appointmentNotes"
-data-en="SERVICE NOTES"
-data-es="NOTAS DEL SERVICIO"
-data-ht="NÒT SOU SÈVIS">
-SERVICE NOTES
-</label>
-
-<textarea
-id="appointmentNotes"
-placeholder="Briefly describe the service you need. Do not enter Social Security numbers, passwords, complete bank-account numbers or other highly sensitive information."></textarea>
-
-<button
-type="button"
-class="btn primary"
-id="saveAppointment"
-data-en="SAVE APPOINTMENT REQUEST"
-data-es="GUARDAR SOLICITUD DE CITA"
-data-ht="SOVE DEMANN RANDEVOU">
-SAVE APPOINTMENT REQUEST
-</button>
-
-<div class="booking-result" id="bookingResult">
-
-<h3
-data-en="APPOINTMENT REQUEST SAVED"
-data-es="SOLICITUD DE CITA GUARDADA"
-data-ht="DEMANN RANDEVOU SOVE">
-APPOINTMENT REQUEST SAVED
-</h3>
-
-<p id="bookingResultText"></p>
-
-<div class="hero-buttons">
-
-<a href="tel:+14076405166" class="btn primary">
-📞 CALL MAXIMAX
+<a class="btn" href="tel:+14076405166">
+(407) 640-5166
 </a>
 
-<a href="./document-checklist.html" class="btn outline">
-📋 PREPARE DOCUMENTS
+<a class="btn" href="tel:+13175381150">
+(317) 538-1150
+</a>
+
+<a class="btn" href="tel:+15162168494">
+(516) 216-8494
+</a>
+
+<a class="btn"
+href="mailto:bss1815promaxdmp@gmail.com">
+EMAIL
 </a>
 
 </div>
 
-</div>
-
-</div>
 </section>
 
-<section class="saved-section">
-
-<h2
-data-en="SAVED APPOINTMENT REQUESTS"
-data-es="SOLICITUDES DE CITAS GUARDADAS"
-data-ht="DEMANN RANDEVOU SOVE">
-SAVED APPOINTMENT REQUESTS
-</h2>
-
-<p
-data-en="Appointment requests saved on this browser will appear below."
-data-es="Las solicitudes de citas guardadas en este navegador aparecerán aquí."
-data-ht="Demann randevou ki sove nan navigatè sa a ap parèt anba a.">
-Appointment requests saved on this browser will appear below.
-</p>
-
-<div class="appointment-list" id="appointmentList"></div>
-
-</section>
-
-<section class="preparation-section">
-
-<h2
-data-en="APPOINTMENT PREPARATION"
-data-es="PREPARACIÓN PARA LA CITA"
-data-ht="PREPARASYON RANDEVOU">
-APPOINTMENT PREPARATION
-</h2>
-
-<div class="preparation-grid">
-
-<div class="preparation-box">
-<span>🪪</span>
-<strong>IDENTIFICATION</strong>
-<p>Bring or prepare applicable identification.</p>
-</div>
-
-<div class="preparation-box">
-<span>📂</span>
-<strong>DOCUMENTS</strong>
-<p>Organize documents related to the requested service.</p>
-</div>
-
-<div class="preparation-box">
-<span>📬</span>
-<strong>NOTICES</strong>
-<p>Prepare relevant letters, notices or correspondence.</p>
-</div>
-
-<div class="preparation-box">
-<span>❓</span>
-<strong>QUESTIONS</strong>
-<p>Prepare a list of questions before the appointment.</p>
-</div>
-
-</div>
-</section>
-
-<section class="pathway">
-
-<h2
-data-en="APPOINTMENT PATHWAY"
-data-es="PROCESO DE CITA"
-data-ht="CHEMEN RANDEVOU">
-APPOINTMENT PATHWAY
-</h2>
-
-<div class="pathway-grid">
-
-<div class="pathway-step">
-<div class="step-number">1</div>
-<strong data-en="SELECT SERVICE" data-es="SELECCIONAR SERVICIO" data-ht="CHWAZI SÈVIS">SELECT SERVICE</strong>
-<p>Choose the Maximax service you need.</p>
-</div>
-
-<div class="pathway-step">
-<div class="step-number">2</div>
-<strong data-en="REQUEST" data-es="SOLICITAR" data-ht="MANDE">REQUEST</strong>
-<p>Enter your preferred appointment information.</p>
-</div>
-
-<div class="pathway-step">
-<div class="step-number">3</div>
-<strong data-en="PREPARE" data-es="PREPARAR" data-ht="PREPARE">PREPARE</strong>
-<p>Organize applicable documents before the appointment.</p>
-</div>
-
-<div class="pathway-step">
-<div class="step-number">4</div>
-<strong data-en="CONFIRM" data-es="CONFIRMAR" data-ht="KONFIME">CONFIRM</strong>
-<p>Contact Maximax to obtain actual appointment confirmation.</p>
-</div>
-
-</div>
-</section>
-
-<section class="resource-section">
-
-<h2
-data-en="APPOINTMENT RESOURCES"
-data-es="RECURSOS PARA CITAS"
-data-ht="RESOUS RANDEVOU">
-APPOINTMENT RESOURCES
-</h2>
-
-<div class="resource-grid">
-
-<div class="resource-box">
-<strong>🗂️ DOCUMENT CENTER</strong>
-<p>Create and organize working document files.</p>
-<a href="./document-center.html" class="card-link">OPEN →</a>
-</div>
-
-<div class="resource-box">
-<strong>📋 DOCUMENT CHECKLIST</strong>
-<p>Build a service-specific preparation checklist.</p>
-<a href="./document-checklist.html" class="card-link">OPEN →</a>
-</div>
-
-<div class="resource-box">
-<strong>📝 FORM HELP CENTER</strong>
-<p>Organize supported administrative form requests.</p>
-<a href="./form-helper.html" class="card-link">OPEN →</a>
-</div>
-
-<div class="resource-box">
-<strong>🏛️ GOVERNMENT FORMS</strong>
-<p>Navigate supported government-document categories.</p>
-<a href="./government-forms.html" class="card-link">OPEN →</a>
-</div>
-
-<div class="resource-box">
-<strong>🤖 AI CENTER</strong>
-<p>General digital writing and document organization.</p>
-<a href="./ai-center.html" class="card-link">OPEN →</a>
-</div>
-
-<div class="resource-box">
-<strong>💬 CHAT 24/7</strong>
-<p>Navigate Maximax services digitally.</p>
-<a href="./chat.html" class="card-link">OPEN →</a>
-</div>
-
-</div>
-</section>
-
-<div class="notice">
-
-<strong>IMPORTANT:</strong>
-Saving an appointment request on this page does not create or confirm an actual appointment with Maximax Multi Services. The request is stored locally in this browser unless a live scheduling/backend system is connected later. Contact Maximax at (407) 640-5166 for confirmation. Do not enter passwords, Social Security numbers, complete financial-account numbers or other highly sensitive information in the notes field.
-
-</div>
-
-<div class="back-home">
-<a href="../index.html#services" class="btn outline"
-data-en="← BACK TO ALL SERVICES"
-data-es="← VOLVER A TODOS LOS SERVICIOS"
-data-ht="← RETOUNEN NAN TOUT SÈVIS YO">
-← BACK TO ALL SERVICES
-</a>
-</div>
-
-</div>
 </main>
 
 <footer>
-<div class="container">
 
-<div class="footer-logo">M</div>
+<strong>MAXIMAX MULTI SERVICES</strong>
 
-<h3>MAXIMAX MULTI SERVICES</h3>
+<p>BSS1815 PRO-MAX DMP</p>
 
-<p>PROFESSIONAL SERVICES • DIGITAL SOLUTIONS • AI ASSISTANCE</p>
+<p>BATI POU JODI A • PARE POU DEMEN</p>
 
-<p class="hub-link">Part of BSS1815 PRO-MAX DMP</p>
-
-<p>© <span id="currentYear"></span> Maximax Multi Services</p>
-
-</div>
 </footer>
 
-<script src="../javascript.js"></script>
-
 <script>
-(() => {
 "use strict";
 
-/* =========================================================
-   BASIC PAGE ELEMENTS
-========================================================= */
+const $=id=>document.getElementById(id);
 
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
-const yearElement = document.getElementById("currentYear");
-const languageButtons = document.querySelectorAll(".lang-btn");
+const langs=["en","es","ht","fr"];
 
-if(yearElement){
-  yearElement.textContent = new Date().getFullYear();
+let lang="en";
+
+try{
+
+lang=localStorage.getItem("maximaxLanguage")||"en"
+
+}catch(e){}
+
+if(!langs.includes(lang))lang="en";
+
+const t=s=>s.split("|")[langs.indexOf(lang)];
+
+const services=[
+
+"Notary|Notaría|Notè|Notariat",
+
+"Taxes|Impuestos|Taks|Impôts",
+
+"Immigration assistance|Asistencia migratoria|Asistans imigrasyon|Assistance immigration",
+
+"EOIR + BIA|EOIR + BIA|EOIR + BIA|EOIR + BIA",
+
+"Insurance|Seguros|Asirans|Assurance",
+
+"Real Estate|Bienes raíces|Imobilye|Immobilier",
+
+"Business Formation|Creación de empresas|Kreyasyon biznis|Création d’entreprise",
+
+"Apostille|Apostilla|Apostiy|Apostille",
+
+"Travel + DMV|Viajes + DMV|Vwayaj + DMV|Voyages + DMV",
+
+"Translation|Traducción|Tradiksyon|Traduction",
+
+"Credit education|Educación crediticia|Edikasyon kredi|Éducation au crédit",
+
+"Other service|Otro servicio|Lòt sèvis|Autre service"
+
+];
+
+const methods=[
+
+"Phone|Teléfono|Telefòn|Téléphone",
+
+"Video|Video|Videyo|Vidéo",
+
+"In person|Presencial|An pèsòn|En personne"
+
+];
+
+function options(id,values){
+
+const select=$(id),
+old=select.value;
+
+select.replaceChildren(
+
+new Option(
+
+t("Choose|Elegir|Chwazi|Choisir"),
+
+""
+
+)
+
+);
+
+values.forEach((v,i)=>
+
+select.add(
+new Option(t(v),String(i))
+)
+
+);
+
+select.value=old;
+
 }
 
-if(menuToggle && mainNav){
-  menuToggle.addEventListener("click", () => {
-    mainNav.classList.toggle("open");
-  });
+function today(){
 
-  mainNav.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      mainNav.classList.remove("open");
-    });
-  });
-}
+const d=new Date();
 
-/* =========================================================
-   LANGUAGE SYSTEM — ENG / ESP / KRE
-========================================================= */
-
-const LANGUAGE_KEY = "maximaxLanguage";
-
-function setLanguage(lang){
-
-  if(!["en","es","ht"].includes(lang)){
-    lang = "en";
-  }
-
-  document.documentElement.lang =
-    lang === "ht" ? "ht" : lang;
-
-  document.querySelectorAll("[data-en]").forEach(element => {
-
-    const value = element.getAttribute("data-" + lang);
-
-    if(value){
-      element.textContent = value;
-    }else{
-      element.textContent =
-        element.getAttribute("data-en") || element.textContent;
-    }
-
-  });
-
-  languageButtons.forEach(button => {
-    button.classList.toggle(
-      "active",
-      button.dataset.lang === lang
-    );
-  });
-
-  try{
-    localStorage.setItem(LANGUAGE_KEY,lang);
-  }catch(error){
-    console.warn("Language preference could not be saved.",error);
-  }
+return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`
 
 }
 
-languageButtons.forEach(button => {
+function clearPreview(){
 
-  button.addEventListener("click", () => {
-    setLanguage(button.dataset.lang);
-  });
+$("preview").hidden=true;
+
+$("summary").value="";
+
+$("status").textContent="";
+
+$("emailRequest").href=
+"mailto:bss1815promaxdmp@gmail.com";
+
+}
+
+function render(){
+
+document.documentElement.lang=lang;
+
+document.querySelectorAll("[data-t]")
+.forEach(e=>e.textContent=t(e.dataset.t));
+
+document.querySelectorAll("[data-lang]")
+.forEach(b=>{
+
+b.classList.toggle(
+"active",
+b.dataset.lang===lang
+);
+
+b.setAttribute(
+"aria-pressed",
+String(b.dataset.lang===lang)
+)
 
 });
 
-let savedLanguage = "en";
+options("service",services);
+
+options("method",methods);
+
+$("ai").href=
+"https://bss1815promaxdmp.com/ai-center.html?project=maximax&lang="+lang;
+
+clearPreview();
+
+}
+
+$("date").min=today();
+
+const zone=
+Intl.DateTimeFormat().resolvedOptions().timeZone||
+"America/New_York";
+
+$("zone").value=zone;
+
+$("bookingForm").oninput=clearPreview;
+
+$("bookingForm").onreset=()=>{
+
+clearPreview();
+
+setTimeout(()=>{
+
+$("zone").value=zone
+
+},0)
+
+};
+
+$("bookingForm").onsubmit=e=>{
+
+e.preventDefault();
+
+const d=Object.fromEntries(
+
+new FormData(e.currentTarget)
+
+);
+
+if(
+!d.name.trim()||
+!d.phone.trim()||
+!d.zone.trim()||
+d.date<today()||
+!services[d.service]||
+!methods[d.method]
+)return;
+
+const subject=
+"MAXIMAX — APPOINTMENT REQUEST";
+
+const body=[
+
+subject,
+
+"Name: "+d.name.trim(),
+
+"Email: "+d.email,
+
+"Phone: "+d.phone,
+
+"Service: "+services[d.service].split("|")[0],
+
+"Preferred date: "+d.date,
+
+"Preferred time: "+d.time,
+
+"Time zone: "+d.zone,
+
+"Appointment type: "+methods[d.method].split("|")[0],
+
+"Language: "+lang,
+
+"Notes: "+d.notes,
+
+"Please confirm availability."
+
+].join("\n");
+
+$("summary").value=body;
+
+$("emailRequest").href=
+
+"mailto:bss1815promaxdmp@gmail.com?subject="+
+
+encodeURIComponent(subject)+
+
+"&body="+
+
+encodeURIComponent(body);
+
+$("preview").hidden=false;
+
+$("preview").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+};
+
+$("copy").onclick=async()=>{
 
 try{
-  savedLanguage =
-    localStorage.getItem(LANGUAGE_KEY) || "en";
-}catch(error){
-  savedLanguage = "en";
-}
 
-if(savedLanguage === "fr"){
-  savedLanguage = "en";
-}
+await navigator.clipboard.writeText(
+$("summary").value
+);
 
-setLanguage(savedLanguage);
+$("status").textContent=t(
 
-/* =========================================================
-   APPOINTMENT CENTER
-========================================================= */
+"Copied.|Copiado.|Kopye.|Copié."
 
-const nameInput = document.getElementById("clientName");
-const phoneInput = document.getElementById("clientPhone");
-const emailInput = document.getElementById("clientEmail");
-const serviceInput = document.getElementById("appointmentService");
-const dateInput = document.getElementById("appointmentDate");
-const timeInput = document.getElementById("appointmentTime");
-const typeInput = document.getElementById("appointmentType");
-const languageInput = document.getElementById("languagePreference");
-const notesInput = document.getElementById("appointmentNotes");
-const saveButton = document.getElementById("saveAppointment");
-const result = document.getElementById("bookingResult");
-const resultText = document.getElementById("bookingResultText");
-const appointmentList = document.getElementById("appointmentList");
+)
 
-const STORAGE_KEY = "maximaxAppointmentRequests";
+}catch(e){
 
-function getAppointments(){
+$("summary").focus();
 
-  try{
+$("summary").select();
 
-    const raw =
-      localStorage.getItem(STORAGE_KEY);
+$("status").textContent=t(
 
-    if(!raw){
-      return [];
-    }
+"Press Ctrl+C or Command+C.|Presione Ctrl+C o Command+C.|Peze Ctrl+C oswa Command+C.|Appuyez sur Ctrl+C ou Command+C."
 
-    const saved = JSON.parse(raw);
-
-    return Array.isArray(saved)
-      ? saved
-      : [];
-
-  }catch(error){
-
-    console.warn(
-      "Appointment requests could not be loaded.",
-      error
-    );
-
-    return [];
-
-  }
+)
 
 }
 
-function storeAppointments(items){
+};
 
-  try{
+document.querySelectorAll("[data-lang]")
+.forEach(b=>b.onclick=()=>{
 
-    localStorage.setItem(
-      STORAGE_KEY,
-      JSON.stringify(items)
-    );
+lang=b.dataset.lang;
 
-    return true;
+try{
 
-  }catch(error){
+localStorage.setItem(
+"maximaxLanguage",
+lang
+)
 
-    console.warn(
-      "Appointment requests could not be saved.",
-      error
-    );
+}catch(e){}
 
-    return false;
+render()
 
-  }
+});
 
-}
+render();
 
-function makeElement(tag,text,className){
-
-  const element = document.createElement(tag);
-
-  if(text !== undefined && text !== null){
-    element.textContent = text;
-  }
-
-  if(className){
-    element.className = className;
-  }
-
-  return element;
-
-}
-
-function getCurrentLanguage(){
-
-  try{
-    return localStorage.getItem(LANGUAGE_KEY) || "en";
-  }catch(error){
-    return "en";
-  }
-
-}
-
-function getMessage(type){
-
-  const lang = getCurrentLanguage();
-
-  const messages = {
-
-    required:{
-      en:"Please enter your name, select a service, and provide at least a phone number or email address.",
-      es:"Ingrese su nombre, seleccione un servicio y proporcione al menos un número de teléfono o correo electrónico.",
-      ht:"Tanpri antre non ou, chwazi yon sèvis, epi bay omwen yon nimewo telefòn oswa yon adrès imèl."
-    },
-
-    saved:{
-      en:"Your appointment request has been saved on this device. This is not a confirmed appointment. Please contact Maximax at (407) 640-5166 for confirmation.",
-      es:"Su solicitud de cita se guardó en este dispositivo. Esta no es una cita confirmada. Comuníquese con Maximax al (407) 640-5166 para confirmarla.",
-      ht:"Demann randevou ou sove sou aparèy sa a. Sa pa vle di randevou a konfime. Kontakte Maximax nan (407) 640-5166 pou konfimasyon."
-    },
-
-    saveError:{
-      en:"Your browser did not allow this appointment request to be saved. Please call Maximax at (407) 640-5166.",
-      es:"Su navegador no permitió guardar esta solicitud. Llame a Maximax al (407) 640-5166.",
-      ht:"Navigatè a pa t pèmèt demann randevou a sove. Rele Maximax nan (407) 640-5166."
-    },
-
-    empty:{
-      en:"No appointment requests saved yet.",
-      es:"Todavía no hay solicitudes de citas guardadas.",
-      ht:"Pa gen okenn demann randevou ki sove pou kounye a."
-    }
-
-  };
-
-  return messages[type][lang] || messages[type].en;
-
-}
-
-function renderAppointments(){
-
-  if(!appointmentList){
-    return;
-  }
-
-  const appointments = getAppointments();
-
-  appointmentList.innerHTML = "";
-
-  if(!appointments.length){
-
-    appointmentList.appendChild(
-      makeElement(
-        "div",
-        getMessage("empty"),
-        "empty-message"
-      )
-    );
-
-    return;
-
-  }
-
-  appointments.forEach((appointment,index) => {
-
-    const card =
-      makeElement(
-        "div",
-        "",
-        "appointment-card"
-      );
-
-    const top =
-      makeElement(
-        "div",
-        "",
-        "appointment-top"
-      );
-
-    const content =
-      document.createElement("div");
-
-    content.appendChild(
-      makeElement(
-        "h3",
-        appointment.service || "Maximax Appointment"
-      )
-    );
-
-    content.appendChild(
-      makeElement(
-        "p",
-        "Name: " +
-        (appointment.name || "Not specified")
-      )
-    );
-
-    if(appointment.date){
-      content.appendChild(
-        makeElement(
-          "p",
-          "Preferred Date: " + appointment.date
-        )
-      );
-    }
-
-    if(appointment.time){
-      content.appendChild(
-        makeElement(
-          "p",
-          "Preferred Time: " + appointment.time
-        )
-      );
-    }
-
-    content.appendChild(
-      makeElement(
-        "p",
-        "Appointment Type: " +
-        (appointment.type || "Not specified")
-      )
-    );
-
-    content.appendChild(
-      makeElement(
-        "p",
-        "Language: " +
-        (appointment.language || "Not specified")
-      )
-    );
-
-    if(appointment.phone){
-      content.appendChild(
-        makeElement(
-          "p",
-          "Phone: " + appointment.phone
-        )
-      );
-    }
-
-    if(appointment.email){
-      content.appendChild(
-        makeElement(
-          "p",
-          "Email: " + appointment.email
-        )
-      );
-    }
-
-    if(appointment.notes){
-      content.appendChild(
-        makeElement(
-          "p",
-          "Notes: " + appointment.notes
-        )
-      );
-    }
-
-    if(appointment.savedAt){
-
-      let savedDate = appointment.savedAt;
-
-      try{
-        savedDate =
-          new Date(
-            appointment.savedAt
-          ).toLocaleString();
-      }catch(error){}
-
-      content.appendChild(
-        makeElement(
-          "div",
-          "Saved: " + savedDate,
-          "appointment-meta"
-        )
-      );
-
-    }
-
-    const deleteButton =
-      makeElement(
-        "button",
-        "DELETE",
-        "delete-btn"
-      );
-
-    deleteButton.type = "button";
-
-    deleteButton.addEventListener("click", () => {
-
-      const current = getAppointments();
-
-      const appointmentId = appointment.id;
-
-      let updated;
-
-      if(appointmentId){
-
-        updated = current.filter(
-          item => item.id !== appointmentId
-        );
-
-      }else{
-
-        updated = current.filter(
-          (_,itemIndex) => itemIndex !== index
-        );
-
-      }
-
-      storeAppointments(updated);
-      renderAppointments();
-
-    });
-
-    top.appendChild(content);
-    top.appendChild(deleteButton);
-    card.appendChild(top);
-    appointmentList.appendChild(card);
-
-  });
-
-}
-
-function saveAppointmentRequest(){
-
-  if(
-    !nameInput ||
-    !phoneInput ||
-    !emailInput ||
-    !serviceInput ||
-    !dateInput ||
-    !timeInput ||
-    !typeInput ||
-    !languageInput ||
-    !notesInput ||
-    !result ||
-    !resultText
-  ){
-    return;
-  }
-
-  const name = nameInput.value.trim();
-  const phone = phoneInput.value.trim();
-  const email = emailInput.value.trim();
-  const service = serviceInput.value.trim();
-  const date = dateInput.value;
-  const time = timeInput.value;
-  const type = typeInput.value;
-  const language = languageInput.value;
-  const notes = notesInput.value.trim();
-
-  if(
-    !name ||
-    !service ||
-    (!phone && !email)
-  ){
-
-    result.classList.add("show");
-    resultText.textContent = getMessage("required");
-
-    result.scrollIntoView({
-      behavior:"smooth",
-      block:"nearest"
-    });
-
-    return;
-
-  }
-
-  const appointment = {
-    id:Date.now(),
-    name:name,
-    phone:phone,
-    email:email,
-    service:service,
-    date:date,
-    time:time,
-    type:type,
-    language:language,
-    notes:notes,
-    savedAt:new Date().toISOString()
-  };
-
-  const appointments = getAppointments();
-
-  appointments.unshift(appointment);
-
-  const saved = storeAppointments(appointments);
-
-  result.classList.add("show");
-
-  if(!saved){
-
-    resultText.textContent =
-      getMessage("saveError");
-
-    return;
-
-  }
-
-  resultText.textContent =
-    getMessage("saved");
-
-  nameInput.value = "";
-  phoneInput.value = "";
-  emailInput.value = "";
-  serviceInput.value = "";
-  dateInput.value = "";
-  timeInput.value = "";
-  typeInput.value = "Phone";
-  languageInput.value = "English";
-  notesInput.value = "";
-
-  renderAppointments();
-
-  result.scrollIntoView({
-    behavior:"smooth",
-    block:"nearest"
-  });
-
-}
-
-if(dateInput){
-
-  const today = new Date();
-
-  const year = today.getFullYear();
-
-  const month =
-    String(
-      today.getMonth() + 1
-    ).padStart(2,"0");
-
-  const day =
-    String(
-      today.getDate()
-    ).padStart(2,"0");
-
-  dateInput.min =
-    year + "-" + month + "-" + day;
-
-}
-
-if(saveButton){
-
-  saveButton.addEventListener(
-    "click",
-    saveAppointmentRequest
-  );
-
-}
-
-renderAppointments();
-
-})();
 </script>
 
 </body>
