@@ -1,1573 +1,582 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Credit Repair | Maximax Multi Services</title>
-
-<meta name="description" content="Maximax Multi Services Credit Center — credit education, report organization, dispute-document assistance, debt organization and credit-building resources.">
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#000000">
-
-<link rel="stylesheet" href="../style.css">
+<title>CREDIT REPAIR | MAXIMAX MULTI SERVICES</title>
 
 <style>
-.credit-page{
-  min-height:calc(100vh - 84px);
-  padding:70px 0 90px;
-}
-
-.credit-hero{
-  padding:52px 25px;
-  border:1px solid var(--border-strong);
-  border-radius:30px;
-  text-align:center;
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.25),transparent 45%),
-    linear-gradient(145deg,#000,#120600,#000);
-  box-shadow:var(--glow);
-}
-
-.credit-icon{
-  font-size:4.5rem;
-}
-
-.credit-hero h1{
-  margin-top:18px;
-  color:var(--orange);
-  font-size:clamp(2.8rem,8vw,5.8rem);
-  line-height:.9;
-  text-transform:uppercase;
-}
-
-.credit-hero p{
-  max-width:900px;
-  margin:20px auto 0;
-  line-height:1.75;
-}
-
-.credit-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
-  margin-top:38px;
-}
-
-.credit-card{
-  min-height:235px;
-  display:flex;
-  flex-direction:column;
-  padding:25px;
-  border:1px solid var(--border);
-  border-radius:21px;
-  background:
-    radial-gradient(circle at top right,rgba(255,121,0,.12),transparent 42%),
-    #050200;
-  transition:.25s;
-}
-
-.credit-card:hover{
-  transform:translateY(-5px);
-  border-color:var(--orange);
-  box-shadow:var(--glow);
-}
-
-.credit-card-icon{
-  font-size:2.5rem;
-}
-
-.credit-card h2{
-  margin-top:15px;
-  color:var(--orange);
-  font-size:1rem;
-  text-transform:uppercase;
-}
-
-.credit-card p{
-  margin-top:10px;
-  font-size:.78rem;
-  line-height:1.65;
-}
-
-.credit-card .btn{
-  margin-top:auto;
-}
-
-.credit-center{
-  margin-top:40px;
-  padding:38px 25px;
-  border:1px solid var(--border-strong);
-  border-radius:28px;
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.16),transparent 45%),
-    #050200;
-  box-shadow:var(--glow);
-}
-
-.credit-center-header{
-  text-align:center;
-}
-
-.credit-center-header h2{
-  margin-top:10px;
-  color:var(--orange);
-  font-size:clamp(2rem,6vw,4rem);
-  text-transform:uppercase;
-}
-
-.credit-center-header p{
-  max-width:850px;
-  margin:14px auto 0;
-  line-height:1.7;
-}
-
-.credit-workspace{
-  max-width:1000px;
-  margin:30px auto 0;
-  padding:22px;
-  border:1px solid var(--border);
-  border-radius:22px;
-  background:#000;
-}
-
-.credit-workspace label{
-  display:block;
-  margin-bottom:8px;
-  color:var(--orange);
-  font-size:.70rem;
-  font-weight:1000;
-  text-transform:uppercase;
-}
-
-.credit-workspace select,
-.credit-workspace input,
-.credit-workspace textarea{
-  width:100%;
-  margin-bottom:15px;
-  padding:14px 15px;
-  border:1px solid var(--border);
-  border-radius:14px;
-  outline:none;
-  color:var(--text);
-  background:#050200;
-}
-
-.credit-workspace select:focus,
-.credit-workspace input:focus,
-.credit-workspace textarea:focus{
-  border-color:var(--orange);
-  box-shadow:0 0 15px rgba(255,121,0,.12);
-}
-
-.credit-workspace option{
-  color:var(--text);
-  background:#000;
-}
-
-.credit-workspace input::placeholder,
-.credit-workspace textarea::placeholder{
-  color:var(--text-soft);
-}
-
-.credit-workspace textarea{
-  min-height:120px;
-  resize:vertical;
-}
-
-.form-row{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
-}
+:root{--o:#ff7900;--a:#ffac57}
+*{box-sizing:border-box}
 
-.credit-result{
-  display:none;
-  margin-top:20px;
-  padding:20px;
-  border:1px solid var(--border-strong);
-  border-radius:17px;
-  background:#0b0400;
+body{
+margin:0;
+background:linear-gradient(145deg,#000,#251000,#000);
+color:var(--a);
+font:16px Arial,sans-serif;
+line-height:1.6
 }
 
-.credit-result.show{
-  display:block;
+header,footer{
+text-align:center;
+background:#000;
+padding:24px;
+border-bottom:2px solid var(--o)
 }
 
-.credit-result h3{
-  color:var(--orange);
-  text-transform:uppercase;
+header img{
+width:140px;
+max-width:100%;
+border:2px solid var(--o);
+border-radius:16px
 }
 
-.credit-result p{
-  margin-top:10px;
-  line-height:1.7;
-  font-size:.78rem;
+h1,h2,h3{
+color:var(--o);
+line-height:1.25
 }
 
-.report-section{
-  margin-top:35px;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  background:#050200;
+h1{
+font-size:clamp(28px,5vw,48px)
 }
 
-.report-section h2{
-  color:var(--orange);
-  text-align:center;
-  text-transform:uppercase;
+a{
+color:inherit;
+text-decoration:none
 }
 
-.report-section > p{
-  max-width:850px;
-  margin:13px auto 0;
-  text-align:center;
-  line-height:1.7;
+.actions,nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin:16px 0
 }
 
-.report-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  margin-top:25px;
+button,.btn{
+display:inline-block;
+padding:12px 16px;
+border:1px solid var(--o);
+border-radius:10px;
+background:#160800;
+color:var(--o);
+font:bold 15px Arial;
+cursor:pointer
 }
 
-.report-box{
-  min-height:285px;
-  display:flex;
-  flex-direction:column;
-  padding:23px;
-  border:1px solid var(--border);
-  border-radius:18px;
-  text-align:center;
-  background:#000;
-  transition:.25s;
+button:hover,.btn:hover,button.active{
+background:var(--o);
+color:#000
 }
 
-.report-box:hover{
-  transform:translateY(-4px);
-  border-color:var(--orange);
-  box-shadow:0 0 24px rgba(255,121,0,.16);
+main{
+max-width:1100px;
+margin:auto;
+padding:20px
 }
 
-.report-box span{
-  display:block;
-  font-size:2rem;
+.hero,.panel,.card{
+padding:22px;
+background:linear-gradient(140deg,#291000,#000);
+border:1px solid var(--o);
+border-radius:18px;
+margin-bottom:16px
 }
 
-.report-box strong{
-  display:block;
-  margin-top:10px;
-  color:var(--orange);
-  font-size:.76rem;
+.hero{
+text-align:center;
+border-width:2px
 }
 
-.report-box p{
-  margin-top:8px;
-  margin-bottom:18px;
-  font-size:.70rem;
-  line-height:1.55;
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:12px
 }
 
-.report-actions{
-  display:grid;
-  gap:9px;
-  margin-top:auto;
+label{
+display:block;
+margin:10px 0
 }
 
-.report-actions .btn{
-  width:100%;
-  min-height:46px;
+input[type=checkbox]{
+accent-color:var(--o)
 }
 
-.free-report-box{
-  margin-top:18px;
-  padding:24px;
-  border:1px solid var(--border-strong);
-  border-radius:20px;
-  text-align:center;
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.12),transparent 55%),
-    #000;
+select,input[type=date]{
+display:block;
+width:100%;
+padding:10px;
+background:#000;
+color:var(--a);
+border:1px solid var(--o);
+border-radius:8px;
+font:inherit;
+color-scheme:dark
 }
 
-.free-report-box h3{
-  color:var(--orange);
-  text-transform:uppercase;
+progress{
+width:100%;
+accent-color:var(--o)
 }
 
-.free-report-box p{
-  max-width:760px;
-  margin:10px auto 18px;
-  font-size:.74rem;
-  line-height:1.65;
+footer{
+border-top:2px solid var(--o);
+border-bottom:0
 }
 
-.checklist-section{
-  margin-top:35px;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  background:#050200;
+@media(max-width:600px){
+main{padding:12px}
+.panel{padding:14px}
 }
 
-.checklist-section h2{
-  color:var(--orange);
-  text-align:center;
-  text-transform:uppercase;
-}
-
-.checklist-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:12px;
-  margin-top:25px;
-}
-
-.check-item{
-  padding:17px;
-  border:1px solid var(--border);
-  border-radius:15px;
-  background:#000;
-  text-align:center;
-  font-size:.70rem;
-  font-weight:900;
-}
-
-.check-item span{
-  display:block;
-  margin-bottom:7px;
-  color:var(--orange);
-  font-size:1.4rem;
-}
-
-.pathway{
-  margin-top:35px;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  background:#050200;
-}
-
-.pathway h2{
-  color:var(--orange);
-  text-align:center;
-  text-transform:uppercase;
-}
-
-.pathway-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:13px;
-  margin-top:25px;
-}
-
-.pathway-step{
-  padding:22px 15px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  background:#000;
-  text-align:center;
-}
-
-.step-number{
-  width:44px;
-  height:44px;
-  display:grid;
-  place-items:center;
-  margin:0 auto 12px;
-  border-radius:50%;
-  color:#000;
-  background:var(--orange);
-  font-weight:1000;
-}
-
-.pathway-step strong{
-  display:block;
-  color:var(--orange);
-  font-size:.74rem;
-}
-
-.pathway-step p{
-  margin-top:8px;
-  font-size:.69rem;
-  line-height:1.55;
-}
-
-.education-section{
-  margin-top:35px;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  background:#050200;
-}
-
-.education-section h2{
-  color:var(--orange);
-  text-align:center;
-  text-transform:uppercase;
-}
-
-.education-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  margin-top:25px;
-}
-
-.education-box{
-  padding:22px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  background:#000;
-}
-
-.education-box strong{
-  display:block;
-  color:var(--orange);
-  margin-bottom:8px;
-}
-
-.education-box p{
-  font-size:.74rem;
-  line-height:1.6;
-}
-
-.action-box{
-  margin-top:35px;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  text-align:center;
-  background:#050200;
-}
-
-.action-box h2{
-  margin-top:10px;
-  color:var(--orange);
-  text-transform:uppercase;
-}
-
-.action-box p{
-  max-width:800px;
-  margin:14px auto 0;
-  line-height:1.7;
-}
-
-.notice{
-  margin-top:30px;
-  padding:18px;
-  border-left:4px solid var(--orange);
-  border-radius:10px;
-  background:#0b0400;
-  font-size:.75rem;
-  line-height:1.65;
-}
-
-.back-home{
-  margin-top:30px;
-  text-align:center;
-}
-
-@media(max-width:1000px){
-  .credit-grid,
-  .report-grid,
-  .education-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .checklist-grid,
-  .pathway-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-}
-
-@media(max-width:700px){
-  .credit-grid,
-  .report-grid,
-  .education-grid,
-  .checklist-grid,
-  .pathway-grid,
-  .form-row{
-    grid-template-columns:1fr;
-  }
-}
 </style>
 </head>
 
 <body>
 
-<div class="top-bar">
-MAXIMAX MULTI SERVICES • CREDIT CENTER
-</div>
-
 <header>
 
-<div class="container header-inner">
+<img src="/maximax-multi-services.png"
+alt="MAXIMAX MULTI SERVICES">
 
-<a href="../index.html" class="brand">
+<h2>MAXIMAX MULTI SERVICES</h2>
 
-<div class="brand-mark">M</div>
+<p>BSS1815 PRO-MAX DMP</p>
 
-<div class="brand-text">
-<strong>MAXIMAX</strong>
-<span>MULTI SERVICES</span>
+<div class="actions">
+
+<button data-lang="en">ENG</button>
+
+<button data-lang="es">ESP</button>
+
+<button data-lang="ht">KRE</button>
+
+<button data-lang="fr">FRA</button>
+
 </div>
 
+<nav>
+
+<a class="btn" href="../index.html"
+data-t="HOME|INICIO|AKÈY|ACCUEIL"></a>
+
+<a class="btn" href="#resources"
+data-t="RESOURCES|RECURSOS|RESOUS|RESSOURCES"></a>
+
+<a class="btn" href="#tracker">
+TRACKER
 </a>
 
-<nav id="mainNav">
-
-<a href="../index.html">HOME</a>
-<a href="../index.html#services">SERVICES</a>
-<a href="#credit-center">CREDIT CENTER</a>
-<a href="./ai-center.html">AI CENTER</a>
-<a href="../index.html#contact">CONTACT</a>
-
-</nav>
-
-<div class="header-actions">
-
-<div class="language-switch">
-
-<button class="lang-btn active" data-lang="en">ENG</button>
-<button class="lang-btn" data-lang="fr">FRA</button>
-<button class="lang-btn" data-lang="ht">KRE</button>
-
-</div>
-
-<button id="menuToggle" class="menu-toggle">☰</button>
-
-</div>
-
-</div>
-
-</header>
-
-
-<main class="credit-page">
-
-<div class="container">
-
-
-<section class="credit-hero">
-
-<div class="credit-icon">
-📈
-</div>
-
-<div class="eyebrow">
-MAXIMAX FINANCIAL DOCUMENT CENTER
-</div>
-
-<h1
-data-en="CREDIT REPAIR"
-data-fr="RÉPARATION DE CRÉDIT"
-data-ht="REPARASYON KREDI">
-CREDIT REPAIR
-</h1>
-
-<p
-data-en="Organize your credit information, review credit-report items, prepare supported dispute documentation and build a clearer credit-improvement plan."
-data-fr="Organisez vos informations de crédit, examinez les éléments de vos rapports, préparez les documents de contestation pris en charge et construisez un plan d'amélioration du crédit."
-data-ht="Òganize enfòmasyon kredi ou, revize sa ki sou rapò kredi yo, prepare dokiman kontestasyon sistèm nan sipòte epi bati yon plan pou amelyore kredi ou.">
-Organize your credit information, review credit-report items, prepare supported dispute documentation and build a clearer credit-improvement plan.
-</p>
-
-<div class="hero-buttons">
-
-<a href="#credit-center" class="btn primary"
-data-en="START CREDIT REVIEW"
-data-fr="COMMENCER L'EXAMEN"
-data-ht="KÒMANSE REVIZYON KREDI">
-START CREDIT REVIEW
-</a>
-
-<a href="#credit-education" class="btn outline"
-data-en="CREDIT EDUCATION"
-data-fr="ÉDUCATION CRÉDIT"
-data-ht="EDIKASYON KREDI">
-CREDIT EDUCATION
-</a>
-
-</div>
-
-</section>
-
-
-<section class="credit-grid">
-
-<div class="credit-card">
-
-<div class="credit-card-icon">📊</div>
-
-<h2
-data-en="CREDIT REPORT REVIEW"
-data-fr="EXAMEN DU RAPPORT"
-data-ht="REVIZYON RAPÒ KREDI">
-CREDIT REPORT REVIEW
-</h2>
-
-<p
-data-en="Organize information appearing on your credit reports and identify items you want to review."
-data-fr="Organisez les informations figurant sur vos rapports de crédit et identifiez les éléments à examiner."
-data-ht="Òganize enfòmasyon ki sou rapò kredi ou epi idantifye sa ou vle revize.">
-Organize information appearing on your credit reports and identify items you want to review.
-</p>
-
-<a href="#credit-center" class="btn outline">
-START REVIEW
-</a>
-
-</div>
-
-
-<div class="credit-card">
-
-<div class="credit-card-icon">📝</div>
-
-<h2
-data-en="DISPUTE DOCUMENT SUPPORT"
-data-fr="DOCUMENTS DE CONTESTATION"
-data-ht="DOKIMAN KONTESTASYON">
-DISPUTE DOCUMENT SUPPORT
-</h2>
-
-<p
-data-en="Organize supporting information for disputes involving credit-report information you believe may be inaccurate or incomplete."
-data-fr="Organisez les informations justificatives pour contester des données de crédit que vous estimez inexactes ou incomplètes."
-data-ht="Òganize enfòmasyon sipò pou konteste enfòmasyon kredi ou kwè ki pa egzak oswa ki pa konplè.">
-Organize supporting information for disputes involving credit-report information you believe may be inaccurate or incomplete.
-</p>
-
-<a href="../index.html#form-help-center" class="btn outline">
-FORM CENTER
-</a>
-
-</div>
-
-
-<div class="credit-card">
-
-<div class="credit-card-icon">💳</div>
-
-<h2
-data-en="ACCOUNT ORGANIZATION"
-data-fr="ORGANISATION DES COMPTES"
-data-ht="ÒGANIZASYON KONT">
-ACCOUNT ORGANIZATION
-</h2>
-
-<p
-data-en="Create a clearer list of credit accounts, balances, payment information and items requiring attention."
-data-fr="Créez une liste claire des comptes de crédit, soldes, paiements et éléments nécessitant votre attention."
-data-ht="Kreye yon lis klè kont kredi, balans, enfòmasyon peman ak sa ki bezwen atansyon.">
-Create a clearer list of credit accounts, balances, payment information and items requiring attention.
-</p>
-
-<a href="#credit-center" class="btn outline">
-ORGANIZE
-</a>
-
-</div>
-
-
-<div class="credit-card">
-
-<div class="credit-card-icon">📅</div>
-
-<h2
-data-en="PAYMENT ORGANIZATION"
-data-fr="ORGANISATION DES PAIEMENTS"
-data-ht="ÒGANIZASYON PEMAN">
-PAYMENT ORGANIZATION
-</h2>
-
-<p
-data-en="Organize payment dates and account information to support consistent account management."
-data-fr="Organisez les dates de paiement et les informations de compte pour une gestion plus régulière."
-data-ht="Òganize dat peman ak enfòmasyon kont pou ede w jere kont yo regilyèman.">
-Organize payment dates and account information to support consistent account management.
-</p>
-
-<a href="#credit-education" class="btn outline">
-LEARN MORE
-</a>
-
-</div>
-
-
-<div class="credit-card">
-
-<div class="credit-card-icon">🧠</div>
-
-<h2
-data-en="CREDIT EDUCATION"
-data-fr="ÉDUCATION CRÉDIT"
-data-ht="EDIKASYON KREDI">
-CREDIT EDUCATION
-</h2>
-
-<p
-data-en="Learn general information about payment history, utilization, credit inquiries, account age and credit-report monitoring."
-data-fr="Découvrez des informations générales sur l'historique des paiements, l'utilisation, les demandes de crédit et le suivi des rapports."
-data-ht="Aprann enfòmasyon jeneral sou istwa peman, itilizasyon kredi, demann kredi, laj kont ak siveyans rapò kredi.">
-Learn general information about payment history, utilization, credit inquiries, account age and credit-report monitoring.
-</p>
-
-<a href="#credit-education" class="btn outline">
-OPEN EDUCATION
-</a>
-
-</div>
-
-
-<div class="credit-card">
-
-<div class="credit-card-icon">🤖</div>
-
-<h2
-data-en="AI DOCUMENT ASSISTANCE"
-data-fr="ASSISTANCE DOCUMENTAIRE IA"
-data-ht="ASISTANS DOKIMAN AI">
-AI DOCUMENT ASSISTANCE
-</h2>
-
-<p
-data-en="Use Maximax AI to help organize general letters, summaries, questions and credit-related document information."
-data-fr="Utilisez Maximax AI pour organiser des lettres, résumés, questions et informations générales liées au crédit."
-data-ht="Sèvi ak Maximax AI pou òganize lèt, rezime, kesyon ak enfòmasyon jeneral sou dokiman kredi.">
-Use Maximax AI to help organize general letters, summaries, questions and credit-related document information.
-</p>
-
-<a href="./ai-center.html" class="btn outline">
+<a class="btn" id="ai"
+href="https://bss1815promaxdmp.com/ai-center.html?project=maximax&amp;lang=en">
 AI CENTER
 </a>
 
-</div>
+</nav>
 
-</section>
+</header>
 
+<main>
 
-<section class="credit-center" id="credit-center">
+<section class="hero">
 
-<div class="credit-center-header">
+<strong>16 — MAXIMAX MULTI SERVICES</strong>
 
-<div class="eyebrow">
-MAXIMAX CREDIT ORGANIZER
-</div>
+<h1>CREDIT REPAIR</h1>
 
-<h2
-data-en="CREDIT REVIEW WORKSPACE"
-data-fr="ESPACE D'EXAMEN DU CRÉDIT"
-data-ht="ESPAS REVIZYON KREDI">
-CREDIT REVIEW WORKSPACE
-</h2>
+<p data-t="Credit education and report review tools.|Educación crediticia y revisión de informes.|Edikasyon kredi ak zouti pou verifye rapò kredi.|Éducation au crédit et vérification des rapports."></p>
 
-<p
-data-en="Use this workspace to organize a credit-report item you want to review. Do not enter Social Security numbers, passwords or complete account numbers."
-data-fr="Utilisez cet espace pour organiser un élément de rapport de crédit à examiner. N'entrez pas de numéro de sécurité sociale, mot de passe ou numéro de compte complet."
-data-ht="Sèvi ak espas sa a pou òganize yon bagay sou rapò kredi ou vle revize. Pa antre nimewo Social Security, modpas oswa nimewo kont konplè.">
-Use this workspace to organize a credit-report item you want to review. Do not enter Social Security numbers, passwords or complete account numbers.
-</p>
-
-</div>
-
-
-<div class="credit-workspace">
-
-<div class="form-row">
-
-<div>
-
-<label for="creditBureau">
-CREDIT BUREAU
-</label>
-
-<select id="creditBureau">
-
-<option value="">
-Select
-</option>
-
-<option value="Experian">
-Experian
-</option>
-
-<option value="Equifax">
-Equifax
-</option>
-
-<option value="TransUnion">
-TransUnion
-</option>
-
-<option value="Multiple">
-Multiple Reports
-</option>
-
-</select>
-
-</div>
-
-
-<div>
-
-<label for="itemType">
-ITEM TYPE
-</label>
-
-<select id="itemType">
-
-<option value="">
-Select
-</option>
-
-<option value="Account">
-Account
-</option>
-
-<option value="Collection">
-Collection
-</option>
-
-<option value="Late Payment">
-Late Payment
-</option>
-
-<option value="Inquiry">
-Inquiry
-</option>
-
-<option value="Personal Information">
-Personal Information
-</option>
-
-<option value="Public Record">
-Public Record
-</option>
-
-<option value="Other">
-Other
-</option>
-
-</select>
-
-</div>
-
-</div>
-
-
-<div class="form-row">
-
-<div>
-
-<label for="creditorName">
-CREDITOR / COMPANY
-</label>
-
-<input
-type="text"
-id="creditorName"
-placeholder="Company or creditor name">
-
-</div>
-
-
-<div>
-
-<label for="accountReference">
-ACCOUNT REFERENCE
-</label>
-
-<input
-type="text"
-id="accountReference"
-placeholder="Last 4 digits only, if needed"
-maxlength="4"
-inputmode="numeric">
-
-</div>
-
-</div>
-
-
-<label for="creditIssue">
-WHAT DO YOU WANT TO REVIEW?
-</label>
-
-<textarea
-id="creditIssue"
-placeholder="Describe the item and why you want to review it. Do not enter passwords, Social Security numbers or complete account numbers."></textarea>
-
-
-<button
-type="button"
-class="btn primary"
-id="prepareCreditReview">
-PREPARE REVIEW
-</button>
-
-
-<div class="credit-result" id="creditResult">
-
-<h3>
-CREDIT REVIEW READY
-</h3>
-
-<p id="creditResultText"></p>
-
-<div class="hero-buttons">
-
-<a href="../index.html#form-help-center" class="btn primary">
-📝 FORM HELP CENTER
-</a>
-
-<a href="./ai-center.html" class="btn outline">
-🤖 AI CENTER
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section class="report-section" id="credit-report-center">
-
-<h2
-data-en="CREDIT REPORT CENTER"
-data-fr="CENTRE DES RAPPORTS DE CRÉDIT"
-data-ht="SANT RAPÒ KREDI">
-CREDIT REPORT CENTER
-</h2>
-
-<p
-data-en="Access official consumer credit-report and dispute resources for Experian, Equifax and TransUnion."
-data-fr="Accédez aux ressources officielles de rapport de crédit et de contestation pour Experian, Equifax et TransUnion."
-data-ht="Antre dirèkteman nan resous ofisyèl rapò kredi ak kontestasyon Experian, Equifax ak TransUnion.">
-Access official consumer credit-report and dispute resources for Experian, Equifax and TransUnion.
-</p>
-
-
-<div class="report-grid">
-
-<div class="report-box">
-
-<span>📊</span>
-
-<strong>EXPERIAN</strong>
-
-<p>
-Review Experian credit information or open the official Experian dispute center.
-</p>
-
-<div class="report-actions">
-
-<a
-href="https://www.experian.com/help/dispute-credit/"
-target="_blank"
-rel="noopener noreferrer"
-class="btn primary">
-OPEN EXPERIAN
-</a>
-
-</div>
-
-</div>
-
-
-<div class="report-box">
-
-<span>📊</span>
-
-<strong>EQUIFAX</strong>
-
-<p>
-Access myEquifax to review Equifax consumer credit services and dispute information.
-</p>
-
-<div class="report-actions">
-
-<a
-href="https://my.equifax.com/"
-target="_blank"
-rel="noopener noreferrer"
-class="btn primary">
-OPEN EQUIFAX
-</a>
-
-</div>
-
-</div>
-
-
-<div class="report-box">
-
-<span>📊</span>
-
-<strong>TRANSUNION</strong>
-
-<p>
-Review TransUnion credit information or open the official TransUnion dispute center.
-</p>
-
-<div class="report-actions">
-
-<a
-href="https://www.transunion.com/credit-disputes/dispute-your-credit"
-target="_blank"
-rel="noopener noreferrer"
-class="btn primary">
-OPEN TRANSUNION
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-
-<div class="free-report-box">
-
-<h3>
-📄 FREE CREDIT REPORTS
-</h3>
-
-<p>
-Use the federally authorized source to request your free credit reports from Experian, Equifax and TransUnion.
-</p>
-
-<a
+<a class="btn"
 href="https://www.annualcreditreport.com/"
 target="_blank"
 rel="noopener noreferrer"
-class="btn primary">
-GET FREE CREDIT REPORTS
+data-t="GET FREE CREDIT REPORTS|INFORMES GRATUITOS|JWENN RAPÒ KREDI GRATIS|RAPPORTS GRATUITS"></a>
+
+</section>
+
+<section class="panel" id="resources">
+
+<h2 data-t="OFFICIAL RESOURCES|RECURSOS OFICIALES|RESOUS OFISYÈL|RESSOURCES OFFICIELLES"></h2>
+
+<div class="grid">
+
+<a class="card"
+href="https://www.annualcreditreport.com/"
+target="_blank"
+rel="noopener noreferrer">
+
+<h3>AnnualCreditReport.com</h3>
+
+<p>EQUIFAX • EXPERIAN • TRANSUNION</p>
+
+</a>
+
+<a class="card"
+href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+target="_blank"
+rel="noopener noreferrer">
+
+<h3>CFPB</h3>
+
+<p data-t="Dispute report errors|Disputar errores|Konteste erè nan rapò|Contester les erreurs"></p>
+
+</a>
+
+<a class="card"
+href="https://consumer.ftc.gov/articles/fixing-your-credit-faqs"
+target="_blank"
+rel="noopener noreferrer">
+
+<h3>FTC</h3>
+
+<p data-t="Credit education|Educación crediticia|Edikasyon kredi|Éducation au crédit"></p>
+
+</a>
+
+<a class="card"
+href="https://www.identitytheft.gov/"
+target="_blank"
+rel="noopener noreferrer">
+
+<h3>IdentityTheft.gov</h3>
+
+<p data-t="Actual identity theft assistance|Ayuda por robo de identidad real|Èd pou vòl idantite reyèl|Aide en cas de vol d’identité réel"></p>
+
 </a>
 
 </div>
 
 </section>
 
+<section class="panel">
 
-<section class="checklist-section">
+<h2 data-t="CREDIT REVIEW CHECKLIST|LISTA DE REVISIÓN|LIS VERIFIKASYON KREDI|LISTE DE VÉRIFICATION"></h2>
 
-<h2
-data-en="CREDIT REVIEW CHECKLIST"
-data-fr="LISTE DE VÉRIFICATION"
-data-ht="LIS REVIZYON KREDI">
-CREDIT REVIEW CHECKLIST
-</h2>
+<div id="checks"></div>
 
+<progress id="progress"
+max="5"
+value="0"></progress>
 
-<div class="checklist-grid">
+<p id="count" role="status"></p>
 
-<div class="check-item">
-<span>✓</span>
-PERSONAL INFORMATION
-</div>
-
-<div class="check-item">
-<span>✓</span>
-OPEN ACCOUNTS
-</div>
-
-<div class="check-item">
-<span>✓</span>
-CLOSED ACCOUNTS
-</div>
-
-<div class="check-item">
-<span>✓</span>
-PAYMENT HISTORY
-</div>
-
-<div class="check-item">
-<span>✓</span>
-COLLECTION ITEMS
-</div>
-
-<div class="check-item">
-<span>✓</span>
-CREDIT INQUIRIES
-</div>
-
-<div class="check-item">
-<span>✓</span>
-ACCOUNT BALANCES
-</div>
-
-<div class="check-item">
-<span>✓</span>
-POTENTIAL ERRORS
-</div>
-
-</div>
+<button type="button" id="reset"
+data-t="RESET CHECKLIST|REINICIAR LISTA|REKÒMANSE LIS|RÉINITIALISER"></button>
 
 </section>
 
+<section class="panel" id="tracker">
 
-<section class="pathway">
+<h2 data-t="REPORT REVIEW TRACKER|SEGUIMIENTO DE INFORMES|SWIVI RAPÒ KREDI|SUIVI DES RAPPORTS"></h2>
 
-<h2
-data-en="CREDIT IMPROVEMENT PATHWAY"
-data-fr="PARCOURS D'AMÉLIORATION DU CRÉDIT"
-data-ht="CHEMEN AMELYORASYON KREDI">
-CREDIT IMPROVEMENT PATHWAY
-</h2>
+<p data-t="Only review status and dates are saved locally in this browser. Do not enter account numbers or personal identifiers.|Solo estados y fechas se guardan en este navegador. No ingrese datos personales.|Se estati ak dat sèlman ki rete nan navigatè sa a. Pa mete nimewo kont ni enfòmasyon pèsonèl.|Seuls les statuts et dates sont enregistrés dans ce navigateur. Ne saisissez aucune donnée personnelle."></p>
 
+<div class="grid" id="bureaus"></div>
 
-<div class="pathway-grid">
-
-<div class="pathway-step">
-
-<div class="step-number">1</div>
-
-<strong
-data-en="REVIEW"
-data-fr="EXAMINER"
-data-ht="REVIZE">
-REVIEW
-</strong>
-
-<p
-data-en="Review your available credit-report information."
-data-fr="Examinez les informations disponibles dans vos rapports."
-data-ht="Revize enfòmasyon ki disponib sou rapò kredi ou.">
-Review your available credit-report information.
-</p>
-
-</div>
-
-
-<div class="pathway-step">
-
-<div class="step-number">2</div>
-
-<strong
-data-en="ORGANIZE"
-data-fr="ORGANISER"
-data-ht="ÒGANIZE">
-ORGANIZE
-</strong>
-
-<p
-data-en="Create a clear list of accounts and items needing attention."
-data-fr="Créez une liste claire des comptes et éléments nécessitant votre attention."
-data-ht="Kreye yon lis klè kont ak bagay ki bezwen atansyon.">
-Create a clear list of accounts and items needing attention.
-</p>
-
-</div>
-
-
-<div class="pathway-step">
-
-<div class="step-number">3</div>
-
-<strong
-data-en="ADDRESS"
-data-fr="TRAITER"
-data-ht="JERE">
-ADDRESS
-</strong>
-
-<p
-data-en="Take appropriate steps on inaccurate information or account-management issues."
-data-fr="Prenez les mesures appropriées concernant les informations inexactes ou la gestion des comptes."
-data-ht="Pran etap ki apwopriye pou enfòmasyon ki pa egzak oswa pwoblèm jesyon kont.">
-Take appropriate steps on inaccurate information or account-management issues.
-</p>
-
-</div>
-
-
-<div class="pathway-step">
-
-<div class="step-number">4</div>
-
-<strong
-data-en="MONITOR"
-data-fr="SURVEILLER"
-data-ht="SIVEYE">
-MONITOR
-</strong>
-
-<p
-data-en="Continue monitoring reports, accounts and payment information."
-data-fr="Continuez à surveiller les rapports, comptes et informations de paiement."
-data-ht="Kontinye siveye rapò, kont ak enfòmasyon peman.">
-Continue monitoring reports, accounts and payment information.
-</p>
-
-</div>
-
-</div>
+<p id="notice" role="status"></p>
 
 </section>
 
+<section class="panel">
 
-<section class="education-section" id="credit-education">
+<h2>AI CREDIT EDUCATION</h2>
 
-<h2
-data-en="CREDIT EDUCATION CENTER"
-data-fr="CENTRE D'ÉDUCATION AU CRÉDIT"
-data-ht="SANT EDIKASYON KREDI">
-CREDIT EDUCATION CENTER
-</h2>
+<p data-t="Ask general questions about credit reports and correcting genuine errors. Never share confidential records with AI.|Haga preguntas generales sobre informes y errores reales. No comparta datos confidenciales.|Poze kesyon jeneral sou rapò kredi ak koreksyon vrè erè. Pa pataje dosye konfidansyèl ak AI.|Posez des questions générales sur le crédit et les erreurs réelles. Ne partagez aucune donnée confidentielle."></p>
 
+<a class="btn" id="ai2"
+href="https://bss1815promaxdmp.com/ai-center.html?project=maximax&amp;lang=en">
+OPEN CENTRAL AI CENTER
+</a>
 
-<div class="education-grid">
-
-<div class="education-box">
-
-<strong>📅 PAYMENT HISTORY</strong>
-
-<p>
-Paying accounts as agreed can be an important part of maintaining credit history.
-</p>
-
-</div>
-
-
-<div class="education-box">
-
-<strong>💳 CREDIT UTILIZATION</strong>
-
-<p>
-Credit utilization generally compares revolving balances with available revolving credit limits.
-</p>
-
-</div>
-
-
-<div class="education-box">
-
-<strong>🔎 CREDIT INQUIRIES</strong>
-
-<p>
-Review inquiries on your reports and understand which organizations accessed your credit information.
-</p>
-
-</div>
-
-
-<div class="education-box">
-
-<strong>📈 ACCOUNT HISTORY</strong>
-
-<p>
-Credit reports can contain information about the history and status of credit accounts.
-</p>
-
-</div>
-
-
-<div class="education-box">
-
-<strong>🛡️ IDENTITY INFORMATION</strong>
-
-<p>
-Review personal identifying information appearing on your reports and investigate unfamiliar information.
-</p>
-
-</div>
-
-
-<div class="education-box">
-
-<strong>📊 REGULAR MONITORING</strong>
-
-<p>
-Reviewing your credit reports periodically can help you identify changes or information requiring attention.
-</p>
-
-</div>
-
-</div>
+<p data-t="You can dispute inaccurate information yourself for free. Accurate and timely negative information cannot be removed simply because it is unfavorable. No score increases or removals are guaranteed.|Puede disputar información incorrecta gratis. Los datos negativos correctos y vigentes no se eliminan solo por ser desfavorables. No se garantizan resultados.|Ou ka konteste enfòmasyon ki pa kòrèk gratis. Enfòmasyon negatif ki kòrèk e ki toujou valab pa ka efase senpleman paske yo defavorab. Nou pa garanti ogmantasyon nòt ni efasman.|Vous pouvez contester gratuitement les erreurs. Les informations négatives exactes et valides ne peuvent être effacées simplement parce qu’elles sont défavorables. Aucun résultat garanti."></p>
 
 </section>
-
-
-<section class="action-box">
-
-<div class="eyebrow">
-MAXIMAX CREDIT CENTER
-</div>
-
-<h2
-data-en="READY TO ORGANIZE YOUR CREDIT FILE?"
-data-fr="PRÊT À ORGANISER VOTRE DOSSIER DE CRÉDIT ?"
-data-ht="OU PARE POU ÒGANIZE DOSYE KREDI OU?">
-READY TO ORGANIZE YOUR CREDIT FILE?
-</h2>
-
-<p
-data-en="Use the Maximax Credit Center to organize credit-report information, supporting documents and general credit-improvement steps."
-data-fr="Utilisez le Maximax Credit Center pour organiser les informations de crédit, les documents justificatifs et les étapes générales d'amélioration."
-data-ht="Sèvi ak Maximax Credit Center pou òganize enfòmasyon rapò kredi, dokiman sipò ak etap jeneral pou amelyore kredi.">
-Use the Maximax Credit Center to organize credit-report information, supporting documents and general credit-improvement steps.
-</p>
-
-
-<div class="hero-buttons">
-
-<a href="tel:+14076405166" class="btn primary">
-📞 (407) 640-5166
-</a>
-
-<a href="../index.html#form-help-center" class="btn outline">
-📝 FORM CENTER
-</a>
-
-<a href="./ai-center.html" class="btn outline">
-🤖 AI CENTER
-</a>
-
-</div>
-
-</section>
-
-
-<div class="notice">
-
-<strong>IMPORTANT:</strong>
-Maximax Multi Services provides general credit education, administrative document organization and related support within the scope permitted by law. No specific credit-score increase, deletion, approval, loan, financing result or time frame is guaranteed. Accurate and verifiable negative information generally cannot be removed merely because it is unfavorable. Consumers may dispute information they believe is inaccurate or incomplete directly with consumer reporting companies and information furnishers. Maximax does not replace legal, financial or licensed professional advice.
-
-</div>
-
-
-<div class="back-home">
-
-<a href="../index.html#services" class="btn outline"
-data-en="← BACK TO ALL SERVICES"
-data-fr="← RETOUR AUX SERVICES"
-data-ht="← RETOUNEN NAN TOUT SÈVIS YO">
-← BACK TO ALL SERVICES
-</a>
-
-</div>
-
-</div>
 
 </main>
 
-
 <footer>
 
-<div class="container">
+<strong>MAXIMAX MULTI SERVICES</strong>
 
-<div class="footer-logo">
-M
-</div>
+<p>BSS1815 PRO-MAX DMP</p>
 
-<h3>
-MAXIMAX MULTI SERVICES
-</h3>
-
-<p>
-PROFESSIONAL SERVICES • DIGITAL SOLUTIONS • AI ASSISTANCE
-</p>
-
-<p class="hub-link">
-Part of BSS1815 PRO-MAX DMP
-</p>
-
-<p>
-© <span id="currentYear"></span> Maximax Multi Services
-</p>
-
-</div>
+<p>BATI POU JODI A • PARE POU DEMEN</p>
 
 </footer>
 
-
-<script src="../javascript.js"></script>
-
 <script>
-(() => {
-  "use strict";
+"use strict";
 
-  const bureau =
-    document.getElementById("creditBureau");
+const $=id=>document.getElementById(id);
 
-  const itemType =
-    document.getElementById("itemType");
+const langs=["en","es","ht","fr"];
 
-  const creditor =
-    document.getElementById("creditorName");
+const key="maximaxCreditReviewV1";
 
-  const accountReference =
-    document.getElementById("accountReference");
+const names=[
+"Equifax",
+"Experian",
+"TransUnion"
+];
 
-  const issue =
-    document.getElementById("creditIssue");
+const items=[
 
-  const prepareButton =
-    document.getElementById("prepareCreditReview");
+"Obtain credit reports|Obtener informes|Jwenn rapò kredi|Obtenir les rapports",
 
-  const result =
-    document.getElementById("creditResult");
+"Review personal information|Revisar datos personales|Verifye enfòmasyon pèsonèl|Vérifier les informations personnelles",
 
-  const resultText =
-    document.getElementById("creditResultText");
+"Check account accuracy|Revisar cuentas|Verifye enfòmasyon kont yo|Vérifier les comptes",
 
+"Gather evidence of actual errors|Reunir pruebas de errores|Rasanble prèv vrè erè|Réunir les preuves des erreurs",
 
-  if (accountReference) {
+"Review dispute results if applicable|Revisar resultados|Verifye rezilta kontestasyon si sa aplikab|Vérifier les résultats si applicable"
 
-    accountReference.addEventListener(
-      "input",
-      () => {
+];
 
-        accountReference.value =
-          accountReference.value
-            .replace(/\D/g,"")
-            .slice(0,4);
+const states=[
 
-      }
-    );
+"Not reviewed|Sin revisar|Poko verifye|Non vérifié",
 
-  }
+"Reviewed|Revisado|Verifye|Vérifié",
 
+"Error identified|Error identificado|Erè idantifye|Erreur identifiée",
 
-  if (prepareButton) {
+"Dispute submitted|Disputa enviada|Kontestasyon voye|Contestation envoyée",
 
-    prepareButton.addEventListener(
-      "click",
-      () => {
+"Response received|Respuesta recibida|Repons resevwa|Réponse reçue"
 
-        const bureauValue =
-          bureau.value.trim();
+];
 
-        const typeValue =
-          itemType.value.trim();
+let lang="en";
 
-        const creditorValue =
-          creditor.value.trim();
+let data={
+checks:[],
+reports:{}
+};
 
-        const referenceValue =
-          accountReference.value.trim();
+try{
 
-        const issueValue =
-          issue.value.trim();
+lang=localStorage.getItem(
+"maximaxLanguage"
+)||"en";
 
+const saved=JSON.parse(
+localStorage.getItem(key)||"null"
+);
 
-        if (
-          !bureauValue &&
-          !typeValue &&
-          !creditorValue &&
-          !issueValue
-        ) {
+if(
+saved&&
+Array.isArray(saved.checks)&&
+saved.reports&&
+typeof saved.reports==="object"
+){
 
-          result.classList.add("show");
+data=saved;
 
-          resultText.textContent =
-            "Please add information about the credit-report item you want to review.";
+}
 
-          return;
+}catch(e){}
 
-        }
+if(!langs.includes(lang))lang="en";
 
+const t=s=>s.split("|")[langs.indexOf(lang)];
 
-        const parts = [];
+function save(){
 
+try{
 
-        if (bureauValue) {
+localStorage.setItem(
+key,
+JSON.stringify(data)
+);
 
-          parts.push(
-            "Credit report: " +
-            bureauValue +
-            "."
-          );
+$("notice").textContent=t(
+"Saved locally.|Guardado localmente.|Anrejistre lokalman.|Enregistré localement."
+);
 
-        }
+}catch(e){
 
+$("notice").textContent=t(
+"Storage unavailable. Changes may be lost.|Almacenamiento no disponible.|Memwa pa disponib. Chanjman ka pèdi.|Stockage indisponible."
+);
 
-        if (typeValue) {
+}
 
-          parts.push(
-            "Item type: " +
-            typeValue +
-            "."
-          );
+}
 
-        }
+function update(){
 
+const n=items.filter(
+(_,i)=>data.checks[i]===true
+).length;
 
-        if (creditorValue) {
+$("progress").value=n;
 
-          parts.push(
-            "Company: " +
-            creditorValue +
-            "."
-          );
+$("count").textContent=
+n+" / "+items.length;
 
-        }
+}
 
+function render(){
 
-        if (referenceValue) {
+document.documentElement.lang=lang;
 
-          parts.push(
-            "Account reference ending in " +
-            referenceValue +
-            "."
-          );
+document.querySelectorAll("[data-t]")
+.forEach(e=>e.textContent=t(e.dataset.t));
 
-        }
+document.querySelectorAll("[data-lang]")
+.forEach(b=>{
 
+b.classList.toggle(
+"active",
+b.dataset.lang===lang
+);
 
-        if (issueValue) {
+b.setAttribute(
+"aria-pressed",
+String(b.dataset.lang===lang)
+);
 
-          parts.push(
-            "Review note: " +
-            issueValue
-          );
+});
 
-        }
+$("ai").href=$("ai2").href=
+"https://bss1815promaxdmp.com/ai-center.html?project=maximax&lang="+lang;
 
+$("checks").replaceChildren();
 
-        result.classList.add("show");
+items.forEach((s,i)=>{
 
-        resultText.textContent =
-          parts.join(" ") +
-          " Your information is organized for review. Verify all facts against your actual credit report before preparing any dispute or correspondence.";
+const l=document.createElement("label");
 
+const c=document.createElement("input");
 
-        try {
+c.type="checkbox";
 
-          localStorage.setItem(
-            "maximaxCreditReview",
-            JSON.stringify({
-              bureau:bureauValue,
-              itemType:typeValue,
-              creditor:creditorValue,
-              accountLast4:referenceValue,
-              issue:issueValue,
-              savedAt:new Date().toISOString()
-            })
-          );
+c.checked=data.checks[i]===true;
 
-        } catch (error) {
+c.onchange=()=>{
 
-          console.warn(
-            "Credit review could not be saved.",
-            error
-          );
+data.checks[i]=c.checked;
 
-        }
+update();
 
-      }
-    );
+save();
 
-  }
+};
 
-})();
+l.append(c," "+t(s));
+
+$("checks").append(l);
+
+});
+
+update();
+
+$("bureaus").replaceChildren();
+
+names.forEach(name=>{
+
+const card=document.createElement("article");
+
+card.className="card";
+
+const h=document.createElement("h3");
+
+h.textContent=name;
+
+const s=document.createElement("select");
+
+const d=document.createElement("input");
+
+d.type="date";
+
+const l1=document.createElement("label");
+
+const l2=document.createElement("label");
+
+l1.textContent=t(
+"Status|Estado|Estati|Statut"
+);
+
+l2.textContent=t(
+"Follow-up date|Fecha de seguimiento|Dat swivi|Date de suivi"
+);
+
+states.forEach((v,i)=>
+
+s.add(
+new Option(t(v),String(i))
+)
+
+);
+
+const old=data.reports[name]||{};
+
+s.value=String(old.status??0);
+
+if(s.selectedIndex<0)s.value="0";
+
+d.value=old.date||"";
+
+s.onchange=d.onchange=()=>{
+
+data.reports[name]={
+
+status:Number(s.value),
+
+date:d.value
+
+};
+
+save();
+
+};
+
+l1.append(s);
+
+l2.append(d);
+
+card.append(h,l1,l2);
+
+$("bureaus").append(card);
+
+});
+
+}
+
+$("reset").onclick=()=>{
+
+data.checks=[];
+
+render();
+
+save();
+
+};
+
+document.querySelectorAll("[data-lang]")
+.forEach(b=>b.onclick=()=>{
+
+lang=b.dataset.lang;
+
+try{
+
+localStorage.setItem(
+"maximaxLanguage",
+lang
+);
+
+}catch(e){}
+
+render();
+
+});
+
+render();
+
 </script>
 
 </body>
