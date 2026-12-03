@@ -1,2538 +1,515 @@
 <!DOCTYPE html>
-<html lang="en" id="htmlRoot">
+<html lang="ht" translate="no">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Maximax Multi Services - 9 Modules + EOIR+【entity-BIA¦canonical_name=BIA】 + AI Center</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Public+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
->
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="google" content="notranslate">
+<meta name="description" content="BSS1815 PRO-MAX DMP — Yon sèl platfòm, yon sèl vizyon.">
+<title>BSS1815 PRO-MAX DMP</title>
 <style>
-
 :root{
-  --black:#000000;
-  --black2:#000000;
-  --orange:#FF6A00;
-  --orange-light:#FFA347;
-  --white:#FFC98A;
-  --line:rgba(255,163,71,0.35);
-  --panel:rgba(0,0,0,0.72);
+--orange:#ff7900;
+--apricot:#ffac57;
+--panel:#130900;
+--border:rgba(255,121,0,.45)
 }
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-  min-height:100%;
-  background:#000;
-  background:
-    linear-gradient(
-      150deg,
-      #000000 0%,
-      #000000 14%,
-      #7A2E00 46%,
-      #FF6A00 68%,
-      #000000 100%
-    );
-  background-attachment:fixed;
-  background-size:cover;
-  background-repeat:no-repeat;
-}
-
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
-  margin:0;
-  color:var(--white);
-  font-family:'Public Sans',sans-serif;
-  background:transparent!important;
-  min-height:100vh;
+margin:0;
+background:linear-gradient(140deg,#000,#1b0b00,#000);
+color:var(--orange);
+font-family:Arial,Helvetica,sans-serif
 }
-
-h1,
-h2,
-h3{
-  font-family:'Fraunces',serif;
-  margin:0;
-}
-
-a{
-  color:inherit;
-  text-decoration:none;
-}
-
-video,
-img{
-  max-width:100%;
-}
-
-button{
-  font-family:inherit;
-}
-
-/* =====================================================
-   ORIGINAL LOGO
-===================================================== */
-
-.logo-mark{
-  position:relative;
-  width:44px;
-  height:44px;
-  border-radius:50%;
-  overflow:hidden;
-  border:2px solid var(--orange-light);
-  flex-shrink:0;
-  background:#000;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-
-.logo-mark video{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  z-index:2;
-  display:block;
-  opacity:1;
-  background:#000;
-  transition:.35s;
-}
-
-.logo-mark video.loaded{
-  opacity:1;
-}
-
-.logo-mark .fallback{
-  font-family:'Fraunces',serif;
-  font-weight:700;
-  color:var(--orange-light);
-  font-size:16px;
-  z-index:1;
-}
-
-/* LOGO AJOUTE: maximax-multi-services.jpg */
-.logo-mark img.logo-img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  z-index:3;
-  display:block;
-  background:#000;
-}
-
-/* =====================================================
-   HERO SEAL
-===================================================== */
-
-.seal{
-  position:relative;
-  width:112px;
-  height:112px;
-  border-radius:50%;
-  border:2px solid var(--orange-light);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  flex-shrink:0;
-  background:#000;
-  overflow:hidden;
-}
-
-.seal video{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  border-radius:50%;
-  z-index:2;
-  display:block;
-  opacity:1;
-  background:#000;
-}
-
-.seal video.loaded{
-  opacity:1;
-}
-
-.seal .seal-fallback{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:9px;
-  letter-spacing:.14em;
-  color:var(--orange-light);
-  text-transform:uppercase;
-  z-index:1;
-  text-align:center;
-}
-
-.seal::before{
-  content:"";
-  position:absolute;
-  inset:8px;
-  border:1px dashed var(--orange-light);
-  border-radius:50%;
-  opacity:.6;
-  pointer-events:none;
-  z-index:3;
-}
-
-.seal.small{
-  width:46px;
-  height:46px;
-  border-width:1.5px;
-}
-
-/* =====================================================
-   HEADER
-===================================================== */
-
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
 header{
-  position:sticky;
-  top:0;
-  z-index:50;
-  background:rgba(7,5,2,0.92);
-  border-bottom:1px solid var(--line);
-  backdrop-filter:blur(10px);
+padding:22px;
+border-bottom:2px solid var(--orange);
+text-align:center;
+background:linear-gradient(180deg,#000,#190900,#000)
+}
+header h1{
+margin:8px 0;
+font-size:clamp(32px,6vw,60px)
+}
+header p{font-weight:bold;letter-spacing:2px}
+.main-logo{
+width:min(100%,800px);
+height:auto;
+margin:12px auto 24px;
+padding:0;
+border:2px solid var(--orange);
+border-radius:20px;
+overflow:hidden;
+background:#000;
+box-shadow:0 0 28px rgba(255,121,0,.35)
+}
+.main-logo img{
+display:block;
+width:100%;
+height:auto;
+max-height:none;
+object-fit:contain;
+margin:0;
+padding:0;
+border:0;
+border-radius:0;
+box-shadow:none;
+transform:none
+}
+.logo-box{
+width:min(100%,520px);
+margin:18px auto;
+border:2px solid var(--orange);
+border-radius:18px;
+overflow:hidden;
+background:#000;
+box-shadow:0 0 22px rgba(255,121,0,.30)
+}
+.logo-box img{
+display:block;
+width:100%;
+height:auto;
+object-fit:contain
+}
+.logo-box-circle{
+width:min(100%,520px);
+margin:18px auto;
+border:2px solid var(--orange);
+border-radius:50%;
+overflow:hidden;
+background:#000;
+box-shadow:0 0 28px rgba(255,121,0,.45)
+}
+.logo-box-circle img{
+display:block;
+width:100%;
+height:auto;
+object-fit:contain
+}
+.card-logo{
+width:100%;
+height:auto;
+border:2px solid var(--orange);
+border-radius:12px;
+margin-bottom:12px;
+display:block;
+background:#000;
+object-fit:contain
+}
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:9px;
+padding:16px
+}
+nav a,.btn,button{
+display:inline-block;
+padding:12px 18px;
+border:1px solid var(--orange);
+border-radius:10px;
+background:#100700;
+color:var(--orange);
+font-weight:bold
+}
+nav a:hover,.btn:hover,button:hover{
+background:var(--orange);
+color:#000
+}
+main{max-width:1250px;margin:auto;padding:20px}
+section{
+padding:45px 16px;
+border-bottom:1px solid var(--border)
+}
+h2{
+text-align:center;
+font-size:clamp(25px,4vw,40px)
+}
+.intro{
+max-width:800px;
+margin:12px auto 26px;
+text-align:center;
+line-height:1.7
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:18px
+}
+.card{
+background:linear-gradient(140deg,#241000,#050505);
+padding:24px;
+border:1px solid var(--border);
+border-radius:17px
+}
+.card h3{margin-top:0}
+.card p{line-height:1.7;color:var(--apricot)}
+.card .btn{margin-top:15px}
+.hero{text-align:center;padding:55px 18px}
+.hero video{
+display:block;
+width:min(100%,680px);
+margin:20px auto;
+border:2px solid var(--orange);
+border-radius:22px
+}
+.hero h2{font-size:clamp(24px,5vw,44px)}
+.center{text-align:center}
+.actions{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:12px;
+margin-top:22px
+}
+.radio-panel{
+border:2px solid var(--orange);
+border-radius:20px;
+overflow:hidden;
+background:#000
+}
+.radio-panel-header{
+padding:25px;
+text-align:center;
+background:linear-gradient(130deg,#281000,#000)
+}
+.radio-panel-header h3{font-size:30px}
+.radio-frame{
+width:100%;
+min-height:600px;
+height:850px;
+border:0;
+display:block;
+background:#000
+}
+.avatar-video{
+width:min(100%,700px);
+display:block;
+margin:15px auto;
+border:2px solid var(--orange);
+border-radius:18px;
+background:#000
+}
+.slideshow{
+max-width:1000px;
+margin:auto;
+text-align:center
+}
+.slideshow img{
+display:block;
+max-width:100%;
+max-height:600px;
+margin:auto;
+object-fit:contain;
+border:2px solid var(--orange);
+border-radius:15px
+}
+.lang-switch{
+display:flex;
+justify-content:center;
+gap:10px;
+margin:15px
 }
-
-.nav-wrap{
-  max-width:1180px;
-  margin:0 auto;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:12px 24px;
-  gap:16px;
-}
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.brand-name{
-  font-family:'Fraunces',serif;
-  font-weight:600;
-  font-size:16px;
-}
-
-.brand-name span{
-  display:block;
-  font-family:'IBM Plex Mono',monospace;
-  font-size:9px;
-  letter-spacing:.16em;
-  color:var(--orange-light);
-  margin-top:2px;
-}
-
-nav.desktop-nav{
-  display:flex;
-  gap:14px;
-  font-size:12px;
-  align-items:center;
-  flex-wrap:wrap;
-}
-
-nav.desktop-nav a{
-  opacity:.8;
-  padding:4px 0;
-  border-bottom:1px solid transparent;
-  transition:.2s;
-}
-
-nav.desktop-nav a:hover{
-  opacity:1;
-  border-color:var(--orange-light);
-  color:var(--orange-light);
-}
-
-.menu-btn{
-  display:none;
-  background:none;
-  border:1px solid var(--line);
-  color:var(--white);
-  width:38px;
-  height:38px;
-  border-radius:6px;
-  cursor:pointer;
-  font-size:16px;
-}
-
-.mobile-nav{
-  display:none;
-  flex-direction:column;
-  padding:0 24px 18px;
-  gap:2px;
-}
-
-.mobile-nav a{
-  padding:9px 6px;
-  font-size:14px;
-  border-bottom:1px solid var(--line);
-}
-
-.mobile-nav.open{
-  display:flex;
-}
-
-@media(max-width:900px){
-
-  nav.desktop-nav{
-    display:none;
-  }
-
-  .menu-btn{
-    display:block;
-  }
-
-}
-
-/* =====================================================
-   HERO
-===================================================== */
-
-.hero{
-  max-width:1180px;
-  margin:0 auto;
-  padding:72px 24px 60px;
-  display:grid;
-  grid-template-columns:1fr auto;
-  gap:40px;
-  align-items:center;
-}
-
-.eyebrow{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;
-  letter-spacing:.2em;
-  color:var(--orange-light);
-  text-transform:uppercase;
-  margin-bottom:18px;
-  display:block;
-}
-
-.hero h1{
-  font-size:clamp(2.2rem,5.2vw,3.9rem);
-  font-weight:600;
-  line-height:1.06;
-}
-
-.hero h1 em{
-  font-style:italic;
-  color:var(--orange-light);
-}
-
-.hero p.lede{
-  margin-top:20px;
-  max-width:560px;
-  font-size:16px;
-  line-height:1.65;
-  opacity:.88;
-}
-
-.hero .creole{
-  margin-top:10px;
-  font-style:italic;
-  color:var(--orange-light);
-  font-size:14px;
-}
-
-.hero-cta{
-  margin-top:28px;
-  display:flex;
-  gap:14px;
-  flex-wrap:wrap;
-}
-
-.btn{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:12px;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  padding:13px 22px;
-  border-radius:3px;
-  display:inline-block;
-  border:1px solid transparent;
-  transition:.2s;
-}
-
-.btn-primary{
-  background:var(--orange);
-  color:#1A0E05;
-}
-
-.btn-primary:hover{
-  background:var(--orange-light);
-}
-
-.btn-ghost{
-  border:1px solid var(--line);
-  color:var(--white);
-}
-
-.btn-ghost:hover{
-  border-color:var(--orange-light);
-  color:var(--orange-light);
-}
-
-@media(max-width:860px){
-
-  .hero{
-    grid-template-columns:1fr;
-  }
-
-  .hero-seal{
-    display:none;
-  }
-
-}
-
-/* =====================================================
-   NEW MAXIMAX SHOWCASE LOGO
-   maxima-xbest.mp4
-===================================================== */
-
-.maximax-showcase{
-  max-width:1180px;
-  margin:0 auto;
-  padding:0 24px 60px;
-}
-
-.maximax-showcase-box{
-  position:relative;
-  width:min(100%,820px);
-  margin:auto;
-  padding:18px;
-  overflow:hidden;
-
-  border:1px solid var(--orange-light);
-  border-radius:20px;
-
-  background:
-    radial-gradient(
-      circle at center,
-      rgba(255,106,0,.25),
-      rgba(0,0,0,.96) 65%
-    );
-
-  box-shadow:
-    0 0 35px rgba(255,106,0,.22),
-    0 25px 70px rgba(0,0,0,.65);
-}
-
-.maximax-showcase-box::before{
-  content:"";
-  position:absolute;
-  inset:8px;
-  border:1px solid rgba(255,163,71,.22);
-  border-radius:14px;
-  pointer-events:none;
-  z-index:3;
-}
-
-.maximax-showcase-title{
-  position:relative;
-  z-index:4;
-
-  text-align:center;
-  margin-bottom:14px;
-
-  color:var(--orange-light);
-
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;
-  font-weight:600;
-  letter-spacing:.20em;
-  text-transform:uppercase;
-}
-
-.maximax-showcase-video{
-  position:relative;
-  z-index:2;
-
-  display:block;
-  width:100%;
-  max-height:480px;
-
-  object-fit:contain;
-
-  border-radius:13px;
-  background:#000;
-}
-
-.maximax-showcase-line{
-  position:relative;
-  z-index:4;
-
-  width:70%;
-  max-width:460px;
-  height:1px;
-
-  margin:16px auto 0;
-
-  background:
-    linear-gradient(
-      90deg,
-      transparent,
-      var(--orange-light),
-      transparent
-    );
-}
-
-@media(max-width:600px){
-
-  .maximax-showcase{
-    padding:0 14px 44px;
-  }
-
-  .maximax-showcase-box{
-    padding:12px;
-    border-radius:15px;
-  }
-
-}
-
-/* =====================================================
-   CATEGORY MAP
-===================================================== */
-
-.catmap{
-  background:rgba(0,0,0,0.35);
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-  padding:22px 24px;
-}
-
-.catmap-inner{
-  max-width:1180px;
-  margin:0 auto;
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px 18px;
-  justify-content:center;
-}
-
-.catmap-item{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;
-  color:var(--orange-light);
-  opacity:.9;
-}
-
-.catmap-item b{
-  color:var(--white);
-  opacity:.5;
-  margin-right:4px;
-}
-
-/* =====================================================
-   SERVICES
-===================================================== */
-
-main{
-  max-width:1180px;
-  margin:0 auto;
-  padding:40px 20px;
-}
-
-.file{
-  background:var(--panel);
-  border:1px solid var(--line);
-  border-radius:8px;
-  margin-bottom:18px;
-  overflow:hidden;
-}
-
-.file-tab{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:18px 20px;
-  cursor:pointer;
-}
-
-.file-tab-left{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.file-num{
-  width:32px;
-  height:32px;
-  border-radius:50%;
-  border:1px solid var(--orange-light);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:11px;
-  color:var(--orange-light);
-  flex-shrink:0;
-}
-
-.file-tab h2{
-  font-size:1.2rem;
-}
-
-.file-tab .sub{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:9px;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  color:var(--orange-light);
-  margin-top:3px;
-  opacity:.7;
-}
-
-.chev{
-  width:20px;
-  height:20px;
-  flex-shrink:0;
-  transition:transform .3s;
-  opacity:.7;
-  color:var(--orange-light);
-}
-
-.file.open .chev{
-  transform:rotate(180deg);
-}
-
-.file-body{
-  display:none;
-  padding:0 20px 18px;
-}
-
-.file.open .file-body{
-  display:block;
-}
-
-.service-list{
-  columns:2;
-  column-gap:24px;
-  list-style:none;
-  margin:0;
-  padding:0;
-}
-
-.service-list li{
-  break-inside:avoid;
-  display:flex;
-  gap:8px;
-  padding:6px 0;
-  border-bottom:1px dotted var(--line);
-  font-size:13px;
-}
-
-.service-list li::before{
-  content:"✓";
-  color:var(--orange-light);
-  font-weight:700;
-  flex-shrink:0;
-}
-
-@media(max-width:600px){
-
-  .service-list{
-    columns:1;
-  }
-
-}
-
-.myaccess-btn-wrap{
-  margin-top:22px;
-}
-
-.myaccess-btn{
-  display:inline-block;
-  padding:13px 22px;
-  border-radius:4px;
-  background:var(--orange);
-  color:#160900;
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  font-weight:600;
-  border:1px solid var(--orange);
-  transition:.2s;
-}
-
-.myaccess-btn:hover{
-  background:var(--orange-light);
-}
-
-/* =====================================================
-   AI CENTER
-===================================================== */
-
-.ai-center{
-  background:rgba(0,0,0,0.55);
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-  padding:50px 24px;
-  margin:40px 0;
-}
-
-.ai-inner{
-  max-width:1180px;
-  margin:0 auto;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:30px;
-  align-items:center;
-}
-
-.ai-badge{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;
-  letter-spacing:.2em;
-  color:var(--orange-light);
-  text-transform:uppercase;
-  margin-bottom:12px;
-  display:inline-block;
-  border:1px solid var(--line);
-  padding:6px 12px;
-  border-radius:20px;
-}
-
-.ai-center h2{
-  font-size:2rem;
-  line-height:1.1;
-  margin-bottom:14px;
-}
-
-.ai-center p{
-  font-size:14px;
-  line-height:1.6;
-  opacity:.85;
-}
-
-.ai-features{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
-  margin-top:20px;
-}
-
-.ai-feat{
-  border:1px solid var(--line);
-  border-radius:6px;
-  padding:14px;
-  background:rgba(0,0,0,0.35);
-}
-
-.ai-feat b{
-  display:block;
-  font-size:13px;
-  margin-bottom:4px;
-  color:var(--orange-light);
-}
-
-.ai-feat span{
-  font-size:12px;
-  opacity:.8;
-}
-
-@media(max-width:800px){
-
-  .ai-inner{
-    grid-template-columns:1fr;
-  }
-
-}
-
-/* =====================================================
-   CONTACT
-===================================================== */
-
-.band{
-  padding:40px 24px;
-}
-
-.band-inner{
-  max-width:1180px;
-  margin:0 auto;
-}
-
-.band-contact{
-  background:rgba(0,0,0,0.5);
-}
-
 .contact-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:14px;
-  margin:20px 0 30px;
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:18px;
+margin:28px auto 40px
 }
-
 .contact-card{
-  border:1px solid var(--line);
-  border-radius:8px;
-  padding:16px;
-  background:rgba(0,0,0,0.35);
+min-width:0;
+padding:25px 18px;
+background:linear-gradient(145deg,#190900,#000);
+border:2px solid var(--orange);
+border-radius:18px;
+text-align:center;
+box-shadow:0 0 18px rgba(255,121,0,.18)
 }
-
-.label{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;
-  letter-spacing:.14em;
-  text-transform:uppercase;
-  color:var(--orange-light);
-  margin-bottom:6px;
+.contact-card h3{
+margin:0 0 20px;
+font-size:24px;
+color:var(--apricot)
 }
-
-.value{
-  font-size:14px;
-  line-height:1.6;
+.contact-card p{margin:13px 0;line-height:1.5}
+.contact-card a{
+color:var(--apricot);
+font-weight:bold;
+overflow-wrap:anywhere
 }
-
-/* =====================================================
-   PROFESSIONAL SOCIAL NETWORKS
-===================================================== */
-
-.social-row{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-  gap:14px;
+.contact-line{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px
 }
-
-.social-pill{
-  position:relative;
-
-  min-height:70px;
-
-  display:flex;
-  align-items:center;
-  gap:13px;
-
-  padding:13px 15px;
-
-  border:1px solid var(--line);
-  border-radius:14px;
-
-  background:
-    linear-gradient(
-      145deg,
-      rgba(255,106,0,.08),
-      rgba(0,0,0,.96)
-    );
-
-  overflow:hidden;
-
-  box-shadow:
-    0 8px 25px rgba(0,0,0,.35);
-
-  transition:.25s;
+.socials{
+display:grid;
+grid-template-columns:repeat(5,minmax(0,1fr));
+gap:14px;
+margin-top:25px
 }
-
-.social-pill:hover{
-  transform:translateY(-4px);
-  border-color:var(--orange-light);
-
-  box-shadow:
-    0 14px 32px rgba(0,0,0,.55),
-    0 0 22px rgba(255,106,0,.13);
+.socials a{
+--social-color:var(--orange);
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+min-height:68px;
+min-width:0;
+padding:12px 10px;
+border:2px solid var(--social-color);
+border-radius:14px;
+background:linear-gradient(145deg,#190900,#000);
+color:var(--social-color);
+font-size:15px;
+font-weight:bold;
+text-align:center;
+transition:transform .2s,box-shadow .2s
 }
-
-.social-icon{
-  width:44px;
-  height:44px;
-
-  flex:0 0 44px;
-
-  display:flex;
-  align-items:center;
-  justify-content:center;
-
-  border-radius:50%;
-
-  font-size:22px;
-
-  background:#000;
-
-  border:1px solid var(--orange-light);
-
-  transition:.25s;
+.socials a:hover{
+transform:translateY(-3px);
+box-shadow:0 0 22px var(--social-color)
 }
-
-.social-text{
-  display:flex;
-  flex-direction:column;
-  gap:3px;
-  min-width:0;
+.socials img{
+display:block;
+width:29px;
+height:29px;
+object-fit:contain;
+flex-shrink:0
 }
-
-.social-name{
-  font-weight:700;
-  font-size:13px;
-}
-
-.social-action{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:8px;
-  letter-spacing:.07em;
-  color:var(--orange-light);
-  text-transform:uppercase;
-}
-
-.social-arrow{
-  margin-left:auto;
-  font-size:10px;
-  color:var(--orange-light);
-  opacity:.6;
-}
-
-/* OFFICIAL ICON COLORS */
-
-.whatsapp-icon{
-  color:#25D366;
-}
-
-.facebook-icon{
-  color:#1877F2;
-}
-
-.instagram-icon{
-  color:#E4405F;
-}
-
-.tiktok-icon{
-  color:#ffffff;
-}
-
-.x-icon{
-  color:#ffffff;
-}
-
-.youtube-icon{
-  color:#FF0000;
-}
-
-.linkedin-icon{
-  color:#0A66C2;
-}
-
-.【entity-spotify¦canonical_name=Spotify】-icon{
-  color:#1DB954;
-}
-
-.truth-icon{
-  color:#5448EE;
-}
-
-.social-pill:hover .social-icon{
-  border-color:currentColor;
-  transform:scale(1.06);
-}
-
-@media(max-width:540px){
-
-  .social-row{
-    grid-template-columns:1fr;
-  }
-
-}
-
-/* =====================================================
-   FOOTER
-===================================================== */
-
+.socials span{overflow-wrap:anywhere}
+.facebook{--social-color:#1877f2!important}
+.whatsapp{--social-color:#25d366!important}
+.tiktok{--social-color:#fe2c55!important}
+.instagram{--social-color:#e4405f!important}
+.telegram{--social-color:#26a5e4!important}
+.youtube{--social-color:#ff0033!important}
+. 【entity-spotify¦canonical_name=Spotify】{--social-color:#1ed760!important}
+.twitter{--social-color:#aaa!important}
+.truth{--social-color:#7866ff!important}
+.linkedin{--social-color:#0a66c2!important}
 footer{
-  background:rgba(0,0,0,0.7);
-  padding:30px 20px;
-  border-top:1px solid var(--line);
-  text-align:center;
-  font-size:11px;
-  opacity:.8;
+padding:35px 18px;
+background:#000;
+border-top:2px solid var(--orange);
+text-align:center;
+line-height:1.8
 }
-
-.footer-cats{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px 16px;
-  justify-content:center;
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;
-  margin-top:12px;
+@media(max-width:900px){
+.socials{grid-template-columns:repeat(3,minmax(0,1fr))}
+.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-
+@media(max-width:650px){
+main{padding:8px}
+section{padding:30px 10px}
+.radio-frame{height:650px}
+.contact-grid{grid-template-columns:1fr}
+.socials{grid-template-columns:repeat(2,minmax(0,1fr))}
+.socials a{font-size:13px;min-height:60px;gap:7px}
+.socials img{width:25px;height:25px}
+}
 </style>
 </head>
-
 <body>
-
-<!-- =====================================================
-     HEADER
-===================================================== -->
-
-<header>
-
-  <div class="nav-wrap">
-
-    <div class="brand">
-
-      <div class="logo-mark">
-
-        <span class="fallback">M</span>
-
-        <video
-          autoplay
-          muted
-          loop
-          playsinline
-          preload="auto"
-          onloadeddata="this.classList.add('loaded')"
-          onerror="this.style.display='none'"
-        >
-          <source
-            src="./maximax-best-multi.mp4"
-            type="video/mp4"
-          >
-        </video>
-
-        <!-- LOGO AJOUTE: maximax-multi-services.jpg -->
-        <img class="logo-img" src="maximax-multi-services.jpg" alt="Maximax Multi Services Logo">
-
-      </div>
-
-      <div class="brand-name">
-
-        MAXIMAX
-
-        <span>
-          MULTI SERVICES • EST 2020
-        </span>
-
-      </div>
-
-    </div>
-
-    <nav class="desktop-nav">
-
-      <a href="#hero">
-        Home
-      </a>
-
-      <a href="#services">
-        Services
-      </a>
-
-      <a href="#ai-center">
-        AI Center
-      </a>
-
-      <a href="#contact">
-        Contact
-      </a>
-
-    </nav>
-
-    <button
-      class="menu-btn"
-      id="menuBtn"
-      type="button"
-      aria-label="Open Menu"
-    >
-      ☰
-    </button>
-
-  </div>
-
-  <div
-    class="mobile-nav"
-    id="mobileNav"
-  >
-
-    <a href="#hero">
-      Home
-    </a>
-
-    <a href="#services">
-      Services
-    </a>
-
-    <a href="#ai-center">
-      AI Center
-    </a>
-
-    <a href="#contact">
-      Contact
-    </a>
-
-  </div>
-
+<!-- BSS1815 PRO-MAX DMP — HEADER -->
+<header id="home">
+<!-- HEADER — LOGO RANPLASE — SE LI MENM POU METE — VRE NON: briyant-soley-signo-1815.png -->
+<div class="main-logo">
+<img
+id="bssMainLogo"
+src="./briyant-soley-signo-1815.png"
+alt="BRIYANT SOLÈY SIGNO 1815"
+width="800"
+loading="eager"
+decoding="async"
+fetchpriority="high">
+</div>
+<h1>BSS1815 PRO-MAX DMP</h1>
+<p>DEVAN DEVAN NÈT™</p>
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+<div class="lang-switch">
+<button type="button" onclick="setLang('fr')">FRA</button>
+<button type="button" onclick="setLang('en')">ENG</button>
+<button type="button" onclick="setLang('ht')">KRE</button>
+</div>
+<nav>
+<a href="#home">AKÈY</a>
+<a href="#customer-service">CUSTOMER SERVICE</a>
+<a href="./ai-center.html">AI CENTER</a>
+<a href="#ecosystem">EKOSISTÈM</a>
+<a href="#modules">MODIL</a>
+<a href="#community">COMMUNITY</a>
+<a href="#promaxfm">PRO-MAX FM</a>
+<a href="#maximax">MAXIMAX</a>
+<a href="#academy">ACADÉMIE</a>
+<a href="#beat-lab">BEAT LAB</a>
+<a href="#leogane-info">LÉOGÂNE INFO</a>
+<a href="#ddn">DDN</a>
+<a href="#contact">KONTAK</a>
+</nav>
 </header>
-
-<!-- =====================================================
-     HERO
-===================================================== -->
-
-<section
-  class="hero"
-  id="hero"
->
-
-  <div>
-
-    <span class="eyebrow">
-      Pine Hills, Orlando • Indianapolis • New York
-    </span>
-
-    <h1>
-      Your Trusted Partner for
-      <em>
-        Life in the USA
-      </em>
-    </h1>
-
-    <p class="lede">
-      Maximax Multi Services — Notary, Taxes, Immigration,
-      EOIR+【entity-BIA¦canonical_name=BIA】, Insurance, Real Estate, Business Formation
-      & more. Tout sèvis ou bezwen anba yon sèl do-kay.
-    </p>
-
-    <p class="creole">
-      Nou pale Kreyòl, English, Español.
-    </p>
-
-    <div class="hero-cta">
-
-      <a
-        href="#contact"
-        class="btn btn-primary"
-      >
-        Book Appointment
-      </a>
-
-      <a
-        href="#services"
-        class="btn btn-ghost"
-      >
-        Explore Services
-      </a>
-
-    </div>
-
-  </div>
-
-  <div class="hero-seal">
-
-    <div class="seal">
-
-      <span class="seal-fallback">
-        Maximax
-        <br>
-        Services
-      </span>
-
-      <video
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="auto"
-        onloadeddata="this.classList.add('loaded')"
-        onerror="this.style.display='none'"
-      >
-        <source
-          src="./maximax-best-multi.mp4"
-          type="video/mp4"
-        >
-      </video>
-
-    </div>
-
-  </div>
-
+<main>
+<!-- FOTO #4 — LOGO ECOSYSTEM — VRE NON: ecosystem.png -->
+<section id="logo-5-ecosystem" style="text-align:center;padding:40px 16px;">
+<h2>5 ECOSYSTEM — YON SÈL VIZYON</h2>
+<div class="logo-box-circle">
+<img src="./ecosystem.png" alt="BSS1815 - 5 Ecosystem Logo - PRO-MAX FM, BSS1815 DMP, LEOGANE INFO, MAXIMAX MULTI SERVICES, PRO-MAX ACADEMIE">
+</div>
+<p class="intro">PRO-MAX FM 106.5 • BSS1815 DMP • LÉOGÂNE INFO • MAXIMAX MULTI SERVICES • PRO-MAX ACADÉMIE</p>
 </section>
-
-<!-- =====================================================
-     NEW SECOND LOGO
-     maxima-xbest.mp4
-===================================================== -->
-
-<section class="maximax-showcase">
-
-  <div class="maximax-showcase-box">
-
-    <div class="maximax-showcase-title">
-      MAXIMAX MULTI SERVICES
-    </div>
-
-    <video
-      class="maximax-showcase-video"
-      autoplay
-      muted
-      loop
-      playsinline
-      preload="auto"
-    >
-      <source
-        src="./maxima-xbest.mp4"
-        type="video/mp4"
-      >
-    </video>
-
-    <div class="maximax-showcase-line"></div>
-
-  </div>
-
+<!-- FIN LOGO ECOSYSTEM -->
+<!-- HERO -->
+<section class="hero">
+<h2>YON SÈL PLATFÒM • YON SÈL VIZYON</h2>
+<video id="heroVideo" autoplay muted loop playsinline controls>
+<source src="./bati-pou-jodi-a.mp4" type="video/mp4">
+</video>
+<p class="intro">
+BSS1815 PRO-MAX DMP konekte kominote BSS1815, PRO-MAX FM 106.5 FM, Maximax Multi Services, PRO-MAX Académie, PRO-MAX Beat Lab ak LÉOGÂNE INFO nan yon sèl ekosistèm dijital.
+</p>
+<div class="actions">
+<a class="btn" href="#ecosystem">DEKOUVRI PLATFÒM NAN</a>
+<a class="btn" href="#promaxfm">📻 PRO-MAX FM 106.5 FM LIVE</a>
+</div>
 </section>
-
-<!-- =====================================================
-     CATEGORY MAP
-===================================================== -->
-
-<div class="catmap">
-
-  <div class="catmap-inner">
-
-    <a class="catmap-item" href="#mod1">
-      <b>01</b> NOTARY
-    </a>
-
-    <a class="catmap-item" href="#mod2">
-      <b>02</b> TAXES
-    </a>
-
-    <a class="catmap-item" href="#mod3">
-      <b>03</b> IMMIGRATION
-    </a>
-
-    <a class="catmap-item" href="#mod4">
-      <b>04</b> EOIR+【entity-BIA¦canonical_name=BIA】
-    </a>
-
-    <a class="catmap-item" href="#mod5">
-      <b>05</b> INSURANCE
-    </a>
-
-    <a class="catmap-item" href="#mod6">
-      <b>06</b> REAL ESTATE
-    </a>
-
-    <a class="catmap-item" href="#mod7">
-      <b>07</b> BUSINESS
-    </a>
-
-    <a class="catmap-item" href="#mod8">
-      <b>08</b> APOSTILLE
-    </a>
-
-    <a class="catmap-item" href="#mod9">
-      <b>09</b> TRAVEL+DMV
-    </a>
-
-  </div>
-
+<!-- CUSTOMER SERVICE -->
+<section id="customer-service">
+<h2>PROF AVATAR — CUSTOMER SERVICE</h2>
+<p class="intro">
+Asistans ak oryantasyon pou vizitè platfòm BSS1815 la.
+</p>
+<!-- CUSTOMER SERVICE VIDEO AVATAR — VRE NON: customer-service-avatar.mp4 -->
+<video
+id="profAvatarMain"
+class="avatar-video"
+controls
+playsinline
+preload="metadata">
+<source src="./customer-service-avatar.mp4" type="video/mp4">
+</video>
+<div class="center">
+<p>Pou asistans, kontakte ekip BSS1815 PRO-MAX DMP la.</p>
+<a class="btn" href="#contact">
+CONTACT CUSTOMER SERVICE
+</a>
+<a class="btn" href="./ai-center.html">
+🤖 PALE AK AI CENTER — PROF AVATAR
+</a>
 </div>
-
-<!-- =====================================================
-     SERVICES
-===================================================== -->
-
-<main id="services">
-
-<!-- 01 -->
-
-<div class="file open" id="mod1">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod1')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        01
-      </div>
-
-      <div>
-
-        <h2>
-          Notary & Translation
-        </h2>
-
-        <div class="sub">
-          Certified • Fast • All 50 States
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        Notary Public - All 50 States
-      </li>
-
-      <li>
-        Mobile Notary - We come to you
-      </li>
-
-      <li>
-        Power of Attorney
-      </li>
-
-      <li>
-        Affidavit & Legal Letters
-      </li>
-
-      <li>
-        Document Apostille
-      </li>
-
-      <li>
-        Travel Consent for Minors
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-
-<!-- 02 -->
-
-<div class="file open" id="mod2">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod2')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        02
-      </div>
-
-      <div>
-
-        <h2>
-          Taxes & Accounting
-        </h2>
-
-        <div class="sub">
-          Maximize your refund - ITIN
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        Personal Taxes - Form 1040
-      </li>
-
-      <li>
-        Business Taxes - LLC, S-Corp, C-Corp
-      </li>
-
-      <li>
-        ITIN Application & Renewal - W7
-      </li>
-
-      <li>
-        Bookkeeping & Payroll
-      </li>
-
-      <li>
-        IRS Letter & Audit Help
-      </li>
-
-      <li>
-        Tax Amendment - 1040X
-      </li>
-
-    </ul>
-
-    <div class="myaccess-btn-wrap">
-
-      <a
-        class="myaccess-btn"
-        href="#contact"
-      >
-        File My Taxes Now
-      </a>
-
-    </div>
-
-  </div>
-
-</div>
-
-<!-- 03 -->
-
-<div class="file open" id="mod3">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod3')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        03
-      </div>
-
-      <div>
-
-        <h2>
-          Immigration Services
-        </h2>
-
-        <div class="sub">
-          TPS • Asylum • Family Petition
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        TPS Application & Renewal
-      </li>
-
-      <li>
-        Asylum & Work Permit (I-765)
-      </li>
-
-      <li>
-        Family Petition (I-130)
-      </li>
-
-      <li>
-        Green Card & Citizenship (N-400)
-      </li>
-
-      <li>
-        【entity-USCIS¦canonical_name=USCIS】 Form Preparation - All Forms
-      </li>
-
-      <li>
-        DACA Renewal
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-
-<!-- 04 -->
-
-<div class="file open" id="mod4">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod4')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        04
-      </div>
-
-      <div>
-
-        <h2>
-          EOIR + 【entity-BIA¦canonical_name=BIA】 - Menm Bouton
-        </h2>
-
-        <div class="sub">
-          Immigration Court • Board of Appeals • Menm kote
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        EOIR - Executive Office for Immigration Review
-      </li>
-
-      <li>
-        【entity-BIA - Board of Immigration Appeals¦canonical_name=BIA】
-      </li>
-
-      <li>
-        Change of Venue & Court Date Check
-      </li>
-
-      <li>
-        Master Calendar & Individual Hearing Prep
-      </li>
-
-      <li>
-        Appeal to 【entity-BIA¦canonical_name=BIA】 - Brief & Motion
-      </li>
-
-      <li>
-        FOIA & Case Status - EOIR Hotline
-      </li>
-
-    </ul>
-
-    <div class="myaccess-btn-wrap">
-
-      <a
-        class="myaccess-btn"
-        href="#contact"
-      >
-        EOIR + 【entity-BIA¦canonical_name=BIA】 Help - Rele Kounya
-      </a>
-
-    </div>
-
-  </div>
-
-</div>
-
-<!-- 05 -->
-
-<div class="file open" id="mod5">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod5')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        05
-      </div>
-
-      <div>
-
-        <h2>
-          Insurance
-        </h2>
-
-        <div class="sub">
-          Auto • Home • Life • Health
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        Auto Insurance - Best Rates
-      </li>
-
-      <li>
-        Homeowners & Renters Insurance
-      </li>
-
-      <li>
-        Life Insurance
-      </li>
-
-      <li>
-        Health Insurance - Marketplace
-      </li>
-
-      <li>
-        Business & Commercial Insurance
-      </li>
-
-      <li>
-        SR22 Insurance
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-
-<!-- 06 -->
-
-<div class="file open" id="mod6">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod6')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        06
-      </div>
-
-      <div>
-
-        <h2>
-          Real Estate
-        </h2>
-
-        <div class="sub">
-          Buy • Sell • Rent • Manage
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        Buy Your First Home - First Time Buyer
-      </li>
-
-      <li>
-        Sell Your House - Fast Closing
-      </li>
-
-      <li>
-        Rental Assistance
-      </li>
-
-      <li>
-        Property Management
-      </li>
-
-      <li>
-        House Inspection Referral
-      </li>
-
-      <li>
-        Mortgage Referral
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-
-<!-- 07 -->
-
-<div class="file open" id="mod7">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod7')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        07
-      </div>
-
-      <div>
-
-        <h2>
-          Business Formation
-        </h2>
-
-        <div class="sub">
-          LLC • Corp • EIN • License
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        LLC & Corporation Formation
-      </li>
-
-      <li>
-        EIN Number - Same Day
-      </li>
-
-      <li>
-        Business License & Permit
-      </li>
-
-      <li>
-        Business Plan & Logo Design
-      </li>
-
-      <li>
-        Business Taxes & Bookkeeping
-      </li>
-
-      <li>
-        Business Bank Account Setup
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-
-<!-- 08 -->
-
-<div class="file open" id="mod8">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod8')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        08
-      </div>
-
-      <div>
-
-        <h2>
-          Apostille & Legalization
-        </h2>
-
-        <div class="sub">
-          State & Federal • Fast Service
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        Document Apostille - All States
-      </li>
-
-      <li>
-        FBI Background Check Apostille
-      </li>
-
-      <li>
-        Diploma & School Records Apostille
-      </li>
-
-      <li>
-        Power of Attorney for Haiti
-      </li>
-
-      <li>
-        Authentication & Legalization
-      </li>
-
-      <li>
-        Embassy Legalization
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-
-<!-- 09 -->
-
-<div class="file open" id="mod9">
-
-  <div
-    class="file-tab"
-    onclick="toggleFile('mod9')"
-  >
-
-    <div class="file-tab-left">
-
-      <div class="file-num">
-        09
-      </div>
-
-      <div>
-
-        <h2>
-          Travel & DMV Services
-        </h2>
-
-        <div class="sub">
-          Plane Ticket • Passport • DMV
-        </div>
-
-      </div>
-
-    </div>
-
-    <span class="chev">
-      ▼
-    </span>
-
-  </div>
-
-  <div class="file-body">
-
-    <ul class="service-list">
-
-      <li>
-        Plane Ticket - Best Price Haiti / USA / International
-      </li>
-
-      <li>
-        Passport Application & Renewal
-      </li>
-
-      <li>
-        DMV Services - License, Registration, Title
-      </li>
-
-      <li>
-        TSA PreCheck & TWIC Card Help
-      </li>
-
-      <li>
-        Hotel Booking & Car Rental
-      </li>
-
-      <li>
-        Travel Insurance
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-
-</main>
-
-<!-- =====================================================
-     AI CENTER
-===================================================== -->
-
-<section
-  class="ai-center"
-  id="ai-center"
->
-
-  <div class="ai-inner">
-
-    <div>
-
-      <span class="ai-badge">
-        🤖 AI CENTER - NOUVO
-      </span>
-
-      <h2>
-        Maximax AI Assistant Center
-      </h2>
-
-      <p>
-        AI Center nou an ap chaje kounya — li ede w ranpli fòm,
-        tcheke ka w, tradui dokiman, epi reponn kesyon sou
-        Immigration, Taxes, ak tout sèvis nou yo.
-        Disponible 24/7 an Kreyòl, English, Español.
-      </p>
-
-      <div class="ai-features">
-
-        <div class="ai-feat">
-
-          <b>
-            📋 Form Helper
-          </b>
-
-          <span>
-            Ranpli I-130, I-765, N-400 otomatik
-          </span>
-
-        </div>
-
-        <div class="ai-feat">
-
-          <b>
-            🔍 Case Tracker
-          </b>
-
-          <span>
-            Tcheke TPS, Asylum, EOIR ka w
-          </span>
-
-        </div>
-
-        <div class="ai-feat">
-
-          <b>
-            🌐 Tradiksyon AI
-          </b>
-
-          <span>
-            Tradui dokiman enstantane
-          </span>
-
-        </div>
-
-        <div class="ai-feat">
-
-          <b>
-            💬 Chat 24/7
-          </b>
-
-          <span>
-            Reponn kesyon an Kreyòl
-          </span>
-
-        </div>
-
-      </div>
-
-      <div class="myaccess-btn-wrap">
-
-        <a
-          class="myaccess-btn"
-          href="#contact"
-        >
-          Try AI Center Now
-        </a>
-
-      </div>
-
-    </div>
-
-    <div>
-
-      <div
-        style="
-          border:1px solid var(--line);
-          border-radius:12px;
-          padding:20px;
-          background:rgba(0,0,0,0.6);
-        "
-      >
-
-        <div
-          style="
-            font-family:'IBM Plex Mono',monospace;
-            font-size:10px;
-            color:var(--orange-light);
-            margin-bottom:12px;
-          "
-        >
-          AI CHAT PREVIEW
-        </div>
-
-        <div
-          style="
-            background:rgba(255,106,0,0.1);
-            border-radius:8px;
-            padding:12px;
-            margin-bottom:10px;
-            font-size:13px;
-          "
-        >
-          👤 Ki jan pou m tcheke dat tribinal mwen?
-        </div>
-
-        <div
-          style="
-            background:rgba(0,0,0,0.5);
-            border:1px solid var(--line);
-            border-radius:8px;
-            padding:12px;
-            font-size:13px;
-          "
-        >
-          🤖 Ale sou EOIR hotline 1-800-898-7180
-          oswa itilize zouti ofisyèl EOIR la pou verifye
-          enfòmasyon sou ka ou.
-        </div>
-
-        <div
-          style="
-            margin-top:14px;
-            display:flex;
-            gap:8px;
-          "
-        >
-
-          <input
-            type="text"
-            placeholder="Poze yon kesyon..."
-            style="
-              flex:1;
-              background:rgba(0,0,0,0.5);
-              border:1px solid var(--line);
-              border-radius:6px;
-              padding:10px;
-              color:var(--white);
-              font-size:13px;
-            "
-          >
-
-          <button
-            type="button"
-            style="
-              background:var(--orange);
-              border:none;
-              border-radius:6px;
-              padding:10px 16px;
-              color:#000;
-              font-weight:600;
-              cursor:pointer;
-            "
-          >
-            Voye
-          </button>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
 </section>
-
-<!-- =====================================================
-     CONTACT + PROFESSIONAL SOCIAL NETWORKS
-===================================================== -->
-
-<section
-  class="band band-contact"
-  id="contact"
->
-
-  <div class="band-inner">
-
-    <h2
-      style="
-        font-size:1.6rem;
-        margin-bottom:20px;
-      "
-    >
-      Contact - Social Networks
-    </h2>
-
-    <div class="contact-grid">
-
-      <div class="contact-card">
-
-        <div class="label">
-          Telephone
-        </div>
-
-        <div class="value">
-
-          <a href="tel:+14076405166">
-            (407) 640-5166
-          </a>
-
-          <br>
-
-          <a href="tel:+15162168494">
-            (516) 216-8494
-          </a>
-
-          <br>
-
-          <a href="tel:+13175381150">
-            (317) 538-1150
-          </a>
-
-        </div>
-
-      </div>
-
-      <div class="contact-card">
-
-        <div class="label">
-          Email
-        </div>
-
-        <div class="value">
-          maximaxmultiservices@gmail.com
-        </div>
-
-      </div>
-
-      <div class="contact-card">
-
-        <div class="label">
-          Address
-        </div>
-
-        <div class="value">
-          Pine Hills Orlando FL
-          <br>
-          Indianapolis IN
-          <br>
-          Hempstead NY 11550
-        </div>
-
-      </div>
-
-    </div>
-
-    <div class="social-row">
-
-      <!-- WHATSAPP -->
-
-      <a
-        class="social-pill"
-        href="https://wa.me/14076405166"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon whatsapp-icon">
-          <i class="fa-brands fa-whatsapp"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            WhatsApp
-          </span>
-
-          <span class="social-action">
-            Chat Now
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- FACEBOOK -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon facebook-icon">
-          <i class="fa-brands fa-facebook-f"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            Facebook
-          </span>
-
-          <span class="social-action">
-            Follow
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- INSTAGRAM -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon instagram-icon">
-          <i class="fa-brands fa-instagram"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            Instagram
-          </span>
-
-          <span class="social-action">
-            Follow
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- TIKTOK -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon tiktok-icon">
-          <i class="fa-brands fa-tiktok"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            TikTok
-          </span>
-
-          <span class="social-action">
-            Watch
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- X -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon x-icon">
-          <i class="fa-brands fa-x-twitter"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            X / Twitter
-          </span>
-
-          <span class="social-action">
-            Follow
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- YOUTUBE -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon youtube-icon">
-          <i class="fa-brands fa-youtube"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            YouTube
-          </span>
-
-          <span class="social-action">
-            Subscribe
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- LINKEDIN -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon linkedin-icon">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            LinkedIn
-          </span>
-
-          <span class="social-action">
-            Connect
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- SPOTIFY -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon spotify-icon">
-          <i class="fa-brands fa-spotify"></i>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            Spotify
-          </span>
-
-          <span class="social-action">
-            Listen
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-      <!-- TRUTH SOCIAL -->
-
-      <a
-        class="social-pill"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <div class="social-icon truth-icon">
-          <strong>T</strong>
-        </div>
-
-        <div class="social-text">
-
-          <span class="social-name">
-            Truth Social
-          </span>
-
-          <span class="social-action">
-            Follow
-          </span>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square social-arrow"></i>
-
-      </a>
-
-    </div>
-
-  </div>
-
+<!-- CENTRAL AI CENTER -->
+<section id="ai-center">
+<h2>🤖 BSS1815 PRO-MAX DMP — AI CENTER</h2>
+<p class="intro">
+YON SÈL AI CENTER • API SANTRAL. Chwazi yon pwojè.
+</p>
+<div style="max-width:900px;margin:auto;background:linear-gradient(140deg,#241000,#050505);border:2px solid var(--orange);border-radius:20px;padding:24px;text-align:center">
+<h3>BSS1815 PRO-MAX DMP — AI CENTER</h3>
+<p style="color:var(--apricot);font-size:13px">
+1 sèl AI • API santral • PRO-MAX ACADÉMIE: 1 Paran, 3 Lekòl Anba l
+</p>
+<!-- PROFESSOR VIDEO AVATAR — VRE NON: prof-avatar.mp4 -->
+<video
+id="aiProfAvatar"
+class="avatar-video"
+controls
+playsinline
+preload="metadata"
+style="width:min(100%,560px)">
+<source src="./prof-avatar.mp4" type="video/mp4">
+</video>
+<p>👤 PROF AVATAR — VIDEYO PREZANTASYON</p>
+<div class="actions">
+<button type="button" id="aiAvatarPlay">
+▶ JWE PROF AVATAR
+</button>
+<a class="btn" href="./ai-center.html">
+ALE NAN PROF AVATAR LIVE
+</a>
+<a class="btn" href="./ai-center.html">
+OUVRI CENTRAL AI CENTER
+</a>
+</div>
+<div style="display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:16px 0">
+<button class="ai-proj" data-proj="community">
+BSS1815 COMMUNITY
+</button>
+<button class="ai-proj" data-proj="fm">
+PRO-MAX FM 106.5 FM
+</button>
+<button class="ai-proj" data-proj="maximax">
+MAXIMAX MULTI SERVICES
+</button>
+<button class="ai-proj" data-proj="academie-parent">
+PRO-MAX ACADÉMIE ▼
+</button>
+<button class="ai-proj" data-proj="leogane">
+LÉOGÂNE INFO
+</button>
+</div>
+<div id="ecolesAcademie" style="display:none;gap:9px;flex-wrap:wrap;justify-content:center;margin:0 0 16px">
+<button class="ai-proj" data-proj="academie">
+LEKÒL 1: ACADÉMIE — Fòmasyon Jeneral
+</button>
+<button class="ai-proj" data-proj="beatmaker">
+LEKÒL 2: BEAT MAKER — Mizik &amp; Beat
+</button>
+<button class="ai-proj" data-proj="journalisme">
+LEKÒL 3: JOURNALISME — Jounalis &amp; Radyo
+</button>
+</div>
+<div
+id="aiChat"
+style="background:#000;border:2px solid var(--orange);border-radius:12px;padding:16px;min-height:180px;text-align:left;color:var(--apricot);font-size:14px;line-height:1.7;overflow-y:auto">
+Bonjou! Mwen se AI BSS1815 PRO-MAX DMP. Chwazi yon pwojè epi poze kesyon ou.
+</div>
+<div style="display:flex;gap:9px;margin-top:14px">
+<input
+id="aiInput"
+maxlength="8000"
+placeholder="Poze kesyon ou la..."
+style="flex:1;min-width:0;padding:12px;border-radius:10px;border:1px solid var(--orange);background:#000;color:var(--apricot)">
+<button type="button" id="aiSend">
+VOYE ▶
+</button>
+</div>
+<p style="font-size:12px;color:var(--apricot)">
+DEVAN DEVAN NÈT™ — ONE MAN • ONE VISION
+</p>
+</div>
 </section>
-
-<!-- =====================================================
-     FOOTER
-===================================================== -->
-
-<footer>
-
-  <div>
-    © 2025 Maximax Multi Services -
-    9 Modules + EOIR+BIA + AI Center
-  </div>
-
-  <div class="footer-cats">
-
-    <span>
-      NOTARY
-    </span>
-
-    <span>
-      TAXES
-    </span>
-
-    <span>
-      IMMIGRATION
-    </span>
-
-    <span>
-      EOIR+【entity-BIA¦canonical_name=BIA】
-    </span>
-
-    <span>
-      INSURANCE
-    </span>
-
-    <span>
-      REAL ESTATE
-    </span>
-
-    <span>
-      BUSINESS
-    </span>
-
-    <span>
-      APOSTILLE
-    </span>
-
-    <span>
-      TRAVEL
-    </span>
-
-  </div>
-
-</footer>
-
-<script>
-
-function toggleFile(id){
-
-  const element =
-    document.getElementById(id);
-
-  if(element){
-    element.classList.toggle('open');
-  }
-
-}
-
-const menuBtn =
-  document.getElementById('menuBtn');
-
-const mobileNav =
-  document.getElementById('mobileNav');
-
-if(menuBtn && mobileNav){
-
-  menuBtn.addEventListener(
-    'click',
-    function(){
-
-      mobileNav.classList.toggle('open');
-
-    }
-  );
-
-}
-
-document
-.querySelectorAll('.mobile-nav a')
-.forEach(function(link){
-
-  link.addEventListener(
-    'click',
-    function(){
-
-      if(mobileNav){
-        mobileNav.classList.remove('open');
-      }
-
-    }
-  );
-
-});
-
-</script>
-
-</body>
-</html>
+<!-- ECOSYSTEM — FOTO #1 — LOGO ANDEDAN CHAK KAT -->
+<section id="ecosystem">
+<h2>YON SÈL EKOSISTÈM</h2>
+<p class="intro">Pwojè BSS1815 PRO-MAX DMP yo.</p>
+<div class="grid">
+<article class="card">
+<img src="./briyant-soley-signo-1815.png" alt="BSS1815 COMMUNITY" class="card-logo">
+<h3>🏛 BSS1815 COMMUNITY</h3>
+<p>Manm, dirijan, mizisyen, fanatik, eritaj ak kominote.</p>
+<a href="#community" class="btn">ANTRE</a>
+</article>
+<article class="card">
+<img src="./pro-max-fm106.5" alt="PRO-MAX FM 106.5 FM" class="card-logo">
+<h3>📻 PRO-MAX FM 106.5 FM</h3>
+<p>Radyo LIVE, nouvèl, mizik, podcast ak medya dijital.</p>
+<a href="https://pro-maxfm.com/" class="btn">ENTER PRO-MAX FM</a>
+</article>
+<article class="card">
+<img src="./maximax-multi-services.png" alt="MAXIMAX MULTI SERVICES" class="card-logo">
+<h3>💼 MAXIMAX MULTI SERVICES</h3>
+<p>Imigrasyon, sèvis administratif ak asistans pwofesyonèl.</p>
+<a href="#maximax" class="btn">ANTRE</a>
+</article>
+<article class="card">
+<img src="./pro-max-academie.png" alt="PRO-MAX ACADÉMIE" class="card-logo">
+<h3>🎓 PRO-MAX ACADÉMIE</h3>
+<p>Fòmasyon, teknoloji, AI ak sètifikasyon.</p>
+<a href="#academy" class="btn">ANTRE</a>
+</article>
+<article class="card">
+<img src="./maxi-max-beatlab.png" alt="PRO-MAX BEAT LAB" class="card-logo">
+<h3>🎹 PRO-MAX BE
