@@ -1,1785 +1,587 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Form Help Center | Maximax Multi Services</title>
-
-<meta name="description" content="Maximax Multi Services Form Help Center — guided administrative assistance for immigration, government, business, tax, travel, DMV and general forms.">
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#000000">
-
-<link rel="stylesheet" href="../style.css">
-
+<title>FORM HELPER | MAXIMAX MULTI SERVICES</title>
 <style>
 :root{
-  --orange:#ff7900;
-  --apricot:#ffad4d;
-  --black:#000000;
-  --deep:#050200;
-  --soft:#120600;
-  --text:#ffd2a3;
-  --text-soft:#d8a77a;
-  --border:rgba(255,121,0,.35);
-  --border-strong:rgba(255,121,0,.75);
-  --glow:0 0 28px rgba(255,121,0,.18);
+--o:#ff7900;
+--a:#ffac57;
 }
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
-  margin:0;
-  color:var(--text);
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.08),transparent 30%),
-    #000;
-  font-family:Arial,Helvetica,sans-serif;
-}
-
-a{
-  color:inherit;
-  text-decoration:none;
-}
-
-button,
-input,
-select,
-textarea{
-  font:inherit;
-}
-
-.container{
-  width:min(1180px,92%);
-  margin:auto;
-}
-
-.top-bar{
-  padding:10px 15px;
-  text-align:center;
-  color:#000;
-  background:linear-gradient(90deg,var(--orange),var(--apricot),var(--orange));
-  font-size:.72rem;
-  font-weight:1000;
-  letter-spacing:.08em;
-}
-
-header{
-  position:sticky;
-  top:0;
-  z-index:1000;
-  border-bottom:1px solid var(--border);
-  background:rgba(0,0,0,.96);
-  backdrop-filter:blur(12px);
-}
-
-.header-inner{
-  min-height:84px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.brand-logo{
-  width:58px;
-  height:58px;
-  object-fit:cover;
-  border:2px solid var(--orange);
-  border-radius:16px;
-  box-shadow:0 0 20px rgba(255,121,0,.35);
-}
-
-.brand-text{
-  display:flex;
-  flex-direction:column;
-}
-
-.brand-text strong{
-  color:var(--orange);
-  font-size:1rem;
-  letter-spacing:.04em;
-}
-
-.brand-text span{
-  margin-top:3px;
-  color:var(--apricot);
-  font-size:.62rem;
-  font-weight:900;
-  letter-spacing:.08em;
-}
-
-nav{
-  display:flex;
-  align-items:center;
-  gap:18px;
-}
-
-nav a{
-  color:var(--text);
-  font-size:.70rem;
-  font-weight:900;
-}
-
-nav a:hover{
-  color:var(--orange);
-}
-
-.header-actions{
-  display:flex;
-  align-items:center;
-  gap:10px;
-}
-
-.language-switch{
-  display:flex;
-  align-items:center;
-  gap:5px;
-  padding:5px;
-  border:1px solid var(--border);
-  border-radius:999px;
-  background:#050200;
-}
-
-.lang-btn{
-  padding:10px 13px;
-  border:0;
-  border-radius:999px;
-  color:var(--apricot);
-  background:transparent;
-  cursor:pointer;
-  font-size:.68rem;
-  font-weight:1000;
-}
-
-.lang-btn.active{
-  color:#000;
-  background:linear-gradient(135deg,var(--orange),var(--apricot));
-}
-
-.menu-toggle{
-  display:none;
-  width:48px;
-  height:48px;
-  border:1px solid var(--orange);
-  border-radius:14px;
-  color:var(--orange);
-  background:#050200;
-  cursor:pointer;
-  font-size:1.4rem;
-}
-
-.form-page{
-  min-height:calc(100vh - 84px);
-  padding:70px 0 90px;
-}
-
-.form-hero{
-  padding:50px 25px;
-  border:1px solid var(--border-strong);
-  border-radius:30px;
-  text-align:center;
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.22),transparent 45%),
-    linear-gradient(145deg,#000,#120600,#000);
-  box-shadow:var(--glow);
-}
-
-.form-icon{
-  font-size:4.3rem;
-}
-
-.eyebrow{
-  margin-top:12px;
-  color:var(--apricot);
-  font-size:.72rem;
-  font-weight:1000;
-  letter-spacing:.13em;
-  text-transform:uppercase;
-}
-
-.form-hero h1{
-  margin:18px 0 0;
-  color:var(--orange);
-  font-size:clamp(2.8rem,8vw,5.8rem);
-  line-height:.9;
-  text-transform:uppercase;
-}
-
-.form-hero p{
-  max-width:900px;
-  margin:20px auto 0;
-  line-height:1.75;
-}
-
-.hero-buttons{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:12px;
-  margin-top:25px;
-}
-
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-height:46px;
-  padding:12px 18px;
-  border:1px solid var(--orange);
-  border-radius:13px;
-  cursor:pointer;
-  font-weight:1000;
-  font-size:.72rem;
-  text-transform:uppercase;
-  transition:.2s;
-}
-
-.btn:hover{
-  transform:translateY(-2px);
-  box-shadow:0 0 18px rgba(255,121,0,.22);
-}
-
-.btn.primary{
-  color:#000;
-  background:linear-gradient(135deg,var(--orange),var(--apricot));
-}
-
-.btn.outline{
-  color:var(--orange);
-  background:#050200;
-}
-
-.form-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
-  margin-top:38px;
-}
-
-.form-card{
-  min-height:245px;
-  display:flex;
-  flex-direction:column;
-  padding:25px;
-  border:1px solid var(--border);
-  border-radius:21px;
-  background:
-    radial-gradient(circle at top right,rgba(255,121,0,.12),transparent 42%),
-    #050200;
-  transition:.25s;
-}
-
-.form-card:hover{
-  transform:translateY(-5px);
-  border-color:var(--orange);
-  box-shadow:var(--glow);
-}
-
-.form-card-icon{
-  font-size:2.5rem;
-}
-
-.form-card h2{
-  margin:15px 0 0;
-  color:var(--orange);
-  font-size:1rem;
-  text-transform:uppercase;
-}
-
-.form-card p{
-  margin:10px 0 18px;
-  font-size:.78rem;
-  line-height:1.65;
-}
-
-.form-card .btn{
-  margin-top:auto;
-}
-
-.helper-center{
-  margin-top:40px;
-  padding:38px 25px;
-  border:1px solid var(--border-strong);
-  border-radius:28px;
-  background:
-    radial-gradient(circle at top,rgba(255,121,0,.16),transparent 45%),
-    #050200;
-  box-shadow:var(--glow);
-}
-
-.helper-header{
-  text-align:center;
-}
-
-.helper-header h2{
-  margin:10px 0 0;
-  color:var(--orange);
-  font-size:clamp(2rem,6vw,4rem);
-  text-transform:uppercase;
-}
-
-.helper-header p{
-  max-width:820px;
-  margin:14px auto 0;
-  line-height:1.7;
-}
-
-.helper-console{
-  max-width:950px;
-  margin:30px auto 0;
-  padding:22px;
-  border:1px solid var(--border);
-  border-radius:22px;
-  background:#000;
-}
-
-.helper-console label{
-  display:block;
-  margin-bottom:8px;
-  color:var(--orange);
-  font-size:.70rem;
-  font-weight:1000;
-  text-transform:uppercase;
-}
-
-.helper-console select,
-.helper-console input,
-.helper-console textarea{
-  width:100%;
-  margin-bottom:15px;
-  padding:14px 15px;
-  border:1px solid var(--border);
-  border-radius:14px;
-  outline:none;
-  color:var(--text);
-  background:#050200;
-}
-
-.helper-console select:focus,
-.helper-console input:focus,
-.helper-console textarea:focus{
-  border-color:var(--orange);
-  box-shadow:0 0 15px rgba(255,121,0,.12);
-}
-
-.helper-console option{
-  color:var(--text);
-  background:#000;
-}
-
-.helper-console textarea{
-  min-height:130px;
-  resize:vertical;
-}
-
-.helper-console input::placeholder,
-.helper-console textarea::placeholder{
-  color:var(--text-soft);
-}
-
-.form-row{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
-}
-
-.helper-result{
-  display:none;
-  margin-top:20px;
-  padding:20px;
-  border:1px solid var(--border-strong);
-  border-radius:17px;
-  background:#0b0400;
-}
-
-.helper-result.show{
-  display:block;
-}
-
-.helper-result h3{
-  margin:0;
-  color:var(--orange);
-  text-transform:uppercase;
-}
-
-.helper-result p{
-  margin-top:10px;
-  line-height:1.7;
-  font-size:.78rem;
-}
-
-.government-center,
-.document-services,
-.pathway,
-.action-box{
-  margin-top:35px;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  background:#050200;
-}
-
-.government-center h2,
-.document-services h2,
-.pathway h2,
-.action-box h2{
-  margin-top:0;
-  color:var(--orange);
-  text-align:center;
-  text-transform:uppercase;
-}
-
-.government-center > p{
-  max-width:850px;
-  margin:13px auto 0;
-  text-align:center;
-  line-height:1.7;
-}
-
-.gov-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:12px;
-  margin-top:25px;
-}
-
-.gov-item{
-  min-height:135px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  padding:16px;
-  border:1px solid var(--border);
-  border-radius:16px;
-  background:#000;
-  text-align:center;
-}
-
-.gov-item span{
-  font-size:1.8rem;
-}
-
-.gov-item strong{
-  margin-top:8px;
-  color:var(--orange);
-  font-size:.70rem;
-  line-height:1.4;
-}
-
-.gov-item a{
-  margin-top:10px;
-  color:var(--apricot);
-  font-size:.62rem;
-  font-weight:1000;
-}
-
-.document-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  margin-top:25px;
-}
-
-.document-box{
-  padding:21px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  background:#000;
-}
-
-.document-box strong{
-  display:block;
-  color:var(--orange);
-  margin-bottom:8px;
-}
-
-.document-box p{
-  font-size:.76rem;
-  line-height:1.6;
-}
-
-.pathway-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:13px;
-  margin-top:25px;
-}
-
-.pathway-step{
-  padding:22px 15px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  background:#000;
-  text-align:center;
-}
-
-.step-number{
-  width:44px;
-  height:44px;
-  display:grid;
-  place-items:center;
-  margin:0 auto 12px;
-  border-radius:50%;
-  color:#000;
-  background:var(--orange);
-  font-weight:1000;
-}
-
-.pathway-step strong{
-  display:block;
-  color:var(--orange);
-  font-size:.74rem;
-}
-
-.pathway-step p{
-  margin-top:8px;
-  font-size:.69rem;
-  line-height:1.55;
-}
-
-.action-box{
-  text-align:center;
-}
-
-.action-box h2{
-  margin-top:10px;
-}
-
-.action-box p{
-  max-width:780px;
-  margin:14px auto 0;
-  line-height:1.7;
-}
-
-.notice{
-  margin-top:30px;
-  padding:18px;
-  border-left:4px solid var(--orange);
-  border-radius:10px;
-  background:#0b0400;
-  font-size:.75rem;
-  line-height:1.65;
-}
-
-.back-home{
-  margin-top:30px;
-  text-align:center;
-}
-
+margin:0;
+background:linear-gradient(145deg,#000,#251000,#000);
+color:var(--a);
+font:16px Arial,sans-serif;
+line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+header,footer{
+padding:24px;
+text-align:center;
+background:#000;
+border-bottom:2px solid var(--o);
+}
+header img{
+width:140px;
+border:2px solid var(--o);
+border-radius:16px;
+}
+h1,h2,h3{color:var(--o)}
+h1{font-size:clamp(28px,5vw,50px)}
+h2{text-align:center}
+main{max-width:1200px;margin:auto;padding:20px}
+section{padding:26px 0}
+.hero{
+text-align:center;
+padding:45px 20px;
+border:2px solid var(--o);
+border-radius:22px;
+background:radial-gradient(ellipse,#401900,#000 80%);
+}
+.actions,nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin:16px 0;
+}
+button,.btn{
+display:inline-block;
+padding:12px 18px;
+border:1px solid var(--o);
+border-radius:10px;
+background:#160800;
+color:var(--o);
+font:bold 15px Arial;
+cursor:pointer;
+}
+button:hover,.btn:hover,.active{
+background:var(--o);
+color:#000;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(235px,1fr));
+gap:16px;
+}
+.card,.panel{
+padding:22px;
+background:linear-gradient(140deg,#291000,#000);
+border:1px solid var(--o);
+border-radius:16px;
+}
+.card h3{margin-top:0}
+.card .btn{width:100%;text-align:center}
+input:not([type=checkbox]),select,textarea{
+width:100%;
+background:#000;
+color:var(--a);
+border:1px solid var(--o);
+border-radius:9px;
+padding:14px;
+font:inherit;
+margin:8px 0;
+}
+input[type=checkbox]{accent-color:var(--o)}
+label{display:block;margin:10px 0}
 footer{
-  padding:45px 20px;
-  border-top:1px solid var(--border);
-  text-align:center;
-  background:#000;
+border-top:2px solid var(--o);
+border-bottom:0;
 }
-
-.footer-logo{
-  width:58px;
-  height:58px;
-  display:grid;
-  place-items:center;
-  margin:auto;
-  border-radius:16px;
-  color:#000;
-  background:linear-gradient(135deg,var(--orange),var(--apricot));
-  font-size:1.8rem;
-  font-weight:1000;
+.warning{
+border:1px solid var(--o);
+border-radius:12px;
+padding:15px;
+background:#241000;
 }
-
-footer h3{
-  color:var(--orange);
-}
-
-footer p{
-  font-size:.72rem;
-  line-height:1.6;
-}
-
-.hub-link{
-  color:var(--apricot);
-}
-
-@media(max-width:1000px){
-  .form-grid,
-  .document-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .gov-grid,
-  .pathway-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  nav{
-    display:none;
-    position:absolute;
-    top:84px;
-    left:4%;
-    right:4%;
-    padding:18px;
-    border:1px solid var(--border);
-    border-radius:18px;
-    background:#000;
-    flex-direction:column;
-    align-items:stretch;
-  }
-
-  nav.open{
-    display:flex;
-  }
-
-  .menu-toggle{
-    display:block;
-  }
-}
-
-@media(max-width:700px){
-  .form-grid,
-  .document-grid,
-  .gov-grid,
-  .pathway-grid,
-  .form-row{
-    grid-template-columns:1fr;
-  }
-
-  .brand-text{
-    display:none;
-  }
-
-  .brand-logo{
-    width:54px;
-    height:54px;
-  }
-
-  .lang-btn{
-    padding:9px 10px;
-    font-size:.62rem;
-  }
-
-  .form-page{
-    padding-top:35px;
-  }
+@media(max-width:600px){
+main{padding:12px}
+.grid{grid-template-columns:1fr}
 }
 </style>
 </head>
-
 <body>
 
-<div class="top-bar">
-MAXIMAX MULTI SERVICES • FORM HELP CENTER
-</div>
-
 <header>
-<div class="container header-inner">
+<img src="/maximax-multi-services.png"
+alt="MAXIMAX MULTI SERVICES">
 
-<a href="../index.html" class="brand">
-<img
-  src="../maximax-logo.jpg"
-  alt="Maximax Multi Services"
-  class="brand-logo"
-  onerror="this.style.display='none';document.getElementById('logoFallback').style.display='grid';"
->
+<h2>MAXIMAX MULTI SERVICES</h2>
+<p>BSS1815 PRO-MAX DMP</p>
 
-<div
-  id="logoFallback"
-  class="footer-logo"
-  style="display:none;margin:0;width:54px;height:54px;"
->
-M
+<div class="actions">
+<button type="button" data-lang="en">ENG</button>
+<button type="button" data-lang="es">ESP</button>
+<button type="button" data-lang="ht">KRE</button>
+<button type="button" data-lang="fr">FRA</button>
 </div>
 
-<div class="brand-text">
-<strong>MAXIMAX</strong>
-<span>MULTI SERVICES</span>
-</div>
+<nav>
+<a class="btn" href="../index.html"
+data-t="HOME|INICIO|AKÈY|ACCUEIL"></a>
+<a class="btn" href="#directory"
+data-t="FORMS|FORMULARIOS|FÒM|FORMULAIRES"></a>
+<a class="btn" href="#checklist">
+CHECKLIST
 </a>
-
-<nav id="mainNav">
-<a href="../index.html">HOME</a>
-<a href="../index.html#services">SERVICES</a>
-<a href="#form-categories">FORMS</a>
-<a href="./government-forms.html">GOVERNMENT</a>
-<a href="./ai-center.html">AI CENTER</a>
-<a href="../index.html#contact">CONTACT</a>
+<a class="btn" href="#assistant">
+AI ASSISTANT
+</a>
+<a class="btn" href="#contact">
+CONTACT
+</a>
 </nav>
-
-<div class="header-actions">
-
-<div class="language-switch">
-<button class="lang-btn active" data-lang="en">🇺🇸 ENG</button>
-<button class="lang-btn" data-lang="es">🇪🇸 ESP</button>
-<button class="lang-btn" data-lang="ht">🇭🇹 KRE</button>
-</div>
-
-<button id="menuToggle" class="menu-toggle" type="button">☰</button>
-
-</div>
-</div>
 </header>
 
-<main class="form-page">
-<div class="container">
+<main>
 
-<section class="form-hero">
+<section class="hero">
+<strong>11 — MAXIMAX MULTI SERVICES</strong>
+<h1>📋 FORM HELPER</h1>
 
-<div class="form-icon">📝</div>
+<p data-t="Find official government forms and prepare your documents.|Encuentre formularios oficiales y prepare sus documentos.|Jwenn fòm gouvènman ofisyèl epi prepare dokiman ou.|Trouvez les formulaires officiels et préparez vos documents."></p>
 
-<div class="eyebrow">
-MAXIMAX DOCUMENT CENTER
-</div>
-
-<h1
-data-en="FORM HELP CENTER"
-data-es="CENTRO DE AYUDA DE FORMULARIOS"
-data-ht="SANT ÈD FÒM">
-FORM HELP CENTER
-</h1>
-
-<p
-data-en="One organized center for supported immigration, government, business, tax, travel, DMV and general administrative forms."
-data-es="Un centro organizado para formularios de inmigración, gobierno, negocios, impuestos, viajes, DMV y otros formularios administrativos compatibles."
-data-ht="Yon sèl sant òganize pou fòm imigrasyon, gouvènman, biznis, taks, vwayaj, DMV ak lòt fòm administratif sistèm nan sipòte.">
-One organized center for supported immigration, government, business, tax, travel, DMV and general administrative forms.
-</p>
-
-<div class="hero-buttons">
-
-<a href="#form-categories" class="btn primary"
-data-en="BROWSE FORM CENTER"
-data-es="VER CENTRO DE FORMULARIOS"
-data-ht="GADE SANT FÒM NAN">
-BROWSE FORM CENTER
-</a>
-
-<a href="#form-helper-tool" class="btn outline"
-data-en="OPEN FORM HELPER"
-data-es="ABRIR ASISTENTE"
-data-ht="LOUVRI FORM HELPER">
-OPEN FORM HELPER
-</a>
-
-</div>
+<a class="btn" href="#directory"
+data-t="FIND A FORM|BUSCAR FORMULARIO|CHÈCHE YON FÒM|CHERCHER UN FORMULAIRE"></a>
 </section>
 
-<section class="form-grid" id="form-categories">
+<section id="directory">
 
-<div class="form-card">
-<div class="form-card-icon">🗽</div>
+<h2 data-t="FORM DIRECTORY|DIRECTORIO|REJIS FÒM|RÉPERTOIRE"></h2>
 
-<h2
-data-en="IMMIGRATION FORMS"
-data-es="FORMULARIOS DE INMIGRACIÓN"
-data-ht="FÒM IMIGRASYON">
-IMMIGRATION FORMS
-</h2>
+<label for="category"
+data-t="Agency|Agencia|Ajans|Agence"></label>
 
-<p
-data-en="Open supported immigration forms including family, green card, work authorization, travel, asylum, citizenship and replacement documents."
-data-es="Abra formularios de inmigración compatibles para familia, residencia, autorización de trabajo, viajes, asilo, ciudadanía y documentos de reemplazo."
-data-ht="Louvri fòm imigrasyon sistèm nan sipòte pou fanmi, green card, pèmi travay, vwayaj, azil, sitwayènte ak dokiman ranplasman.">
-Open supported immigration forms including family, green card, work authorization, travel, asylum, citizenship and replacement documents.
-</p>
-
-<a href="./immigration-services.html#immigrationForms" class="btn outline">
-IMMIGRATION CENTER
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">⚖️</div>
-
-<h2
-data-en="EOIR + BIA DOCUMENTS"
-data-es="DOCUMENTOS EOIR + BIA"
-data-ht="DOKIMAN EOIR + BIA">
-EOIR + BIA DOCUMENTS
-</h2>
-
-<p
-data-en="Open supported immigration-court and BIA document resources."
-data-es="Abra recursos compatibles de documentos del tribunal de inmigración y BIA."
-data-ht="Louvri resous dokiman sistèm nan sipòte pou tribinal imigrasyon ak BIA.">
-Open supported immigration-court and BIA document resources.
-</p>
-
-<a href="./immigration-services.html#eoirForms" class="btn outline">
-EOIR + BIA CENTER
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">🏛️</div>
-
-<h2
-data-en="GOVERNMENT FORMS"
-data-es="FORMULARIOS DEL GOBIERNO"
-data-ht="FÒM GOUVÈNMAN">
-GOVERNMENT FORMS
-</h2>
-
-<p
-data-en="Open the Maximax Government Forms Center for supported public-agency forms and resources."
-data-es="Abra el Centro de Formularios del Gobierno de Maximax para formularios y recursos de agencias públicas."
-data-ht="Louvri Sant Fòm Gouvènman Maximax pou fòm ak resous ajans piblik sistèm nan sipòte.">
-Open the Maximax Government Forms Center for supported public-agency forms and resources.
-</p>
-
-<a href="./government-forms.html" class="btn outline">
-OPEN CENTER
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">💼</div>
-
-<h2
-data-en="BUSINESS FORMS"
-data-es="FORMULARIOS DE NEGOCIOS"
-data-ht="FÒM BIZNIS">
-BUSINESS FORMS
-</h2>
-
-<p
-data-en="Business document organization, formation support and administrative form assistance."
-data-es="Organización de documentos comerciales, apoyo para formación y asistencia administrativa."
-data-ht="Òganizasyon dokiman biznis, asistans pou fòmasyon biznis ak fòm administratif.">
-Business document organization, formation support and administrative form assistance.
-</p>
-
-<a href="./business.html" class="btn outline">
-BUSINESS CENTER
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">💰</div>
-
-<h2
-data-en="TAX DOCUMENTS"
-data-es="DOCUMENTOS DE IMPUESTOS"
-data-ht="DOKIMAN TAKS">
-TAX DOCUMENTS
-</h2>
-
-<p
-data-en="Organize common tax documents and information for eligible tax-preparation services."
-data-es="Organice documentos e información fiscal para servicios de preparación de impuestos elegibles."
-data-ht="Òganize dokiman ak enfòmasyon taks pou sèvis preparasyon taks ki aplikab.">
-Organize common tax documents and information for eligible tax-preparation services.
-</p>
-
-<a href="./taxes.html" class="btn outline">
-TAX CENTER
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">🚗</div>
-
-<h2
-data-en="TRAVEL + DMV FORMS"
-data-es="FORMULARIOS VIAJES + DMV"
-data-ht="FÒM VWAYAJ + DMV">
-TRAVEL + DMV FORMS
-</h2>
-
-<p
-data-en="Document organization and general form assistance for supported travel and motor-vehicle services."
-data-es="Organización de documentos y asistencia general para servicios de viajes y vehículos."
-data-ht="Òganizasyon dokiman ak asistans fòm pou sèvis vwayaj ak machin sistèm nan sipòte.">
-Document organization and general form assistance for supported travel and motor-vehicle services.
-</p>
-
-<a href="./travel-dmv.html" class="btn outline">
-TRAVEL + DMV
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">🌎</div>
-
-<h2
-data-en="APOSTILLE DOCUMENTS"
-data-es="DOCUMENTOS DE APOSTILLA"
-data-ht="DOKIMAN APOSTILLE">
-APOSTILLE DOCUMENTS
-</h2>
-
-<p
-data-en="Organize documents and information related to supported apostille and authentication processes."
-data-es="Organice documentos e información relacionados con procesos de apostilla y autenticación."
-data-ht="Òganize dokiman ak enfòmasyon ki gen rapò ak apostille ak pwosesis otantifikasyon.">
-Organize documents and information related to supported apostille and authentication processes.
-</p>
-
-<a href="./apostille.html" class="btn outline">
-APOSTILLE CENTER
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">📜</div>
-
-<h2
-data-en="NON-CONTESTED DIVORCE"
-data-es="DIVORCIO NO CONTESTADO"
-data-ht="DIVÒS SAN KONTESTASYON">
-NON-CONTESTED DIVORCE
-</h2>
-
-<p
-data-en="Open the dedicated administrative document center for supported non-contested divorce paperwork."
-data-es="Abra el centro administrativo dedicado a documentos de divorcio no contestado compatibles."
-data-ht="Louvri sant administratif espesyal pou dokiman divòs san kontestasyon sistèm nan sipòte.">
-Open the dedicated administrative document center for supported non-contested divorce paperwork.
-</p>
-
-<a href="./non-contested-divorce.html" class="btn outline">
-DIVORCE FORMS
-</a>
-</div>
-
-<div class="form-card">
-<div class="form-card-icon">🤖</div>
-
-<h2
-data-en="AI FORM ASSISTANT"
-data-es="ASISTENTE DE FORMULARIOS IA"
-data-ht="AI FORM ASSISTANT">
-AI FORM ASSISTANT
-</h2>
-
-<p
-data-en="Use Maximax AI to help organize general information before working on a supported form."
-data-es="Use Maximax AI para organizar información general antes de trabajar con un formulario compatible."
-data-ht="Sèvi ak Maximax AI pou òganize enfòmasyon jeneral anvan ou travay sou yon fòm sistèm nan sipòte.">
-Use Maximax AI to help organize general information before working on a supported form.
-</p>
-
-<a href="./ai-center.html" class="btn outline">
-AI CENTER
-</a>
-</div>
-
-</section>
-
-<section class="helper-center" id="form-helper-tool">
-
-<div class="helper-header">
-
-<div class="eyebrow">
-MAXIMAX FORM ASSISTANT
-</div>
-
-<h2
-data-en="START FORM ASSISTANCE"
-data-es="COMENZAR ASISTENCIA"
-data-ht="KÒMANSE ASISTANS FÒM">
-START FORM ASSISTANCE
-</h2>
-
-<p
-data-en="Choose a category and describe the administrative form or document you need help organizing."
-data-es="Seleccione una categoría y describa el formulario o documento administrativo que necesita organizar."
-data-ht="Chwazi yon kategori epi eksplike ki fòm oswa dokiman administratif ou bezwen èd pou òganize.">
-Choose a category and describe the administrative form or document you need help organizing.
-</p>
-
-</div>
-
-<div class="helper-console">
-
-<div class="form-row">
-
-<div>
-<label for="formCategory">FORM CATEGORY</label>
-
-<select id="formCategory">
-<option value="">Select a category</option>
-<option value="Immigration">Immigration</option>
-<option value="EOIR / BIA">EOIR / BIA</option>
-<option value="Government Form">Government Form</option>
-<option value="Business">Business</option>
-<option value="Taxes">Taxes</option>
-<option value="Travel / DMV">Travel / DMV</option>
-<option value="Apostille">Apostille</option>
-<option value="Non-Contested Divorce">Non-Contested Divorce</option>
-<option value="Credit">Credit</option>
-<option value="Other">Other</option>
+<select id="category">
+<option value="all">ALL / TOUT</option>
+<option value="USCIS">USCIS</option>
+<option value="EOIR">EOIR + BIA</option>
+<option value="IRS">IRS</option>
+<option value="PASSPORT">PASSPORT</option>
+<option value="DMV">FLORIDA DMV</option>
+<option value="SSA">SOCIAL SECURITY</option>
 </select>
-</div>
 
-<div>
-<label for="formName">FORM / DOCUMENT NAME</label>
+<label for="search"
+data-t="Search by name or number|Buscar por nombre o número|Chèche pa non oswa nimewo|Chercher par nom ou numéro"></label>
 
-<input
-type="text"
-id="formName"
-placeholder="Example: I-765, N-400, business form, DMV document...">
-</div>
+<input id="search" type="search"
+placeholder="I-130, I-765, W-7, DS-11...">
 
-</div>
+<p id="count" aria-live="polite"></p>
 
-<label for="formRequest">
-WHAT DO YOU NEED HELP WITH?
-</label>
+<div class="grid" id="formGrid"></div>
 
-<textarea
-id="formRequest"
-placeholder="Describe the form, document, or administrative assistance you need. Do not enter passwords, Social Security numbers or complete financial-account numbers."></textarea>
-
-<button
-type="button"
-class="btn primary"
-id="startFormHelp">
-START FORM HELP
-</button>
-
-<div class="helper-result" id="helperResult">
-
-<h3>FORM REQUEST READY</h3>
-
-<p id="helperResultText"></p>
-
-<div class="hero-buttons">
-<a href="./ai-center.html" class="btn primary">
-🤖 CONTINUE TO AI CENTER
-</a>
-
-<a href="./document-checklist.html" class="btn outline">
-📋 DOCUMENT CHECKLIST
-</a>
-
-<a href="../index.html#contact" class="btn outline">
-☎ CONTACT MAXIMAX
-</a>
-</div>
-
-</div>
-</div>
 </section>
 
-<section class="government-center">
+<section id="checklist">
 
-<h2
-data-en="GOVERNMENT FORM CENTER"
-data-es="CENTRO DE FORMULARIOS DEL GOBIERNO"
-data-ht="SANT FÒM GOUVÈNMAN">
-GOVERNMENT FORM CENTER
-</h2>
+<h2 data-t="DOCUMENT CHECKLIST|LISTA DE DOCUMENTOS|LIS DOKIMAN|LISTE DES DOCUMENTS"></h2>
 
-<p
-data-en="Open the appropriate Maximax center for supported government and administrative documents."
-data-es="Abra el centro Maximax correspondiente para documentos gubernamentales y administrativos compatibles."
-data-ht="Louvri sant Maximax ki koresponn ak dokiman gouvènman ak administratif sistèm nan sipòte.">
-Open the appropriate Maximax center for supported government and administrative documents.
-</p>
+<div class="panel" id="checks"></div>
 
-<div class="gov-grid">
+<p id="progress" aria-live="polite"></p>
 
-<div class="gov-item">
-<span>🗽</span>
-<strong>USCIS</strong>
-<a href="./immigration-services.html#immigrationForms">OPEN →</a>
+<button type="button" id="resetChecks"
+data-t="RESET|REINICIAR|REKÒMANSE|RÉINITIALISER"></button>
+
+</section>
+
+<section id="assistant">
+
+<h2>🤖 AI FORM ASSISTANT</h2>
+
+<div class="panel">
+
+<label for="selected"
+data-t="Select a form|Seleccione un formulario|Chwazi yon fòm|Choisir un formulaire"></label>
+
+<select id="selected"></select>
+
+<button type="button" id="prepare"
+data-t="PREPARE QUESTION|PREPARAR PREGUNTA|PREPARE KESYON|PRÉPARER LA QUESTION"></button>
+
+<textarea id="prompt" rows="5"
+readonly aria-label="AI question"></textarea>
+
+<div class="actions">
+
+<button type="button" id="copyPrompt"
+data-t="COPY QUESTION|COPIAR PREGUNTA|KOPYE KESYON|COPIER LA QUESTION"></button>
+
+<a class="btn" id="aiLink"
+href="https://bss1815promaxdmp.com/ai-center.html?project=maximax&amp;lang=en">
+OPEN CENTRAL AI CENTER
+</a>
+
 </div>
 
-<div class="gov-item">
-<span>⚖️</span>
-<strong>EOIR + BIA</strong>
-<a href="./immigration-services.html#eoirForms">OPEN →</a>
-</div>
+<p id="copyStatus" role="status"></p>
 
-<div class="gov-item">
-<span>🏛️</span>
-<strong>GOVERNMENT FORMS</strong>
-<a href="./government-forms.html">OPEN →</a>
-</div>
-
-<div class="gov-item">
-<span>💰</span>
-<strong>TAX DOCUMENTS</strong>
-<a href="./taxes.html">OPEN →</a>
-</div>
-
-<div class="gov-item">
-<span>🚗</span>
-<strong>DMV DOCUMENTS</strong>
-<a href="./travel-dmv.html">OPEN →</a>
-</div>
-
-<div class="gov-item">
-<span>📘</span>
-<strong>TRAVEL DOCUMENTS</strong>
-<a href="./travel-dmv.html">OPEN →</a>
-</div>
-
-<div class="gov-item">
-<span>🏢</span>
-<strong>BUSINESS FILINGS</strong>
-<a href="./business.html">OPEN →</a>
-</div>
-
-<div class="gov-item">
-<span>🌎</span>
-<strong>APOSTILLE</strong>
-<a href="./apostille.html">OPEN →</a>
-</div>
+<p class="warning"
+data-t="Do not enter SSNs, A-Numbers, passwords or confidential documents. Verify AI guidance with official instructions.|No introduzca números de seguro social, números A, contraseñas ni documentos confidenciales. Verifique las instrucciones oficiales.|Pa mete nimewo sekirite sosyal, A-Number, modpas oswa dokiman konfidansyèl. Verifye repons AI yo ak enstriksyon ofisyèl.|Ne saisissez pas de données confidentielles. Vérifiez les réponses IA auprès des sources officielles."></p>
 
 </div>
 </section>
 
-<section class="document-services">
+<section id="contact">
 
-<h2
-data-en="DOCUMENT SERVICES"
-data-es="SERVICIOS DE DOCUMENTOS"
-data-ht="SÈVIS DOKIMAN">
-DOCUMENT SERVICES
-</h2>
+<h2>CONTACT MAXIMAX</h2>
 
-<div class="document-grid">
-
-<div class="document-box">
-<strong>📂 DOCUMENT ORGANIZATION</strong>
-<p>Organize supporting records into a clear administrative file.</p>
-</div>
-
-<div class="document-box">
-<strong>📝 FORM PREPARATION</strong>
-<p>Administrative assistance entering customer-provided information into supported forms.</p>
-</div>
-
-<div class="document-box">
-<strong>🔍 DOCUMENT REVIEW</strong>
-<p>Review administrative completeness and identify potentially missing information before submission.</p>
-</div>
-
-<div class="document-box">
-<strong>🌎 TRANSLATION CONNECTION</strong>
-<p>Connect to Maximax AI Translation for multilingual text assistance.</p>
-</div>
-
-<div class="document-box">
-<strong>🤖 AI ASSISTANCE</strong>
-<p>Use Maximax AI tools to organize questions, summaries and general document information.</p>
-</div>
-
-<div class="document-box">
-<strong>📋 CHECKLIST SUPPORT</strong>
-<p>Create an organized checklist for documents related to a supported administrative process.</p>
-</div>
-
-</div>
-
-<div class="hero-buttons">
-
-<a href="./document-center.html" class="btn outline">
-📂 DOCUMENT CENTER
-</a>
-
-<a href="./document-checklist.html" class="btn outline">
-📋 CHECKLIST
-</a>
-
-<a href="./translation-ai.html" class="btn outline">
-🌎 AI TRANSLATION
-</a>
-
-</div>
-
-</section>
-
-<section class="pathway">
-
-<h2
-data-en="FORM HELP PATHWAY"
-data-es="RUTA DE AYUDA DE FORMULARIOS"
-data-ht="CHEMEN ASISTANS FÒM">
-FORM HELP PATHWAY
-</h2>
-
-<div class="pathway-grid">
-
-<div class="pathway-step">
-<div class="step-number">1</div>
-
-<strong
-data-en="SELECT FORM"
-data-es="SELECCIONAR"
-data-ht="CHWAZI FÒM">
-SELECT FORM
-</strong>
-
-<p
-data-en="Identify the form or document."
-data-es="Identifique el formulario o documento."
-data-ht="Idantifye fòm oswa dokiman an.">
-Identify the form or document.
-</p>
-</div>
-
-<div class="pathway-step">
-<div class="step-number">2</div>
-
-<strong
-data-en="GATHER INFORMATION"
-data-es="REUNIR INFORMACIÓN"
-data-ht="RASANBLE">
-GATHER INFORMATION
-</strong>
-
-<p
-data-en="Collect the relevant information and records."
-data-es="Reúna la información y documentos pertinentes."
-data-ht="Rasanble enfòmasyon ak dokiman ki gen rapò.">
-Collect the relevant information and records.
-</p>
-</div>
-
-<div class="pathway-step">
-<div class="step-number">3</div>
-
-<strong
-data-en="PREPARE"
-data-es="PREPARAR"
-data-ht="PREPARE">
-PREPARE
-</strong>
-
-<p
-data-en="Organize information for the supported form."
-data-es="Organice la información para el formulario compatible."
-data-ht="Òganize enfòmasyon pou fòm sistèm nan sipòte.">
-Organize information for the supported form.
-</p>
-</div>
-
-<div class="pathway-step">
-<div class="step-number">4</div>
-
-<strong
-data-en="REVIEW"
-data-es="REVISAR"
-data-ht="VERIFYE">
-REVIEW
-</strong>
-
-<p
-data-en="Review information before official submission."
-data-es="Revise la información antes de una presentación oficial."
-data-ht="Verifye enfòmasyon yo anvan nenpòt soumèt ofisyèl.">
-Review information before official submission.
-</p>
-</div>
-
-</div>
-</section>
-
-<section class="action-box">
-
-<div class="eyebrow">
-MAXIMAX FORM HELP CENTER
-</div>
-
-<h2
-data-en="NEED HELP WITH A FORM?"
-data-es="¿NECESITA AYUDA CON UN FORMULARIO?"
-data-ht="OU BEZWEN ÈD AK YON FÒM?">
-NEED HELP WITH A FORM?
-</h2>
-
-<p
-data-en="Contact Maximax Multi Services for administrative document preparation, organization and supported form assistance."
-data-es="Contacte a Maximax Multi Services para preparación administrativa, organización de documentos y asistencia con formularios compatibles."
-data-ht="Kontakte Maximax Multi Services pou preparasyon administratif, òganizasyon dokiman ak asistans pou fòm sistèm nan sipòte.">
-Contact Maximax Multi Services for administrative document preparation, organization and supported form assistance.
-</p>
-
-<div class="hero-buttons">
-
-<a href="tel:+14076405166" class="btn primary">
+<div class="actions">
+<a class="btn" href="tel:+14076405166">
 📞 (407) 640-5166
 </a>
-
-<a href="./appointment-center.html" class="btn outline">
-📅 APPOINTMENT CENTER
+<a class="btn" href="tel:+13175381150">
+📞 (317) 538-1150
 </a>
-
-<a href="./ai-center.html" class="btn outline">
-🤖 AI CENTER
+<a class="btn" href="tel:+15162168494">
+📞 (516) 216-8494
 </a>
-
-<a href="../index.html#contact" class="btn outline"
-data-en="CONTACT CENTER"
-data-es="CENTRO DE CONTACTO"
-data-ht="SANT KONTAK">
-CONTACT CENTER
+<a class="btn"
+href="mailto:bss1815promaxdmp@gmail.com">
+EMAIL
 </a>
-
 </div>
+
+<p class="warning"
+data-t="Administrative assistance only. We are not a government agency and do not provide legal advice or guarantee approval.|Solo asistencia administrativa. No somos una agencia gubernamental ni ofrecemos asesoramiento legal o aprobación garantizada.|Asistans administratif sèlman. Nou pa yon ajans gouvènman, nou pa bay konsèy legal ni garanti apwobasyon.|Assistance administrative uniquement. Aucun conseil juridique ni garantie d'approbation."></p>
+
 </section>
 
-<div class="notice">
-<strong>IMPORTANT:</strong>
-Maximax Multi Services provides administrative document preparation, organization, typing and general information services within the scope permitted by law. Government agencies determine official form requirements, fees, eligibility, processing and approval. Maximax Multi Services is not a law firm and does not provide legal advice or legal representation. For legal advice or representation, consult an appropriately licensed attorney or accredited representative where applicable.
-</div>
-
-<div class="back-home">
-<a href="../index.html#services" class="btn outline"
-data-en="← BACK TO ALL SERVICES"
-data-es="← VOLVER A TODOS LOS SERVICIOS"
-data-ht="← RETOUNEN NAN TOUT SÈVIS YO">
-← BACK TO ALL SERVICES
-</a>
-</div>
-
-</div>
 </main>
 
 <footer>
-<div class="container">
-
-<div class="footer-logo">M</div>
-
-<h3>MAXIMAX MULTI SERVICES</h3>
-
-<p>
-PROFESSIONAL SERVICES • DIGITAL SOLUTIONS • AI ASSISTANCE
-</p>
-
-<p class="hub-link">
-Part of BSS1815 PRO-MAX DMP
-</p>
-
-<p>
-© <span id="currentYear"></span> Maximax Multi Services
-</p>
-
-</div>
+<strong>MAXIMAX MULTI SERVICES</strong>
+<p>BSS1815 PRO-MAX DMP</p>
+<p>DEVAN DEVAN NÈT™</p>
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+<p>© <span id="year"></span> MAXIMAX MULTI SERVICES</p>
 </footer>
 
-<script src="../javascript.js"></script>
-
 <script>
-(() => {
 "use strict";
 
-/* =========================================================
-   MAXIMAX FORM HELP CENTER
-   ========================================================= */
+const sources={
+USCIS:"https://www.uscis.gov/forms/all-forms",
+EOIR:"https://www.justice.gov/eoir/forms",
+IRS:"https://www.irs.gov/forms-instructions",
+PASSPORT:"https://travel.state.gov/en/passports/apply/help/forms.html",
+DMV:"https://www.flhsmv.gov/resources/forms/",
+SSA:"https://www.ssa.gov/forms/"
+};
 
-const STORAGE_LANGUAGE = "maximaxLanguage";
-const STORAGE_FORM = "maximaxFormRequest";
+const forms=[
+["USCIS","I-130","Petition for Alien Relative"],
+["USCIS","I-485","Adjustment of Status"],
+["USCIS","I-765","Employment Authorization"],
+["USCIS","I-131","Travel Documents"],
+["USCIS","I-821","Temporary Protected Status"],
+["USCIS","I-589","Asylum Application"],
+["USCIS","I-90","Replace Permanent Resident Card"],
+["USCIS","N-400","Naturalization"],
+["USCIS","N-600","Certificate of Citizenship"],
+["USCIS","I-864","Affidavit of Support"],
+["USCIS","I-912","Request for Fee Waiver"],
+["USCIS","I-751","Remove Conditions on Residence"],
+["USCIS","I-102","Replacement Arrival Departure Record"],
+["USCIS","I-290B","Notice of Appeal or Motion"],
+["EOIR","EOIR-26","Appeal from Immigration Judge"],
+["EOIR","EOIR-29","Appeal from DHS Decision"],
+["EOIR","EOIR-33","Change of Address"],
+["EOIR","EOIR-42A","Cancellation of Removal — Permanent Residents"],
+["EOIR","EOIR-42B","Cancellation of Removal — Nonpermanent Residents"],
+["IRS","1040","Individual Income Tax Return"],
+["IRS","W-7","ITIN Application"],
+["IRS","W-9","Taxpayer Identification Number"],
+["IRS","SS-4","Employer Identification Number"],
+["IRS","4506-T","Tax Return Transcript"],
+["IRS","4868","Tax Filing Extension"],
+["PASSPORT","DS-11","Passport Application"],
+["PASSPORT","DS-82","Passport Renewal"],
+["PASSPORT","DS-64","Lost or Stolen Passport"],
+["PASSPORT","DS-3053","Statement of Consent"],
+["PASSPORT","DS-5504","Passport Correction or Change"],
+["DMV","DMV","Driver and Vehicle Forms"],
+["SSA","SS-5","Social Security Card Application"],
+["SSA","SSA","Social Security Forms"]
+];
 
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
+const checklist=[
+"Verify official form edition|Verificar edición oficial|Verifye vèsyon ofisyèl fòm nan|Vérifier la version officielle",
+"Read official instructions|Leer instrucciones oficiales|Li enstriksyon ofisyèl yo|Lire les instructions officielles",
+"Check eligibility|Verificar elegibilidad|Verifye kalifikasyon|Vérifier les critères",
+"Prepare supporting documents|Preparar documentos|Prepare dokiman sipò yo|Préparer les justificatifs",
+"Review applicable fees|Revisar tarifas|Verifye frè aplikab yo|Vérifier les frais",
+"Review signatures and filing instructions|Revisar firmas e instrucciones|Verifye siyati ak enstriksyon depo|Vérifier signatures et dépôt",
+"Keep a copy of documents|Guardar una copia|Kenbe yon kopi dokiman yo|Conserver une copie"
+];
 
-const languageButtons =
-  document.querySelectorAll(".lang-btn");
+const $=id=>document.getElementById(id);
 
-const category =
-  document.getElementById("formCategory");
+const languages=["en","es","ht","fr"];
 
-const formName =
-  document.getElementById("formName");
+let lang="en";
 
-const request =
-  document.getElementById("formRequest");
+try{
+lang=localStorage.getItem("maximaxLanguage")||"en";
+}catch(e){}
 
-const startButton =
-  document.getElementById("startFormHelp");
+if(!languages.includes(lang))lang="en";
 
-const result =
-  document.getElementById("helperResult");
-
-const resultText =
-  document.getElementById("helperResultText");
-
-const currentYear =
-  document.getElementById("currentYear");
-
-
-/* =========================================================
-   YEAR
-   ========================================================= */
-
-if(currentYear){
-  currentYear.textContent =
-    new Date().getFullYear();
+function t(value){
+return value.split("|")[languages.indexOf(lang)];
 }
 
-
-/* =========================================================
-   MOBILE MENU
-   ========================================================= */
-
-if(menuToggle && mainNav){
-
-  menuToggle.addEventListener("click", () => {
-
-    mainNav.classList.toggle("open");
-
-    menuToggle.textContent =
-      mainNav.classList.contains("open")
-        ? "✕"
-        : "☰";
-
-  });
-
-
-  mainNav.querySelectorAll("a").forEach(link => {
-
-    link.addEventListener("click", () => {
-
-      mainNav.classList.remove("open");
-
-      menuToggle.textContent = "☰";
-
-    });
-
-  });
-
+function aiURL(){
+const url=new URL(
+"https://bss1815promaxdmp.com/ai-center.html"
+);
+url.searchParams.set("project","maximax");
+url.searchParams.set("lang",lang);
+return url.href;
 }
 
+function renderForms(){
 
-/* =========================================================
-   LANGUAGE
-   ========================================================= */
+const category=$("category").value;
 
-function setLanguage(lang){
+const query=$("search").value
+.trim().toLowerCase();
 
-  if(!["en","es","ht"].includes(lang)){
-    lang = "en";
-  }
+$("formGrid").replaceChildren();
 
-  document.documentElement.lang =
-    lang === "ht" ? "ht" : lang;
+let total=0;
 
+forms.forEach(([agency,number,name],i)=>{
 
-  document.querySelectorAll(
-    "[data-en]"
-  ).forEach(element => {
+if(category!=="all"&&agency!==category)return;
 
-    const translation =
-      element.getAttribute(
-        "data-" + lang
-      );
+if(!`${agency} ${number} ${name}`
+.toLowerCase().includes(query))return;
 
-    if(translation){
-      element.textContent =
-        translation;
-    }
+total++;
 
-  });
+const card=document.createElement("article");
+card.className="card";
 
+const title=document.createElement("h3");
+title.textContent=number;
 
-  languageButtons.forEach(button => {
+const description=document.createElement("p");
+description.textContent=name;
 
-    button.classList.toggle(
-      "active",
-      button.dataset.lang === lang
-    );
+const label=document.createElement("strong");
+label.textContent=agency;
 
-  });
+const link=document.createElement("a");
+link.className="btn";
+link.href=sources[agency];
+link.target="_blank";
+link.rel="noopener noreferrer";
 
+link.textContent=t(
+"OFFICIAL FORM DIRECTORY|DIRECTORIO OFICIAL|REJIS FÒM OFISYÈL|RÉPERTOIRE OFFICIEL"
+);
 
-  try{
+const button=document.createElement("button");
+button.type="button";
+button.style.width="100%";
+button.style.marginTop="10px";
 
-    localStorage.setItem(
-      STORAGE_LANGUAGE,
-      lang
-    );
+button.textContent=t(
+"AI HELP|AYUDA IA|ASISTANS AI|ASSISTANCE IA"
+);
 
-  }catch(error){
-    console.warn(
-      "Language preference could not be saved.",
-      error
-    );
-  }
+button.onclick=()=>{
+$("selected").value=String(i);
+prepareQuestion();
+$("assistant").scrollIntoView({
+behavior:"smooth"
+});
+};
 
-}
+card.append(
+label,title,description,link,button
+);
 
-
-languageButtons.forEach(button => {
-
-  button.addEventListener(
-    "click",
-    () => {
-
-      setLanguage(
-        button.dataset.lang
-      );
-
-    }
-  );
+$("formGrid").append(card);
 
 });
 
+$("count").textContent=
+total+" "+t(
+"results|resultados|rezilta|résultats"
+);
 
-let savedLanguage = "en";
+}
+
+function updateProgress(){
+
+const completed=document.querySelectorAll(
+"#checks input:checked"
+).length;
+
+$("progress").textContent=
+completed+" / "+checklist.length;
+
+}
+
+function renderChecks(){
+
+const previous=Array.from(
+$("checks").querySelectorAll("input"),
+input=>input.checked
+);
+
+$("checks").replaceChildren();
+
+checklist.forEach((item,i)=>{
+
+const label=document.createElement("label");
+
+const input=document.createElement("input");
+input.type="checkbox";
+input.checked=!!previous[i];
+
+input.onchange=updateProgress;
+
+label.append(input," "+t(item));
+
+$("checks").append(label);
+
+});
+
+updateProgress();
+
+}
+
+function prepareQuestion(){
+
+const form=forms[Number($("selected").value)];
+
+if(!form)return;
+
+const [agency,number,name]=form;
+
+const questions={
+en:"Explain the official instructions, required documents and general filing process for ",
+es:"Explique las instrucciones oficiales, documentos requeridos y proceso general de ",
+ht:"Eksplike enstriksyon ofisyèl yo, dokiman ki nesesè ak pwosesis jeneral pou ",
+fr:"Expliquez les instructions officielles, les documents requis et la procédure générale pour "
+};
+
+$("prompt").value=
+questions[lang]+
+agency+" "+number+" — "+name+
+".\nOfficial source: "+sources[agency];
+
+$("copyStatus").textContent="";
+
+}
+
+function render(){
+
+document.documentElement.lang=lang;
+
+document.querySelectorAll("[data-t]")
+.forEach(element=>{
+element.textContent=t(element.dataset.t);
+});
+
+document.querySelectorAll("[data-lang]")
+.forEach(button=>{
+const active=button.dataset.lang===lang;
+button.classList.toggle("active",active);
+button.setAttribute("aria-pressed",String(active));
+});
+
+$("aiLink").href=aiURL();
+
+renderForms();
+renderChecks();
+prepareQuestion();
+
+}
+
+forms.forEach(([agency,number,name],i)=>{
+
+$("selected").add(
+new Option(
+agency+" — "+number+" — "+name,
+String(i)
+)
+);
+
+});
+
+document.querySelectorAll("[data-lang]")
+.forEach(button=>{
+
+button.onclick=()=>{
+
+lang=button.dataset.lang;
+
+try{
+localStorage.setItem("maximaxLanguage",lang);
+}catch(e){}
+
+render();
+
+};
+
+});
+
+$("category").onchange=renderForms;
+$("search").oninput=renderForms;
+$("prepare").onclick=prepareQuestion;
+$("selected").onchange=prepareQuestion;
+
+$("resetChecks").onclick=()=>{
+
+document.querySelectorAll("#checks input")
+.forEach(input=>input.checked=false);
+
+updateProgress();
+
+};
+
+$("copyPrompt").onclick=async()=>{
 
 try{
 
-  const stored =
-    localStorage.getItem(
-      STORAGE_LANGUAGE
-    );
+await navigator.clipboard.writeText(
+$("prompt").value
+);
 
-  if(
-    stored === "en" ||
-    stored === "es" ||
-    stored === "ht"
-  ){
-    savedLanguage = stored;
-  }
+$("copyStatus").textContent=t(
+"Question copied. Paste it into AI CENTER.|Pregunta copiada. Péguela en AI CENTER.|Kesyon an kopye. Kole l nan AI CENTER.|Question copiée. Collez-la dans AI CENTER."
+);
 
-}catch(error){}
+}catch(e){
 
-setLanguage(savedLanguage);
+$("prompt").focus();
+$("prompt").select();
 
-
-/* =========================================================
-   LOAD SAVED FORM REQUEST
-   ========================================================= */
-
-function loadSavedRequest(){
-
-  try{
-
-    const saved =
-      JSON.parse(
-        localStorage.getItem(
-          STORAGE_FORM
-        )
-      );
-
-    if(!saved){
-      return;
-    }
-
-    if(
-      category &&
-      saved.category
-    ){
-      category.value =
-        saved.category;
-    }
-
-    if(
-      formName &&
-      saved.form
-    ){
-      formName.value =
-        saved.form;
-    }
-
-    if(
-      request &&
-      saved.request
-    ){
-      request.value =
-        saved.request;
-    }
-
-  }catch(error){
-    console.warn(
-      "Saved form request could not be loaded.",
-      error
-    );
-  }
+$("copyStatus").textContent=t(
+"Press Ctrl+C or Command+C to copy.|Presione Ctrl+C o Command+C.|Peze Ctrl+C oswa Command+C pou kopye.|Appuyez sur Ctrl+C ou Command+C."
+);
 
 }
 
-loadSavedRequest();
+};
 
+$("year").textContent=
+new Date().getFullYear();
 
-/* =========================================================
-   FORM HELPER
-   ========================================================= */
+render();
 
-function showResult(message){
-
-  if(!result || !resultText){
-    return;
-  }
-
-  resultText.textContent =
-    message;
-
-  result.classList.add("show");
-
-  result.scrollIntoView({
-    behavior:"smooth",
-    block:"nearest"
-  });
-
-}
-
-
-function startFormAssistance(){
-
-  const selectedCategory =
-    category
-      ? category.value.trim()
-      : "";
-
-  const selectedForm =
-    formName
-      ? formName.value.trim()
-      : "";
-
-  const description =
-    request
-      ? request.value.trim()
-      : "";
-
-
-  if(
-    !selectedCategory &&
-    !selectedForm &&
-    !description
-  ){
-
-    showResult(
-      "Please select a form category or describe the document you need help with."
-    );
-
-    return;
-  }
-
-
-  const parts = [];
-
-
-  if(selectedCategory){
-
-    parts.push(
-      "Category: " +
-      selectedCategory +
-      "."
-    );
-
-  }
-
-
-  if(selectedForm){
-
-    parts.push(
-      "Form / Document: " +
-      selectedForm +
-      "."
-    );
-
-  }
-
-
-  if(description){
-
-    parts.push(
-      "Request: " +
-      description
-    );
-
-  }
-
-
-  showResult(
-    parts.join(" ") +
-    " Your request has been organized and saved on this device. Verify official requirements before submitting any government or legal document."
-  );
-
-
-  try{
-
-    localStorage.setItem(
-      STORAGE_FORM,
-      JSON.stringify({
-        category:selectedCategory,
-        form:selectedForm,
-        request:description,
-        savedAt:
-          new Date().toISOString()
-      })
-    );
-
-  }catch(error){
-
-    console.warn(
-      "Form request could not be saved.",
-      error
-    );
-
-  }
-
-}
-
-
-if(startButton){
-
-  startButton.addEventListener(
-    "click",
-    startFormAssistance
-  );
-
-}
-
-
-/* =========================================================
-   SMOOTH INTERNAL LINKS
-   ========================================================= */
-
-document.querySelectorAll(
-  'a[href^="#"]'
-).forEach(link => {
-
-  link.addEventListener(
-    "click",
-    event => {
-
-      const href =
-        link.getAttribute("href");
-
-      if(
-        !href ||
-        href === "#"
-      ){
-        return;
-      }
-
-      const target =
-        document.querySelector(href);
-
-      if(!target){
-        return;
-      }
-
-      event.preventDefault();
-
-      target.scrollIntoView({
-        behavior:"smooth",
-        block:"start"
-      });
-
-    }
-  );
-
-});
-
-})();
 </script>
 
 </body>
