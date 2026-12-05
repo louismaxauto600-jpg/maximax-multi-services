@@ -15,15 +15,15 @@ a{color:inherit;text-decoration:none}button{font:inherit}img{max-width:100%}.con
 .site-header{position:sticky;top:0;z-index:999;border-bottom:1px solid var(--border);background:rgba(0,0,0,.96);backdrop-filter:blur(15px)}
 .header-inner{min-height:96px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:flex;align-items:center;gap:14px}
-/* LOGO HEADER — KOUPE BLAN AN, ZOOM SOU LOGO A POU MOUN KA LI L */
+/* LOGO HEADER — LOGO TOU ANTYE, PA KOUPE */
 .brand-logo{
 display:block;
 width:260px;
 max-width:260px;
-height:74px;
+height:auto;
 flex-shrink:0;
-object-fit:cover;
-object-position:center 42%;
+object-fit:contain;
+object-position:center;
 padding:0;
 background:#000;
 border:2px solid var(--orange);
@@ -39,15 +39,15 @@ box-shadow:0 0 20px rgba(255,121,0,.48);
 .video-wrap{position:relative;width:min(1180px,92%);margin:15px auto 65px;overflow:hidden;background:#000;border:3px solid var(--orange);border-radius:26px;box-shadow:0 0 25px rgba(255,121,0,.45),0 0 65px rgba(255,121,0,.15)}
 .main-video{display:block;width:100%;height:auto;background:#000;object-fit:contain}
 .video-brand{position:absolute;left:16px;bottom:16px;z-index:10;display:flex;align-items:center;gap:10px;max-width:calc(100% - 190px);padding:9px 13px;border:1px solid var(--orange);border-radius:16px;color:var(--orange);background:rgba(0,0,0,.90);font-size:11px;font-weight:1000}
-/* LOGO VIDEO — KOUPE BLAN AN */
+/* LOGO VIDEO — LOGO TOU ANTYE, PA KOUPE */
 .video-brand img{
 display:block;
 width:160px;
 max-width:160px;
-height:50px;
+height:auto;
 flex-shrink:0;
-object-fit:cover;
-object-position:center 42%;
+object-fit:contain;
+object-position:center;
 background:#000;
 border-radius:8px;
 padding:0;
@@ -59,14 +59,14 @@ padding:0;
 .ai-box{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:40px;border:2px solid var(--orange);border-radius:30px;background:radial-gradient(circle at 80% 20%,rgba(255,173,77,.13),transparent 30%),linear-gradient(135deg,#100500,#000)}.ai-box h2{color:var(--orange);font-size:clamp(29px,5vw,53px);text-transform:uppercase}.ai-box p{margin:20px 0;line-height:1.7}.ai-actions{display:flex;flex-wrap:wrap;gap:10px}.ai-symbol{display:flex;align-items:center;justify-content:center;min-height:260px;border:1px solid var(--border);border-radius:25px;background:#000;color:var(--orange);font-size:100px}
 .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.contact-card{min-height:170px;padding:24px;border:1px solid var(--border);border-radius:21px;background:linear-gradient(145deg,#0d0400,#000)}.contact-card h3{margin-bottom:15px;color:var(--orange);font-size:16px}.contact-card p,.contact-card a{display:block;margin:7px 0;color:var(--text);font-size:13px;line-height:1.5}.contact-card a:hover{color:var(--orange)}
 .site-footer{padding:45px 0 25px;border-top:1px solid var(--border);background:#000;text-align:center}
-/* LOGO FOOTER — KOUPE BLAN AN */
+/* LOGO FOOTER — LOGO TOU ANTYE, PA KOUPE */
 .footer-logo{
 display:block;
 width:360px;
 max-width:90%;
-height:150px;
-object-fit:cover;
-object-position:center 42%;
+height:auto;
+object-fit:contain;
+object-position:center;
 margin:0 auto 15px;
 padding:0;
 background:#000;
@@ -76,8 +76,8 @@ box-shadow:0 0 24px rgba(255,121,0,.35);
 }
 .footer-title{color:var(--orange);font-weight:1000}.footer-platform{margin-top:8px;color:var(--apricot);font-size:12px}.copyright{margin-top:22px;color:var(--muted);font-size:10px}
 @media(max-width:1000px){.services-grid{grid-template-columns:repeat(2,1fr)}.hero-stats{grid-template-columns:repeat(2,1fr)}.centers-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:850px){.brand-logo{width:210px;max-width:210px;height:62px}.brand-title{font-size:14px}.brand-subtitle{font-size:8px}.menu-toggle{display:block}.main-nav{display:none}.main-nav.open{display:block}.nav-inner{min-height:auto;padding:18px 0;flex-direction:column;gap:18px}.language-switcher{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:1500;box-shadow:0 0 25px rgba(255,121,0,.35)}.ai-box{grid-template-columns:1fr}}
-@media(max-width:700px){.section{padding:60px 0}.hero{padding:65px 0 45px}.hero-stats,.services-grid,.centers-grid,.contact-grid{grid-template-columns:1fr}.hero-buttons{flex-direction:column}.btn{width:100%}.video-wrap{border-radius:18px}.sound-btn{right:10px;bottom:10px;min-width:125px;min-height:43px;padding:10px 14px;font-size:11px}.video-brand{left:10px;bottom:63px;max-width:calc(100% - 20px)}.ai-box{padding:25px}.footer-logo{width:320px;height:130px}}
+@media(max-width:850px){.brand-logo{width:210px;max-width:210px;height:auto}.brand-title{font-size:14px}.brand-subtitle{font-size:8px}.menu-toggle{display:block}.main-nav{display:none}.main-nav.open{display:block}.nav-inner{min-height:auto;padding:18px 0;flex-direction:column;gap:18px}.language-switcher{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:1500;box-shadow:0 0 25px rgba(255,121,0,.35)}.ai-box{grid-template-columns:1fr}}
+@media(max-width:700px){.section{padding:60px 0}.hero{padding:65px 0 45px}.hero-stats,.services-grid,.centers-grid,.contact-grid{grid-template-columns:1fr}.hero-buttons{flex-direction:column}.btn{width:100%}.video-wrap{border-radius:18px}.sound-btn{right:10px;bottom:10px;min-width:125px;min-height:43px;padding:10px 14px;font-size:11px}.video-brand{left:10px;bottom:63px;max-width:calc(100% - 20px)}.ai-box{padding:25px}.footer-logo{width:320px;height:auto}}
 </style>
 </head>
 <body>
