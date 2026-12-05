@@ -13,20 +13,21 @@ body{min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:var(--text);b
 a{color:inherit;text-decoration:none}button{font:inherit}img{max-width:100%}.container{width:min(1180px,92%);margin:auto}.section{padding:78px 0}
 .top-bar{padding:9px 15px;text-align:center;color:#000;background:linear-gradient(90deg,var(--orange),var(--apricot),var(--orange));font-size:12px;font-weight:1000;letter-spacing:1.5px}
 .site-header{position:sticky;top:0;z-index:999;border-bottom:1px solid var(--border);background:rgba(0,0,0,.96);backdrop-filter:blur(15px)}
-.header-inner{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:13px}
-/* MAXIMAX ORIGINAL LOGO — HEADER */
+.header-inner{min-height:96px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:14px}
+/* LOGO HEADER — KOUPE BLAN AN, ZOOM SOU LOGO A POU MOUN KA LI L */
 .brand-logo{
 display:block;
-width:112px;
-height:112px;
+width:260px;
+max-width:260px;
+height:74px;
 flex-shrink:0;
-object-fit:contain;
-object-position:center;
+object-fit:cover;
+object-position:center 42%;
 padding:0;
 background:#000;
 border:2px solid var(--orange);
-border-radius:17px;
+border-radius:14px;
 box-shadow:0 0 20px rgba(255,121,0,.48);
 }
 .brand-title{color:var(--orange);font-size:18px;font-weight:1000}.brand-subtitle{margin-top:4px;color:var(--apricot);font-size:10px;font-weight:900;letter-spacing:1px}.header-actions{display:flex;align-items:center;gap:12px}
@@ -38,16 +39,18 @@ box-shadow:0 0 20px rgba(255,121,0,.48);
 .video-wrap{position:relative;width:min(1180px,92%);margin:15px auto 65px;overflow:hidden;background:#000;border:3px solid var(--orange);border-radius:26px;box-shadow:0 0 25px rgba(255,121,0,.45),0 0 65px rgba(255,121,0,.15)}
 .main-video{display:block;width:100%;height:auto;background:#000;object-fit:contain}
 .video-brand{position:absolute;left:16px;bottom:16px;z-index:10;display:flex;align-items:center;gap:10px;max-width:calc(100% - 190px);padding:9px 13px;border:1px solid var(--orange);border-radius:16px;color:var(--orange);background:rgba(0,0,0,.90);font-size:11px;font-weight:1000}
-/* MAXIMAX ORIGINAL LOGO — VIDEO */
+/* LOGO VIDEO — KOUPE BLAN AN */
 .video-brand img{
 display:block;
-width:56px;
-height:56px;
+width:160px;
+max-width:160px;
+height:50px;
 flex-shrink:0;
-object-fit:contain;
-object-position:center;
+object-fit:cover;
+object-position:center 42%;
 background:#000;
 border-radius:8px;
+padding:0;
 }
 .sound-btn{position:absolute;right:18px;bottom:18px;z-index:50;min-width:145px;min-height:48px;padding:12px 18px;border:2px solid var(--orange);border-radius:999px;color:#000;background:linear-gradient(135deg,var(--orange),var(--apricot));cursor:pointer;font-size:12px;font-weight:1000}
 .section-title{margin-bottom:12px;color:var(--orange);text-align:center;font-size:clamp(28px,5vw,48px);font-weight:1000;text-transform:uppercase}.section-subtitle{max-width:760px;margin:0 auto 38px;color:var(--text);text-align:center;line-height:1.7}
@@ -56,13 +59,14 @@ border-radius:8px;
 .ai-box{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:40px;border:2px solid var(--orange);border-radius:30px;background:radial-gradient(circle at 80% 20%,rgba(255,173,77,.13),transparent 30%),linear-gradient(135deg,#100500,#000)}.ai-box h2{color:var(--orange);font-size:clamp(29px,5vw,53px);text-transform:uppercase}.ai-box p{margin:20px 0;line-height:1.7}.ai-actions{display:flex;flex-wrap:wrap;gap:10px}.ai-symbol{display:flex;align-items:center;justify-content:center;min-height:260px;border:1px solid var(--border);border-radius:25px;background:#000;color:var(--orange);font-size:100px}
 .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.contact-card{min-height:170px;padding:24px;border:1px solid var(--border);border-radius:21px;background:linear-gradient(145deg,#0d0400,#000)}.contact-card h3{margin-bottom:15px;color:var(--orange);font-size:16px}.contact-card p,.contact-card a{display:block;margin:7px 0;color:var(--text);font-size:13px;line-height:1.5}.contact-card a:hover{color:var(--orange)}
 .site-footer{padding:45px 0 25px;border-top:1px solid var(--border);background:#000;text-align:center}
-/* MAXIMAX ORIGINAL LOGO — FOOTER */
+/* LOGO FOOTER — KOUPE BLAN AN */
 .footer-logo{
 display:block;
-width:180px;
-height:180px;
-object-fit:contain;
-object-position:center;
+width:360px;
+max-width:90%;
+height:150px;
+object-fit:cover;
+object-position:center 42%;
 margin:0 auto 15px;
 padding:0;
 background:#000;
@@ -72,8 +76,8 @@ box-shadow:0 0 24px rgba(255,121,0,.35);
 }
 .footer-title{color:var(--orange);font-weight:1000}.footer-platform{margin-top:8px;color:var(--apricot);font-size:12px}.copyright{margin-top:22px;color:var(--muted);font-size:10px}
 @media(max-width:1000px){.services-grid{grid-template-columns:repeat(2,1fr)}.hero-stats{grid-template-columns:repeat(2,1fr)}.centers-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:850px){.brand-logo{width:88px;height:88px}.brand-title{font-size:14px}.brand-subtitle{font-size:8px}.menu-toggle{display:block}.main-nav{display:none}.main-nav.open{display:block}.nav-inner{min-height:auto;padding:18px 0;flex-direction:column;gap:18px}.language-switcher{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:1500;box-shadow:0 0 25px rgba(255,121,0,.35)}.ai-box{grid-template-columns:1fr}}
-@media(max-width:700px){.section{padding:60px 0}.hero{padding:65px 0 45px}.hero-stats,.services-grid,.centers-grid,.contact-grid{grid-template-columns:1fr}.hero-buttons{flex-direction:column}.btn{width:100%}.video-wrap{border-radius:18px}.sound-btn{right:10px;bottom:10px;min-width:125px;min-height:43px;padding:10px 14px;font-size:11px}.video-brand{left:10px;bottom:63px;max-width:calc(100% - 20px)}.ai-box{padding:25px}}
+@media(max-width:850px){.brand-logo{width:210px;max-width:210px;height:62px}.brand-title{font-size:14px}.brand-subtitle{font-size:8px}.menu-toggle{display:block}.main-nav{display:none}.main-nav.open{display:block}.nav-inner{min-height:auto;padding:18px 0;flex-direction:column;gap:18px}.language-switcher{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:1500;box-shadow:0 0 25px rgba(255,121,0,.35)}.ai-box{grid-template-columns:1fr}}
+@media(max-width:700px){.section{padding:60px 0}.hero{padding:65px 0 45px}.hero-stats,.services-grid,.centers-grid,.contact-grid{grid-template-columns:1fr}.hero-buttons{flex-direction:column}.btn{width:100%}.video-wrap{border-radius:18px}.sound-btn{right:10px;bottom:10px;min-width:125px;min-height:43px;padding:10px 14px;font-size:11px}.video-brand{left:10px;bottom:63px;max-width:calc(100% - 20px)}.ai-box{padding:25px}.footer-logo{width:320px;height:130px}}
 </style>
 </head>
 <body>
@@ -81,7 +85,7 @@ box-shadow:0 0 24px rgba(255,121,0,.35);
 <header class="site-header">
 <div class="container header-inner">
 <a class="brand" href="#home">
-<img class="brand-logo" src="./maximax-multi-services.jpg?v=20261205" alt="MAXIMAX MULTI SERVICES" loading="eager" decoding="async" fetchpriority="high">
+<img class="brand-logo" src="./maximax-multi-services.jpeg?v=20261205" alt="MAXIMAX MULTI SERVICES" loading="eager" decoding="async" fetchpriority="high">
 <div><div class="brand-title">MAXIMAX MULTI SERVICES</div><div class="brand-subtitle">PART OF BSS1815 PRO-MAX DMP</div></div>
 </a>
 <div class="header-actions">
@@ -125,7 +129,7 @@ box-shadow:0 0 24px rgba(255,121,0,.35);
 <section class="video-wrap">
 <video class="main-video" id="maximaxMainVideo" autoplay muted loop playsinline preload="auto"><source src="./maximax-multi-services.mp4?v=20260918" type="video/mp4"></video>
 <div class="video-brand">
-<img src="./maximax-multi-services.jpg?v=20261205" alt="Maximax">
+<img src="./maximax-multi-services.jpeg?v=20261205" alt="Maximax">
 <span>MAXIMAX MULTI SERVICES</span>
 </div>
 <button class="sound-btn" id="maximaxSoundButton" type="button">🔊 TURN SOUND ON</button>
@@ -136,7 +140,7 @@ box-shadow:0 0 24px rgba(255,121,0,.35);
 <div class="services-grid">
 <a class="service-card" href="./pages/notary.html"><span class="service-number">01</span><div class="service-icon">✍🏽</div><h3 data-en="Notary Services" data-es="Servicios Notariales" data-ht="Sèvis Notè">Notary Services</h3><p data-en="Professional notary assistance and document services." data-es="Asistencia notarial profesional y servicios de documentos." data-ht="Asistans notè pwofesyonèl ak sèvis dokiman.">Professional notary assistance and document services.</p><span class="service-open">OPEN CENTER →</span></a>
 <a class="service-card" href="./pages/taxes.html"><span class="service-number">02</span><div class="service-icon">🧾</div><h3 data-en="Tax Services" data-es="Servicios de Impuestos" data-ht="Sèvis Taks">Tax Services</h3><p data-en="Tax preparation and professional tax support." data-es="Preparación de impuestos y apoyo profesional." data-ht="Preparasyon taks ak asistans pwofesyonèl.">Tax preparation and professional tax support.</p><span class="service-open">OPEN CENTER →</span></a>
-<a class="service-card" href="./pages/immigration-services.html#immigrationForms"><span class="service-number">03</span><div class="service-icon">🗽</div><h3 data-en="Immigration Services" data-es="Servicios de Inmigración" data-ht="Sèvis Imigrasyon">Immigration Services</h3><p data-en="【entity-USCIS¦canonical_name=USCIS】 immigration forms and service assistance." data-es="Formularios 【entity-USCIS¦canonical_name=USCIS】 y asistencia de inmigración." data-ht="Fòm 【entity-USCIS¦canonical_name=USCIS】 ak asistans sèvis imigrasyon.">【entity-USCIS¦canonical_name=USCIS】 immigration forms and service assistance.</p><span class="service-open">OPEN FORMS →</span></a>
+<a class="service-card" href="./pages/immigration-services.html#immigrationForms"><span class="service-number">03</span><div class="service-icon">🗽</div><h3 data-en="Immigration Services" data-es="Servicios de Inmigración" data-ht="Sèvis Imigrasyon">Immigration Services</h3><p data-en=" 【entity-USCIS¦canonical_name=USCIS】 immigration forms and service assistance." data-es="Formularios 【entity-USCIS¦canonical_name=USCIS】 y asistencia de inmigración." data-ht="Fòm 【entity-USCIS¦canonical_name=USCIS】 ak asistans sèvis imigrasyon."> 【entity-USCIS¦canonical_name=USCIS】 immigration forms and service assistance.</p><span class="service-open">OPEN FORMS →</span></a>
 <a class="service-card" href="./pages/immigration-services.html#eoirForms"><span class="service-number">04</span><div class="service-icon">⚖️</div><h3>EOIR + 【entity-BIA¦canonical_name=BIA】</h3><p data-en="EOIR and 【entity-BIA¦canonical_name=BIA】 immigration court forms and document support." data-es="Formularios EOIR y 【entity-BIA¦canonical_name=BIA】 y apoyo documental." data-ht="Fòm EOIR ak 【entity-BIA¦canonical_name=BIA】 ansanm ak sipò dokiman.">EOIR and 【entity-BIA¦canonical_name=BIA】 immigration court forms and document support.</p><span class="service-open">OPEN FORMS →</span></a>
 <a class="service-card" href="./pages/insurance.html"><span class="service-number">05</span><div class="service-icon">🛡️</div><h3 data-en="Insurance" data-es="Seguros" data-ht="Asirans">Insurance</h3><p data-en="Insurance service information and assistance." data-es="Información y asistencia de seguros." data-ht="Enfòmasyon ak asistans pou sèvis asirans.">Insurance service information and assistance.</p><span class="service-open">OPEN CENTER →</span></a>
 <a class="service-card" href="./pages/real-estate.html"><span class="service-number">06</span><div class="service-icon">🏠</div><h3 data-en="Real Estate" data-es="Bienes Raíces" data-ht="Imobilye">Real Estate</h3><p data-en="Real estate resources and professional assistance." data-es="Recursos inmobiliarios y asistencia profesional." data-ht="Resous imobilye ak asistans pwofesyonèl.">Real estate resources and professional assistance.</p><span class="service-open">OPEN CENTER →</span></a>
@@ -156,7 +160,7 @@ box-shadow:0 0 24px rgba(255,121,0,.35);
 <h2 class="section-title" data-en="DIGITAL & SPECIALIZED CENTERS" data-es="CENTROS DIGITALES Y ESPECIALIZADOS" data-ht="SANT DIJITAL AK ESPESYALIZE">DIGITAL & SPECIALIZED CENTERS</h2>
 <p class="section-subtitle" data-en="Direct access to Maximax operational centers." data-es="Acceso directo a los centros operativos de Maximax." data-ht="Aksè dirèk nan sant operasyon Maximax yo.">Direct access to Maximax operational centers.</p>
 <div class="centers-grid">
-<a class="center-card" href="./pages/government-forms.html"><div class="center-icon">🏛️</div><div><h3 data-en="Government Forms Center" data-es="Centro de Formularios Gubernamentales" data-ht="Sant Fòm Gouvènman">Government Forms Center</h3><p>【entity-USCIS¦canonical_name=USCIS】 • EOIR • 【entity-IRS¦canonical_name=IRS】</p></div></a>
+<a class="center-card" href="./pages/government-forms.html"><div class="center-icon">🏛️</div><div><h3 data-en="Government Forms Center" data-es="Centro de Formularios Gubernamentales" data-ht="Sant Fòm Gouvènman">Government Forms Center</h3><p> 【entity-USCIS¦canonical_name=USCIS】 • EOIR • 【entity-IRS¦canonical_name=IRS】</p></div></a>
 <a class="center-card" href="./pages/non-contested-divorce.html"><div class="center-icon">📄</div><div><h3 data-en="Non-Contested Divorce" data-es="Divorcio No Contestado" data-ht="Divòs San Kontestasyon">Non-Contested Divorce</h3><p data-en="Document preparation center." data-es="Centro de preparación de documentos." data-ht="Sant preparasyon dokiman.">Document preparation center.</p></div></a>
 <a class="center-card" href="./pages/document-checklist.html"><div class="center-icon">✅</div><div><h3 data-en="Document Checklist" data-es="Lista de Documentos" data-ht="Lis Dokiman">Document Checklist</h3><p data-en="Prepare required documents." data-es="Prepare los documentos requeridos." data-ht="Prepare dokiman ki nesesè yo.">Prepare required documents.</p></div></a>
 <a class="center-card" href="./pages/document-center.html"><div class="center-icon">🗂️</div><div><h3 data-en="Document Center" data-es="Centro de Documentos" data-ht="Sant Dokiman">Document Center</h3><p data-en="Manage service documents." data-es="Administre documentos." data-ht="Jere dokiman sèvis yo.">Manage service documents.</p></div></a>
@@ -196,7 +200,7 @@ box-shadow:0 0 24px rgba(255,121,0,.35);
 </main>
 <footer class="site-footer">
 <div class="container">
-<img class="footer-logo" src="./maximax-multi-services.jpg?v=20261205" alt="MAXIMAX MULTI SERVICES" decoding="async">
+<img class="footer-logo" src="./maximax-multi-services.jpeg?v=20261205" alt="MAXIMAX MULTI SERVICES" decoding="async">
 <div class="footer-title">MAXIMAX MULTI SERVICES</div>
 <div class="footer-platform">PART OF BSS1815 PRO-MAX DMP</div>
 <div class="copyright">© <span id="currentYear"></span> MAXIMAX MULTI SERVICES. ALL RIGHTS RESERVED.</div>
