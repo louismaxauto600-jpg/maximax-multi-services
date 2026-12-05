@@ -1,19 +1,21 @@
-<!DOCTYPE html>  <html lang="en">  
-<head>  
-<meta charset="UTF-8">  
-<meta name="viewport" content="width=device-width, initial-scale=1.0">  
-<title>Maximax Multi Services | Professional Services</title>  
-<meta name="description" content="Maximax Multi Services — Professional Services, Digital Solutions and AI Assistance. Part of BSS1815 PRO-MAX DMP.">  
-<style>  
-*{box-sizing:border-box;margin:0;padding:0}  
-:root{--black:#000;--deep:#050200;--soft:#120600;--orange:#ff7900;--apricot:#ffad4d;--text:#ffd2a3;--muted:#d89558;--border:rgba(255,121,0,.48)}  
-html{scroll-behavior:smooth;background:#000}  
-body{min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:radial-gradient(circle at 15% 5%,rgba(255,121,0,.18),transparent 30%),radial-gradient(circle at 85% 20%,rgba(255,173,77,.10),transparent 28%),linear-gradient(180deg,#000,#050200 48%,#120600 100%)}  
-a{color:inherit;text-decoration:none}button{font:inherit}img{max-width:100%}.container{width:min(1180px,92%);margin:auto}.section{padding:78px 0}  
-.top-bar{padding:9px 15px;text-align:center;color:#000;background:linear-gradient(90deg,var(--orange),var(--apricot),var(--orange));font-size:12px;font-weight:1000;letter-spacing:1.5px}  
-.site-header{position:sticky;top:0;z-index:999;border-bottom:1px solid var(--border);background:rgba(0,0,0,.96);backdrop-filter:blur(15px)}  
-.header-inner{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:20px}  
-.brand{display:flex;align-items:center;gap:13px}  /* MAXIMAX ORIGINAL LOGO — HEADER */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maximax Multi Services | Professional Services</title>
+<meta name="description" content="Maximax Multi Services — Professional Services, Digital Solutions and AI Assistance. Part of BSS1815 PRO-MAX DMP.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--black:#000;--deep:#050200;--soft:#120600;--orange:#ff7900;--apricot:#ffad4d;--text:#ffd2a3;--muted:#d89558;--border:rgba(255,121,0,.48)}
+html{scroll-behavior:smooth;background:#000}
+body{min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:radial-gradient(circle at 15% 5%,rgba(255,121,0,.18),transparent 30%),radial-gradient(circle at 85% 20%,rgba(255,173,77,.10),transparent 28%),linear-gradient(180deg,#000,#050200 48%,#120600 100%)}
+a{color:inherit;text-decoration:none}button{font:inherit}img{max-width:100%}.container{width:min(1180px,92%);margin:auto}.section{padding:78px 0}
+.top-bar{padding:9px 15px;text-align:center;color:#000;background:linear-gradient(90deg,var(--orange),var(--apricot),var(--orange));font-size:12px;font-weight:1000;letter-spacing:1.5px}
+.site-header{position:sticky;top:0;z-index:999;border-bottom:1px solid var(--border);background:rgba(0,0,0,.96);backdrop-filter:blur(15px)}
+.header-inner{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:13px}
+/* MAXIMAX ORIGINAL LOGO — HEADER */
 .brand-logo{
 display:block;
 width:112px;
@@ -27,7 +29,6 @@ border:2px solid var(--orange);
 border-radius:17px;
 box-shadow:0 0 20px rgba(255,121,0,.48);
 }
-
 .brand-title{color:var(--orange);font-size:18px;font-weight:1000}.brand-subtitle{margin-top:4px;color:var(--apricot);font-size:10px;font-weight:900;letter-spacing:1px}.header-actions{display:flex;align-items:center;gap:12px}
 .language-switcher{display:flex;gap:5px;padding:5px;border:1px solid var(--border);border-radius:999px;background:#090300}.lang-btn{min-height:37px;padding:7px 10px;border:1px solid transparent;border-radius:999px;color:var(--apricot);background:#000;cursor:pointer;font-size:11px;font-weight:1000}.lang-btn.active{color:#000;border-color:var(--orange);background:linear-gradient(135deg,var(--orange),var(--apricot))}
 .menu-toggle{display:none;width:45px;height:45px;border:2px solid var(--orange);border-radius:12px;color:var(--orange);background:#000;cursor:pointer;font-size:22px}.main-nav{border-top:1px solid rgba(255,121,0,.16)}.nav-inner{min-height:52px;display:flex;align-items:center;justify-content:center;gap:28px}.nav-link{color:var(--apricot);font-size:12px;font-weight:1000}.nav-link:hover{color:var(--orange)}
@@ -37,7 +38,6 @@ box-shadow:0 0 20px rgba(255,121,0,.48);
 .video-wrap{position:relative;width:min(1180px,92%);margin:15px auto 65px;overflow:hidden;background:#000;border:3px solid var(--orange);border-radius:26px;box-shadow:0 0 25px rgba(255,121,0,.45),0 0 65px rgba(255,121,0,.15)}
 .main-video{display:block;width:100%;height:auto;background:#000;object-fit:contain}
 .video-brand{position:absolute;left:16px;bottom:16px;z-index:10;display:flex;align-items:center;gap:10px;max-width:calc(100% - 190px);padding:9px 13px;border:1px solid var(--orange);border-radius:16px;color:var(--orange);background:rgba(0,0,0,.90);font-size:11px;font-weight:1000}
-
 /* MAXIMAX ORIGINAL LOGO — VIDEO */
 .video-brand img{
 display:block;
@@ -49,7 +49,6 @@ object-position:center;
 background:#000;
 border-radius:8px;
 }
-
 .sound-btn{position:absolute;right:18px;bottom:18px;z-index:50;min-width:145px;min-height:48px;padding:12px 18px;border:2px solid var(--orange);border-radius:999px;color:#000;background:linear-gradient(135deg,var(--orange),var(--apricot));cursor:pointer;font-size:12px;font-weight:1000}
 .section-title{margin-bottom:12px;color:var(--orange);text-align:center;font-size:clamp(28px,5vw,48px);font-weight:1000;text-transform:uppercase}.section-subtitle{max-width:760px;margin:0 auto 38px;color:var(--text);text-align:center;line-height:1.7}
 .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.service-card{min-height:220px;display:flex;flex-direction:column;padding:25px;border:1px solid var(--border);border-radius:23px;background:radial-gradient(circle at 90% 0%,rgba(255,121,0,.12),transparent 32%),linear-gradient(145deg,#100500,#000);transition:.25s}.service-card:hover{transform:translateY(-5px);border-color:var(--orange);box-shadow:0 0 28px rgba(255,121,0,.22)}.service-number{color:var(--orange);font-size:12px;font-weight:1000}.service-icon{margin:15px 0 13px;font-size:32px}.service-card h3{margin-bottom:9px;color:var(--orange);font-size:17px;font-weight:1000}.service-card p{color:var(--text);font-size:12px;line-height:1.6}.service-open{margin-top:auto;padding-top:18px;color:var(--apricot);font-size:10px;font-weight:1000}
@@ -57,7 +56,6 @@ border-radius:8px;
 .ai-box{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:40px;border:2px solid var(--orange);border-radius:30px;background:radial-gradient(circle at 80% 20%,rgba(255,173,77,.13),transparent 30%),linear-gradient(135deg,#100500,#000)}.ai-box h2{color:var(--orange);font-size:clamp(29px,5vw,53px);text-transform:uppercase}.ai-box p{margin:20px 0;line-height:1.7}.ai-actions{display:flex;flex-wrap:wrap;gap:10px}.ai-symbol{display:flex;align-items:center;justify-content:center;min-height:260px;border:1px solid var(--border);border-radius:25px;background:#000;color:var(--orange);font-size:100px}
 .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.contact-card{min-height:170px;padding:24px;border:1px solid var(--border);border-radius:21px;background:linear-gradient(145deg,#0d0400,#000)}.contact-card h3{margin-bottom:15px;color:var(--orange);font-size:16px}.contact-card p,.contact-card a{display:block;margin:7px 0;color:var(--text);font-size:13px;line-height:1.5}.contact-card a:hover{color:var(--orange)}
 .site-footer{padding:45px 0 25px;border-top:1px solid var(--border);background:#000;text-align:center}
-
 /* MAXIMAX ORIGINAL LOGO — FOOTER */
 .footer-logo{
 display:block;
@@ -72,180 +70,151 @@ border:2px solid var(--orange);
 border-radius:17px;
 box-shadow:0 0 24px rgba(255,121,0,.35);
 }
-
 .footer-title{color:var(--orange);font-weight:1000}.footer-platform{margin-top:8px;color:var(--apricot);font-size:12px}.copyright{margin-top:22px;color:var(--muted);font-size:10px}
 @media(max-width:1000px){.services-grid{grid-template-columns:repeat(2,1fr)}.hero-stats{grid-template-columns:repeat(2,1fr)}.centers-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:850px){.brand-logo{width:88px;height:88px}.brand-title{font-size:14px}.brand-subtitle{font-size:8px}.menu-toggle{display:block}.main-nav{display:none}.main-nav.open{display:block}.nav-inner{min-height:auto;padding:18px 0;flex-direction:column;gap:18px}.language-switcher{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:1500;box-shadow:0 0 25px rgba(255,121,0,.35)}.ai-box{grid-template-columns:1fr}}
 @media(max-width:700px){.section{padding:60px 0}.hero{padding:65px 0 45px}.hero-stats,.services-grid,.centers-grid,.contact-grid{grid-template-columns:1fr}.hero-buttons{flex-direction:column}.btn{width:100%}.video-wrap{border-radius:18px}.sound-btn{right:10px;bottom:10px;min-width:125px;min-height:43px;padding:10px 14px;font-size:11px}.video-brand{left:10px;bottom:63px;max-width:calc(100% - 20px)}.ai-box{padding:25px}}
 </style>
-
-</head>  
-<body>  
-<div class="top-bar">MAXIMAX MULTI SERVICES • PROFESSIONAL SERVICES • DIGITAL SOLUTIONS</div>  
-<header class="site-header">  
-  <div class="container header-inner">  
-    <a class="brand" href="#home">  <!-- ORIGINAL MAXIMAX LOGO — CORRECTED -->  
-  <img  
-    class="brand-logo"  
-    src="./maxmax-multi-service.jpg?v=20261205"  
-    alt="MAXIMAX MULTI SERVICES"  
-    loading="eager"  
-    decoding="async"  
-    fetchpriority="high">  
-
-  <div><div class="brand-title">MAXIMAX MULTI SERVICES</div><div class="brand-subtitle">PART OF BSS1815 PRO-MAX DMP</div></div>  
-</a>  
-<div class="header-actions">  
-  <div class="language-switcher">  
-    <button class="lang-btn active" data-lang="en" type="button">🇺🇸 ENG</button>  
-    <button class="lang-btn" data-lang="es" type="button">🇪🇸 ESP</button>  
-    <button class="lang-btn" data-lang="ht" type="button">🇭🇹 KRE</button>  
-  </div>  
-  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" type="button">☰</button>  
+</head>
+<body>
+<div class="top-bar">MAXIMAX MULTI SERVICES • PROFESSIONAL SERVICES • DIGITAL SOLUTIONS</div>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="#home">
+<img class="brand-logo" src="./maximax-multi-services.jpg?v=20261205" alt="MAXIMAX MULTI SERVICES" loading="eager" decoding="async" fetchpriority="high">
+<div><div class="brand-title">MAXIMAX MULTI SERVICES</div><div class="brand-subtitle">PART OF BSS1815 PRO-MAX DMP</div></div>
+</a>
+<div class="header-actions">
+<div class="language-switcher">
+<button class="lang-btn active" data-lang="en" type="button">🇺🇸 ENG</button>
+<button class="lang-btn" data-lang="es" type="button">🇪🇸 ESP</button>
+<button class="lang-btn" data-lang="ht" type="button">🇭🇹 KRE</button>
 </div>
-
-  </div>  
-  <nav class="main-nav" id="mainNav">  
-    <div class="container nav-inner">  
-      <a class="nav-link" href="#home" data-en="HOME" data-es="INICIO" data-ht="AKÈY">HOME</a>  
-      <a class="nav-link" href="#services" data-en="SERVICES" data-es="SERVICIOS" data-ht="SÈVIS">SERVICES</a>  
-      <a class="nav-link" href="#centers" data-en="DIGITAL CENTERS" data-es="CENTROS DIGITALES" data-ht="SANT DIJITAL">DIGITAL CENTERS</a>  
-      <a class="nav-link" href="#ai" data-en="AI CENTER" data-es="CENTRO IA" data-ht="AI CENTER">AI CENTER</a>  
-      <a class="nav-link" href="#contact" data-en="CONTACT" data-es="CONTACTO" data-ht="KONTAK">CONTACT</a>  
-    </div>  
-  </nav>  
-</header>  
-<main>  
-<section class="hero" id="home"><div class="container">  
-  <div class="hero-content">  
-    <div class="hero-badge" data-en="PROFESSIONAL SERVICES • DIGITAL SOLUTIONS • AI ASSISTANCE" data-es="SERVICIOS PROFESIONALES • SOLUCIONES DIGITALES • ASISTENCIA IA" data-ht="SÈVIS PWOFESYONÈL • SOLISYON DIJITAL • ASISTANS AI">PROFESSIONAL SERVICES • DIGITAL SOLUTIONS • AI ASSISTANCE</div>  
-    <h1>MAXIMAX<br>MULTI SERVICES</h1>  
-    <p data-en="Professional services, digital solutions and intelligent assistance — all in one powerful service platform." data-es="Servicios profesionales, soluciones digitales y asistencia inteligente — todo en una sola plataforma." data-ht="Sèvis pwofesyonèl, solisyon dijital ak asistans entèlijan — tout nan yon sèl platfòm sèvis.">Professional services, digital solutions and intelligent assistance — all in one powerful service platform.</p>  
-    <div class="hero-buttons">  
-      <a class="btn btn-primary" href="#services" data-en="EXPLORE SERVICES" data-es="VER SERVICIOS" data-ht="GADE SÈVIS YO">EXPLORE SERVICES</a>  
-      <a class="btn" href="./pages/client-portal.html" data-en="CLIENT PORTAL" data-es="PORTAL DEL CLIENTE" data-ht="PÒTAL KLIYAN">CLIENT PORTAL</a>  
-      <a class="btn" href="./pages/appointment-center.html" data-en="APPOINTMENT" data-es="CITA" data-ht="RANDEVOU">APPOINTMENT</a>  
-    </div>  
-  </div>  
-  <div class="hero-stats">  
-    <a class="stat-card" href="#services"><div class="stat-number">16</div><div class="stat-label" data-en="CORE SERVICES" data-es="SERVICIOS PRINCIPALES" data-ht="SÈVIS PRENSIPAL">CORE SERVICES</div></a>  
-    <div class="stat-card"><div class="stat-number">3</div><div class="stat-label" data-en="LANGUAGES" data-es="IDIOMAS" data-ht="LANG">LANGUAGES</div></div>  
-    <a class="stat-card" href="./pages/ai-center.html"><div class="stat-number">AI</div><div class="stat-label" data-en="AI ASSISTANCE" data-es="ASISTENCIA IA" data-ht="ASISTANS AI">AI ASSISTANCE</div></a>  
-    <a class="stat-card" href="./pages/chat.html"><div class="stat-number">24/7</div><div class="stat-label" data-en="DIGITAL ACCESS" data-es="ACCESO DIGITAL" data-ht="AKSÈ DIJITAL">DIGITAL ACCESS</div></a>  
-  </div>  
-</div></section>  <section class="video-wrap">  
-  <video class="main-video" id="maximaxMainVideo" autoplay muted loop playsinline preload="auto"><source src="./maximax-multi-services.mp4?v=20260918" type="video/mp4"></video>    <!-- ORIGINAL MAXIMAX LOGO — VIDEO -->    <div class="video-brand">  
-    <img src="./maxmax-multi-service.jpg?v=20261205" alt="Maximax">  
-    <span>MAXIMAX MULTI SERVICES</span>  
-  </div>  <button class="sound-btn" id="maximaxSoundButton" type="button">🔊 TURN SOUND ON</button>
-
-</section>  <section class="section" id="services"><div class="container">  
-  <h2 class="section-title" data-en="16 CORE SERVICES" data-es="16 SERVICIOS PRINCIPALES" data-ht="16 SÈVIS PRENSIPAL">16 CORE SERVICES</h2>  
-  <p class="section-subtitle" data-en="Every service opens its real dedicated page." data-es="Cada servicio abre su página dedicada real." data-ht="Chak sèvis ouvri vrè paj pa li.">Every service opens its real dedicated page.</p>  
-  <div class="services-grid">  <a class="service-card" href="./pages/notary.html"><span class="service-number">01</span><div class="service-icon">✍🏽</div><h3 data-en="Notary Services" data-es="Servicios Notariales" data-ht="Sèvis Notè">Notary Services</h3><p data-en="Professional notary assistance and document services." data-es="Asistencia notarial profesional y servicios de documentos." data-ht="Asistans notè pwofesyonèl ak sèvis dokiman.">Professional notary assistance and document services.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/taxes.html"><span class="service-number">02</span><div class="service-icon">🧾</div><h3 data-en="Tax Services" data-es="Servicios de Impuestos" data-ht="Sèvis Taks">Tax Services</h3><p data-en="Tax preparation and professional tax support." data-es="Preparación de impuestos y apoyo profesional." data-ht="Preparasyon taks ak asistans pwofesyonèl.">Tax preparation and professional tax support.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/immigration-services.html#immigrationForms"><span class="service-number">03</span><div class="service-icon">🗽</div><h3 data-en="Immigration Services" data-es="Servicios de Inmigración" data-ht="Sèvis Imigrasyon">Immigration Services</h3><p data-en="USCIS immigration forms and service assistance." data-es="Formularios USCIS y asistencia de inmigración." data-ht="Fòm USCIS ak asistans sèvis imigrasyon.">USCIS immigration forms and service assistance.</p><span class="service-open">OPEN FORMS →</span></a>  
-
-<a class="service-card" href="./pages/immigration-services.html#eoirForms"><span class="service-number">04</span><div class="service-icon">⚖️</div><h3>EOIR + BIA</h3><p data-en="EOIR and BIA immigration court forms and document support." data-es="Formularios EOIR y BIA y apoyo documental." data-ht="Fòm EOIR ak BIA ansanm ak sipò dokiman.">EOIR and BIA immigration court forms and document support.</p><span class="service-open">OPEN FORMS →</span></a>  
-
-<a class="service-card" href="./pages/insurance.html"><span class="service-number">05</span><div class="service-icon">🛡️</div><h3 data-en="Insurance" data-es="Seguros" data-ht="Asirans">Insurance</h3><p data-en="Insurance service information and assistance." data-es="Información y asistencia de seguros." data-ht="Enfòmasyon ak asistans pou sèvis asirans.">Insurance service information and assistance.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/real-estate.html"><span class="service-number">06</span><div class="service-icon">🏠</div><h3 data-en="Real Estate" data-es="Bienes Raíces" data-ht="Imobilye">Real Estate</h3><p data-en="Real estate resources and professional assistance." data-es="Recursos inmobiliarios y asistencia profesional." data-ht="Resous imobilye ak asistans pwofesyonèl.">Real estate resources and professional assistance.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/business.html"><span class="service-number">07</span><div class="service-icon">💼</div><h3 data-en="Business Services" data-es="Servicios Empresariales" data-ht="Sèvis Biznis">Business Services</h3><p data-en="Business setup, documents and professional support." data-es="Creación de empresas, documentos y apoyo profesional." data-ht="Kreyasyon biznis, dokiman ak sipò pwofesyonèl.">Business setup, documents and professional support.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/apostille.html"><span class="service-number">08</span><div class="service-icon">📜</div><h3>Apostille</h3><p data-en="Apostille document service and preparation assistance." data-es="Servicio y preparación de documentos de apostilla." data-ht="Sèvis apostille ak asistans preparasyon dokiman.">Apostille document service and preparation assistance.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/travel-dmv.html"><span class="service-number">09</span><div class="service-icon">✈️</div><h3>Travel + DMV</h3><p data-en="Travel resources and DMV service assistance." data-es="Recursos de viaje y asistencia con servicios del DMV." data-ht="Resous vwayaj ak asistans sèvis DMV.">Travel resources and DMV service assistance.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/ai-center.html"><span class="service-number">10</span><div class="service-icon">🤖</div><h3>AI Center</h3><p data-en="Smart digital assistance powered by artificial intelligence." data-es="Asistencia digital inteligente con inteligencia artificial." data-ht="Asistans dijital entèlijan avèk entèlijans atifisyèl.">Smart digital assistance powered by artificial intelligence.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/form-helper.html"><span class="service-number">11</span><div class="service-icon">📝</div><h3 data-en="Form Help Center" data-es="Centro de Formularios" data-ht="Sant Èd Fòm">Form Help Center</h3><p data-en="Guided help for forms and document preparation." data-es="Ayuda guiada para formularios y preparación de documentos." data-ht="Èd gide pou fòm ak preparasyon dokiman.">Guided help for forms and document preparation.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/career-tracker.html"><span class="service-number">12</span><div class="service-icon">📈</div><h3>Career Tracker</h3><p data-en="Career organization, progress and opportunity tracking." data-es="Organización profesional y seguimiento de oportunidades." data-ht="Òganizasyon karyè ak swivi opòtinite.">Career organization, progress and opportunity tracking.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/translation-ai.html"><span class="service-number">13</span><div class="service-icon">🌐</div><h3 data-en="AI Translation" data-es="Traducción IA" data-ht="Tradiksyon AI">AI Translation</h3><p data-en="Multilingual digital translation assistance." data-es="Asistencia de traducción digital multilingüe." data-ht="Asistans tradiksyon dijital nan plizyè lang.">Multilingual digital translation assistance.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/chat.html"><span class="service-number">14</span><div class="service-icon">💬</div><h3>Chat 24/7</h3><p data-en="Digital access to assistance around the clock." data-es="Acceso digital a asistencia las 24 horas." data-ht="Aksè dijital pou asistans lajounen kou lannuit.">Digital access to assistance around the clock.</p><span class="service-open">OPEN CENTER →</span></a>  
-
-<a class="service-card" href="./pages/try-ai.html"><span class="service-number">15</span><div class="service-icon">✨</div><h3>Try AI</h3><p data-en="Experience Maximax intelligent digital tools." data-es="Pruebe las herramientas digitales inteligentes de Maximax." data-ht="Eseye zouti dijital entèlijan Maximax yo.">Experience Maximax intelligent digital tools.</p><span class="service-open">OPEN CENTER →</span></a>  
-
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" type="button">☰</button>
+</div>
+</div>
+<nav class="main-nav" id="mainNav">
+<div class="container nav-inner">
+<a class="nav-link" href="#home" data-en="HOME" data-es="INICIO" data-ht="AKÈY">HOME</a>
+<a class="nav-link" href="#services" data-en="SERVICES" data-es="SERVICIOS" data-ht="SÈVIS">SERVICES</a>
+<a class="nav-link" href="#centers" data-en="DIGITAL CENTERS" data-es="CENTROS DIGITALES" data-ht="SANT DIJITAL">DIGITAL CENTERS</a>
+<a class="nav-link" href="#ai" data-en="AI CENTER" data-es="CENTRO IA" data-ht="AI CENTER">AI CENTER</a>
+<a class="nav-link" href="#contact" data-en="CONTACT" data-es="CONTACTO" data-ht="KONTAK">CONTACT</a>
+</div>
+</nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="container">
+<div class="hero-content">
+<div class="hero-badge" data-en="PROFESSIONAL SERVICES • DIGITAL SOLUTIONS • AI ASSISTANCE" data-es="SERVICIOS PROFESIONALES • SOLUCIONES DIGITALES • ASISTENCIA IA" data-ht="SÈVIS PWOFESYONÈL • SOLISYON DIJITAL • ASISTANS AI">PROFESSIONAL SERVICES • DIGITAL SOLUTIONS • AI ASSISTANCE</div>
+<h1>MAXIMAX<br>MULTI SERVICES</h1>
+<p data-en="Professional services, digital solutions and intelligent assistance — all in one powerful service platform." data-es="Servicios profesionales, soluciones digitales y asistencia inteligente — todo en una sola plataforma." data-ht="Sèvis pwofesyonèl, solisyon dijital ak asistans entèlijan — tout nan yon sèl platfòm sèvis.">Professional services, digital solutions and intelligent assistance — all in one powerful service platform.</p>
+<div class="hero-buttons">
+<a class="btn btn-primary" href="#services" data-en="EXPLORE SERVICES" data-es="VER SERVICIOS" data-ht="GADE SÈVIS YO">EXPLORE SERVICES</a>
+<a class="btn" href="./pages/client-portal.html" data-en="CLIENT PORTAL" data-es="PORTAL DEL CLIENTE" data-ht="PÒTAL KLIYAN">CLIENT PORTAL</a>
+<a class="btn" href="./pages/appointment-center.html" data-en="APPOINTMENT" data-es="CITA" data-ht="RANDEVOU">APPOINTMENT</a>
+</div>
+</div>
+<div class="hero-stats">
+<a class="stat-card" href="#services"><div class="stat-number">16</div><div class="stat-label" data-en="CORE SERVICES" data-es="SERVICIOS PRINCIPALES" data-ht="SÈVIS PRENSIPAL">CORE SERVICES</div></a>
+<div class="stat-card"><div class="stat-number">3</div><div class="stat-label" data-en="LANGUAGES" data-es="IDIOMAS" data-ht="LANG">LANGUAGES</div></div>
+<a class="stat-card" href="./pages/ai-center.html"><div class="stat-number">AI</div><div class="stat-label" data-en="AI ASSISTANCE" data-es="ASISTENCIA IA" data-ht="ASISTANS AI">AI ASSISTANCE</div></a>
+<a class="stat-card" href="./pages/chat.html"><div class="stat-number">24/7</div><div class="stat-label" data-en="DIGITAL ACCESS" data-es="ACCESO DIGITAL" data-ht="AKSÈ DIJITAL">DIGITAL ACCESS</div></a>
+</div>
+</div></section>
+<section class="video-wrap">
+<video class="main-video" id="maximaxMainVideo" autoplay muted loop playsinline preload="auto"><source src="./maximax-multi-services.mp4?v=20260918" type="video/mp4"></video>
+<div class="video-brand">
+<img src="./maximax-multi-services.jpg?v=20261205" alt="Maximax">
+<span>MAXIMAX MULTI SERVICES</span>
+</div>
+<button class="sound-btn" id="maximaxSoundButton" type="button">🔊 TURN SOUND ON</button>
+</section>
+<section class="section" id="services"><div class="container">
+<h2 class="section-title" data-en="16 CORE SERVICES" data-es="16 SERVICIOS PRINCIPALES" data-ht="16 SÈVIS PRENSIPAL">16 CORE SERVICES</h2>
+<p class="section-subtitle" data-en="Every service opens its real dedicated page." data-es="Cada servicio abre su página dedicada real." data-ht="Chak sèvis ouvri vrè paj pa li.">Every service opens its real dedicated page.</p>
+<div class="services-grid">
+<a class="service-card" href="./pages/notary.html"><span class="service-number">01</span><div class="service-icon">✍🏽</div><h3 data-en="Notary Services" data-es="Servicios Notariales" data-ht="Sèvis Notè">Notary Services</h3><p data-en="Professional notary assistance and document services." data-es="Asistencia notarial profesional y servicios de documentos." data-ht="Asistans notè pwofesyonèl ak sèvis dokiman.">Professional notary assistance and document services.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/taxes.html"><span class="service-number">02</span><div class="service-icon">🧾</div><h3 data-en="Tax Services" data-es="Servicios de Impuestos" data-ht="Sèvis Taks">Tax Services</h3><p data-en="Tax preparation and professional tax support." data-es="Preparación de impuestos y apoyo profesional." data-ht="Preparasyon taks ak asistans pwofesyonèl.">Tax preparation and professional tax support.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/immigration-services.html#immigrationForms"><span class="service-number">03</span><div class="service-icon">🗽</div><h3 data-en="Immigration Services" data-es="Servicios de Inmigración" data-ht="Sèvis Imigrasyon">Immigration Services</h3><p data-en="【entity-USCIS¦canonical_name=USCIS】 immigration forms and service assistance." data-es="Formularios 【entity-USCIS¦canonical_name=USCIS】 y asistencia de inmigración." data-ht="Fòm 【entity-USCIS¦canonical_name=USCIS】 ak asistans sèvis imigrasyon.">【entity-USCIS¦canonical_name=USCIS】 immigration forms and service assistance.</p><span class="service-open">OPEN FORMS →</span></a>
+<a class="service-card" href="./pages/immigration-services.html#eoirForms"><span class="service-number">04</span><div class="service-icon">⚖️</div><h3>EOIR + 【entity-BIA¦canonical_name=BIA】</h3><p data-en="EOIR and 【entity-BIA¦canonical_name=BIA】 immigration court forms and document support." data-es="Formularios EOIR y 【entity-BIA¦canonical_name=BIA】 y apoyo documental." data-ht="Fòm EOIR ak 【entity-BIA¦canonical_name=BIA】 ansanm ak sipò dokiman.">EOIR and 【entity-BIA¦canonical_name=BIA】 immigration court forms and document support.</p><span class="service-open">OPEN FORMS →</span></a>
+<a class="service-card" href="./pages/insurance.html"><span class="service-number">05</span><div class="service-icon">🛡️</div><h3 data-en="Insurance" data-es="Seguros" data-ht="Asirans">Insurance</h3><p data-en="Insurance service information and assistance." data-es="Información y asistencia de seguros." data-ht="Enfòmasyon ak asistans pou sèvis asirans.">Insurance service information and assistance.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/real-estate.html"><span class="service-number">06</span><div class="service-icon">🏠</div><h3 data-en="Real Estate" data-es="Bienes Raíces" data-ht="Imobilye">Real Estate</h3><p data-en="Real estate resources and professional assistance." data-es="Recursos inmobiliarios y asistencia profesional." data-ht="Resous imobilye ak asistans pwofesyonèl.">Real estate resources and professional assistance.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/business.html"><span class="service-number">07</span><div class="service-icon">💼</div><h3 data-en="Business Services" data-es="Servicios Empresariales" data-ht="Sèvis Biznis">Business Services</h3><p data-en="Business setup, documents and professional support." data-es="Creación de empresas, documentos y apoyo profesional." data-ht="Kreyasyon biznis, dokiman ak sipò pwofesyonèl.">Business setup, documents and professional support.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/apostille.html"><span class="service-number">08</span><div class="service-icon">📜</div><h3>Apostille</h3><p data-en="Apostille document service and preparation assistance." data-es="Servicio y preparación de documentos de apostilla." data-ht="Sèvis apostille ak asistans preparasyon dokiman.">Apostille document service and preparation assistance.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/travel-dmv.html"><span class="service-number">09</span><div class="service-icon">✈️</div><h3>Travel + DMV</h3><p data-en="Travel resources and DMV service assistance." data-es="Recursos de viaje y asistencia con servicios del DMV." data-ht="Resous vwayaj ak asistans sèvis DMV.">Travel resources and DMV service assistance.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/ai-center.html"><span class="service-number">10</span><div class="service-icon">🤖</div><h3>AI Center</h3><p data-en="Smart digital assistance powered by artificial intelligence." data-es="Asistencia digital inteligente con inteligencia artificial." data-ht="Asistans dijital entèlijan avèk entèlijans atifisyèl.">Smart digital assistance powered by artificial intelligence.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/form-helper.html"><span class="service-number">11</span><div class="service-icon">📝</div><h3 data-en="Form Help Center" data-es="Centro de Formularios" data-ht="Sant Èd Fòm">Form Help Center</h3><p data-en="Guided help for forms and document preparation." data-es="Ayuda guiada para formularios y preparación de documentos." data-ht="Èd gide pou fòm ak preparasyon dokiman.">Guided help for forms and document preparation.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/career-tracker.html"><span class="service-number">12</span><div class="service-icon">📈</div><h3>Career Tracker</h3><p data-en="Career organization, progress and opportunity tracking." data-es="Organización profesional y seguimiento de oportunidades." data-ht="Òganizasyon karyè ak swivi opòtinite.">Career organization, progress and opportunity tracking.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/translation-ai.html"><span class="service-number">13</span><div class="service-icon">🌐</div><h3 data-en="AI Translation" data-es="Traducción IA" data-ht="Tradiksyon AI">AI Translation</h3><p data-en="Multilingual digital translation assistance." data-es="Asistencia de traducción digital multilingüe." data-ht="Asistans tradiksyon dijital nan plizyè lang.">Multilingual digital translation assistance.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/chat.html"><span class="service-number">14</span><div class="service-icon">💬</div><h3>Chat 24/7</h3><p data-en="Digital access to assistance around the clock." data-es="Acceso digital a asistencia las 24 horas." data-ht="Aksè dijital pou asistans lajounen kou lannuit.">Digital access to assistance around the clock.</p><span class="service-open">OPEN CENTER →</span></a>
+<a class="service-card" href="./pages/try-ai.html"><span class="service-number">15</span><div class="service-icon">✨</div><h3>Try AI</h3><p data-en="Experience Maximax intelligent digital tools." data-es="Pruebe las herramientas digitales inteligentes de Maximax." data-ht="Eseye zouti dijital entèlijan Maximax yo.">Experience Maximax intelligent digital tools.</p><span class="service-open">OPEN CENTER →</span></a>
 <a class="service-card" href="./pages/credit-repair.html"><span class="service-number">16</span><div class="service-icon">💳</div><h3 data-en="Credit Repair" data-es="Reparación de Crédito" data-ht="Reparasyon Kredi">Credit Repair</h3><p data-en="Credit education, organization and service assistance." data-es="Educación, organización y asistencia de crédito." data-ht="Edikasyon, òganizasyon ak asistans pou kredi.">Credit education, organization and service assistance.</p><span class="service-open">OPEN CENTER →</span></a>
-
-  </div>  
-</div></section>  <section class="section centers" id="centers"><div class="container">    <h2 class="section-title" data-en="DIGITAL & SPECIALIZED CENTERS" data-es="CENTROS DIGITALES Y ESPECIALIZADOS" data-ht="SANT DIJITAL AK ESPESYALIZE">DIGITAL & SPECIALIZED CENTERS</h2>    <p class="section-subtitle" data-en="Direct access to Maximax operational centers." data-es="Acceso directo a los centros operativos de Maximax." data-ht="Aksè dirèk nan sant operasyon Maximax yo.">Direct access to Maximax operational centers.</p>    <div class="centers-grid">  <a class="center-card" href="./pages/government-forms.html"><div class="center-icon">🏛️</div><div><h3 data-en="Government Forms Center" data-es="Centro de Formularios Gubernamentales" data-ht="Sant Fòm Gouvènman">Government Forms Center</h3><p>USCIS • EOIR • IRS</p></div></a>  
-
-<a class="center-card" href="./pages/non-contested-divorce.html"><div class="center-icon">📄</div><div><h3 data-en="Non-Contested Divorce" data-es="Divorcio No Contestado" data-ht="Divòs San Kontestasyon">Non-Contested Divorce</h3><p data-en="Document preparation center." data-es="Centro de preparación de documentos." data-ht="Sant preparasyon dokiman.">Document preparation center.</p></div></a>  
-
-<a class="center-card" href="./pages/document-checklist.html"><div class="center-icon">✅</div><div><h3 data-en="Document Checklist" data-es="Lista de Documentos" data-ht="Lis Dokiman">Document Checklist</h3><p data-en="Prepare required documents." data-es="Prepare los documentos requeridos." data-ht="Prepare dokiman ki nesesè yo.">Prepare required documents.</p></div></a>  
-
-<a class="center-card" href="./pages/document-center.html"><div class="center-icon">🗂️</div><div><h3 data-en="Document Center" data-es="Centro de Documentos" data-ht="Sant Dokiman">Document Center</h3><p data-en="Manage service documents." data-es="Administre documentos." data-ht="Jere dokiman sèvis yo.">Manage service documents.</p></div></a>  
-
-<a class="center-card" href="./pages/appointment-center.html"><div class="center-icon">📅</div><div><h3 data-en="Appointment Center" data-es="Centro de Citas" data-ht="Sant Randevou">Appointment Center</h3><p data-en="Book and manage appointments." data-es="Reserve y administre citas." data-ht="Rezève epi jere randevou.">Book and manage appointments.</p></div></a>  
-
-<a class="center-card" href="./pages/client-portal.html"><div class="center-icon">👤</div><div><h3 data-en="Client Portal" data-es="Portal del Cliente" data-ht="Pòtal Kliyan">Client Portal</h3><p data-en="Client access and service tracking." data-es="Acceso y seguimiento." data-ht="Aksè kliyan ak swivi sèvis.">Client access and service tracking.</p></div></a>  
-
-<a class="center-card" href="./pages/contact-center.html"><div class="center-icon">☎️</div><div><h3 data-en="Contact Center" data-es="Centro de Contacto" data-ht="Sant Kontak">Contact Center</h3><p data-en="Reach Maximax support." data-es="Contacte soporte." data-ht="Kontakte sipò Maximax.">Reach Maximax support.</p></div></a>  
-
-<a class="center-card" href="./pages/payment-center.html"><div class="center-icon">💳</div><div><h3 data-en="Payment Center" data-es="Centro de Pagos" data-ht="Sant Peman">Payment Center</h3><p data-en="Payment tools and service payments." data-es="Herramientas de pago." data-ht="Zouti peman ak peman sèvis.">Payment tools and service payments.</p></div></a>  
-
-<a class="center-card" href="./pages/receipt-center.html"><div class="center-icon">🧾</div><div><h3 data-en="Receipt Center" data-es="Centro de Recibos" data-ht="Sant Resi">Receipt Center</h3><p data-en="Create and review receipts." data-es="Cree y revise recibos." data-ht="Kreye epi verifye resi.">Create and review receipts.</p></div></a>  
-
-<a class="center-card" href="./pages/invoice-center.html"><div class="center-icon">📑</div><div><h3 data-en="Invoice Center" data-es="Centro de Facturas" data-ht="Sant Fakti">Invoice Center</h3><p data-en="Create and manage invoices." data-es="Cree y administre facturas." data-ht="Kreye epi jere fakti.">Create and manage invoices.</p></div></a>  
-
+</div>
+</div></section>
+<section class="section centers" id="centers"><div class="container">
+<h2 class="section-title" data-en="DIGITAL & SPECIALIZED CENTERS" data-es="CENTROS DIGITALES Y ESPECIALIZADOS" data-ht="SANT DIJITAL AK ESPESYALIZE">DIGITAL & SPECIALIZED CENTERS</h2>
+<p class="section-subtitle" data-en="Direct access to Maximax operational centers." data-es="Acceso directo a los centros operativos de Maximax." data-ht="Aksè dirèk nan sant operasyon Maximax yo.">Direct access to Maximax operational centers.</p>
+<div class="centers-grid">
+<a class="center-card" href="./pages/government-forms.html"><div class="center-icon">🏛️</div><div><h3 data-en="Government Forms Center" data-es="Centro de Formularios Gubernamentales" data-ht="Sant Fòm Gouvènman">Government Forms Center</h3><p>【entity-USCIS¦canonical_name=USCIS】 • EOIR • 【entity-IRS¦canonical_name=IRS】</p></div></a>
+<a class="center-card" href="./pages/non-contested-divorce.html"><div class="center-icon">📄</div><div><h3 data-en="Non-Contested Divorce" data-es="Divorcio No Contestado" data-ht="Divòs San Kontestasyon">Non-Contested Divorce</h3><p data-en="Document preparation center." data-es="Centro de preparación de documentos." data-ht="Sant preparasyon dokiman.">Document preparation center.</p></div></a>
+<a class="center-card" href="./pages/document-checklist.html"><div class="center-icon">✅</div><div><h3 data-en="Document Checklist" data-es="Lista de Documentos" data-ht="Lis Dokiman">Document Checklist</h3><p data-en="Prepare required documents." data-es="Prepare los documentos requeridos." data-ht="Prepare dokiman ki nesesè yo.">Prepare required documents.</p></div></a>
+<a class="center-card" href="./pages/document-center.html"><div class="center-icon">🗂️</div><div><h3 data-en="Document Center" data-es="Centro de Documentos" data-ht="Sant Dokiman">Document Center</h3><p data-en="Manage service documents." data-es="Administre documentos." data-ht="Jere dokiman sèvis yo.">Manage service documents.</p></div></a>
+<a class="center-card" href="./pages/appointment-center.html"><div class="center-icon">📅</div><div><h3 data-en="Appointment Center" data-es="Centro de Citas" data-ht="Sant Randevou">Appointment Center</h3><p data-en="Book and manage appointments." data-es="Reserve y administre citas." data-ht="Rezève epi jere randevou.">Book and manage appointments.</p></div></a>
+<a class="center-card" href="./pages/client-portal.html"><div class="center-icon">👤</div><div><h3 data-en="Client Portal" data-es="Portal del Cliente" data-ht="Pòtal Kliyan">Client Portal</h3><p data-en="Client access and service tracking." data-es="Acceso y seguimiento." data-ht="Aksè kliyan ak swivi sèvis.">Client access and service tracking.</p></div></a>
+<a class="center-card" href="./pages/contact-center.html"><div class="center-icon">☎️</div><div><h3 data-en="Contact Center" data-es="Centro de Contacto" data-ht="Sant Kontak">Contact Center</h3><p data-en="Reach Maximax support." data-es="Contacte soporte." data-ht="Kontakte sipò Maximax.">Reach Maximax support.</p></div></a>
+<a class="center-card" href="./pages/payment-center.html"><div class="center-icon">💳</div><div><h3 data-en="Payment Center" data-es="Centro de Pagos" data-ht="Sant Peman">Payment Center</h3><p data-en="Payment tools and service payments." data-es="Herramientas de pago." data-ht="Zouti peman ak peman sèvis.">Payment tools and service payments.</p></div></a>
+<a class="center-card" href="./pages/receipt-center.html"><div class="center-icon">🧾</div><div><h3 data-en="Receipt Center" data-es="Centro de Recibos" data-ht="Sant Resi">Receipt Center</h3><p data-en="Create and review receipts." data-es="Cree y revise recibos." data-ht="Kreye epi verifye resi.">Create and review receipts.</p></div></a>
+<a class="center-card" href="./pages/invoice-center.html"><div class="center-icon">📑</div><div><h3 data-en="Invoice Center" data-es="Centro de Facturas" data-ht="Sant Fakti">Invoice Center</h3><p data-en="Create and manage invoices." data-es="Cree y administre facturas." data-ht="Kreye epi jere fakti.">Create and manage invoices.</p></div></a>
 <a class="center-card" href="./pages/service-request-center.html"><div class="center-icon">📬</div><div><h3 data-en="Service Request Center" data-es="Centro de Solicitudes" data-ht="Sant Demann Sèvis">Service Request Center</h3><p data-en="Submit a new service request." data-es="Envíe una nueva solicitud." data-ht="Voye yon nouvo demann sèvis.">Submit a new service request.</p></div></a>
-
-  </div>  
-</div></section>  <section class="section" id="ai">  
-<div class="container">  
-<div class="ai-box">  
-<div>  <h2>MAXIMAX AI CENTER</h2>  <p data-en="Use Maximax digital tools for guided assistance, forms, translation and intelligent support." data-es="Use las herramientas digitales de Maximax para asistencia guiada, formularios, traducción y soporte inteligente." data-ht="Sèvi ak zouti dijital Maximax pou asistans gide, fòm, tradiksyon ak sipò entèlijan.">Use Maximax digital tools for guided assistance, forms, translation and intelligent support.</p>  <div class="ai-actions">  
-<a class="btn btn-primary" href="./pages/ai-center.html">OPEN AI CENTER</a>  
-<a class="btn" href="./pages/form-helper.html">FORM HELPER</a>  
-<a class="btn" href="./pages/try-ai.html">TRY AI</a>  
-</div>  </div>  
-<div class="ai-symbol">🤖</div>  
-</div>  
-</div>  
-</section>  <section class="section" id="contact"><div class="container">    <h2 class="section-title" data-en="CONTACT MAXIMAX" data-es="CONTACTE MAXIMAX" data-ht="KONTAKTE MAXIMAX">CONTACT MAXIMAX</h2>    <div class="contact-grid">  <div class="contact-card"><h3 data-en="PHONE" data-es="TELÉFONO" data-ht="TELEFÒN">PHONE</h3><a href="tel:+14076405166">(407) 640-5166</a><a href="tel:+13175381150">(317) 538-1150</a><a href="tel:+15162168494">(516) 216-8494</a></div>  
-
-<div class="contact-card"><h3 data-en="EMAIL" data-es="CORREO" data-ht="IMÈL">EMAIL</h3><a href="mailto:bss1815promaxdmp@gmail.com">bss1815promaxdmp@gmail.com</a></div>  
-
+</div>
+</div></section>
+<section class="section" id="ai">
+<div class="container">
+<div class="ai-box">
+<div>
+<h2>MAXIMAX AI CENTER</h2>
+<p data-en="Use Maximax digital tools for guided assistance, forms, translation and intelligent support." data-es="Use las herramientas digitales de Maximax para asistencia guiada, formularios, traducción y soporte inteligente." data-ht="Sèvi ak zouti dijital Maximax pou asistans gide, fòm, tradiksyon ak sipò entèlijan.">Use Maximax digital tools for guided assistance, forms, translation and intelligent support.</p>
+<div class="ai-actions">
+<a class="btn btn-primary" href="./pages/ai-center.html">OPEN AI CENTER</a>
+<a class="btn" href="./pages/form-helper.html">FORM HELPER</a>
+<a class="btn" href="./pages/try-ai.html">TRY AI</a>
+</div>
+</div>
+<div class="ai-symbol">🤖</div>
+</div>
+</div>
+</section>
+<section class="section" id="contact"><div class="container">
+<h2 class="section-title" data-en="CONTACT MAXIMAX" data-es="CONTACTE MAXIMAX" data-ht="KONTAKTE MAXIMAX">CONTACT MAXIMAX</h2>
+<div class="contact-grid">
+<div class="contact-card"><h3 data-en="PHONE" data-es="TELÉFONO" data-ht="TELEFÒN">PHONE</h3><a href="tel:+14076405166">(407) 640-5166</a><a href="tel:+13175381150">(317) 538-1150</a><a href="tel:+15162168494">(516) 216-8494</a></div>
+<div class="contact-card"><h3 data-en="EMAIL" data-es="CORREO" data-ht="IMÈL">EMAIL</h3><a href="mailto:bss1815promaxdmp@gmail.com">bss1815promaxdmp@gmail.com</a></div>
 <div class="contact-card"><h3 data-en="WEBSITE" data-es="SITIO WEB" data-ht="SIT ENTÈNÈT">WEBSITE</h3><p>bss1815pro-maxdmp.com</p><a href="./pages/contact-center.html" data-en="OPEN CONTACT CENTER →" data-es="ABRIR CENTRO DE CONTACTO →" data-ht="OUVRI SANT KONTAK →">OPEN CONTACT CENTER →</a></div>
-
-  </div>  
-</div></section>  </main>  <footer class="site-footer">  
-<div class="container">  <!-- ORIGINAL MAXIMAX LOGO — FOOTER CORRECTED -->  <img  
-class="footer-logo"  
-src="./maxmax-multi-service.jpg?v=20261205"  
-alt="MAXIMAX MULTI SERVICES"  
-decoding="async">
-
-<div class="footer-title">MAXIMAX MULTI SERVICES</div>  <div class="footer-platform">PART OF BSS1815 PRO-MAX DMP</div>  <div class="copyright">© <span id="currentYear"></span> MAXIMAX MULTI SERVICES. ALL RIGHTS RESERVED.</div>  </div>  
-</footer>  <script>  
-(function(){  
-"use strict";  
-  
-var year=document.getElementById("currentYear");if(year)year.textContent=new Date().getFullYear();  
-  
-var menuToggle=document.getElementById("menuToggle"),mainNav=document.getElementById("mainNav");  
-  
-if(menuToggle&&mainNav){menuToggle.addEventListener("click",function(){var open=mainNav.classList.toggle("open");menuToggle.setAttribute("aria-expanded",open?"true":"false");menuToggle.textContent=open?"✕":"☰"});mainNav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){mainNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰"})})}  
-  
-var buttons=document.querySelectorAll(".lang-btn"),items=document.querySelectorAll("[data-en],[data-es],[data-ht]"),supported=["en","es","ht"],key="maximaxLanguage";  
-  
-function applyLanguage(lang){if(supported.indexOf(lang)===-1)lang="en";document.documentElement.lang=lang==="ht"?"ht":lang;items.forEach(function(el){var t=el.getAttribute("data-"+lang);if(t!==null&&t!=="")el.textContent=t});buttons.forEach(function(b){var active=b.getAttribute("data-lang")===lang;b.classList.toggle("active",active);b.setAttribute("aria-pressed",active?"true":"false")});try{localStorage.setItem(key,lang)}catch(e){}}  
-  
-buttons.forEach(function(b){b.addEventListener("click",function(){applyLanguage(b.getAttribute("data-lang"))})});var saved="en";try{var s=localStorage.getItem(key);if(supported.indexOf(s)!==-1)saved=s}catch(e){}applyLanguage(saved);  
-  
-var video=document.getElementById("maximaxMainVideo"),sound=document.getElementById("maximaxSoundButton");if(video&&sound){video.muted=true;var p=video.play();if(p&&p.catch)p.catch(function(){});sound.addEventListener("click",function(){video.muted=!video.muted;var play=video.play();if(play&&play.catch)play.catch(function(){});sound.textContent=video.muted?"🔊 TURN SOUND ON":"🔇 MUTE SOUND"})}  
-  
-document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){var h=a.getAttribute("href");if(!h||h==="#")return;var t=document.querySelector(h);if(!t)return;e.preventDefault();var head=document.querySelector(".site-header"),off=head?head.offsetHeight+10:10;window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-off,behavior:"smooth"})})});  
-  
-window.addEventListener("resize",function(){if(window.innerWidth>850&&mainNav&&menuToggle){mainNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰"}});  
-  
-})();  
-</script>  </body>  
-</html>  SA SA YE LA MENM
+</div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<img class="footer-logo" src="./maximax-multi-services.jpg?v=20261205" alt="MAXIMAX MULTI SERVICES" decoding="async">
+<div class="footer-title">MAXIMAX MULTI SERVICES</div>
+<div class="footer-platform">PART OF BSS1815 PRO-MAX DMP</div>
+<div class="copyright">© <span id="currentYear"></span> MAXIMAX MULTI SERVICES. ALL RIGHTS RESERVED.</div>
+</div>
+</footer>
+<script>
+(function(){
+"use strict";
+var year=document.getElementById("currentYear");if(year)year.textContent=new Date().getFullYear();
+var menuToggle=document.getElementById("menuToggle"),mainNav=document.getElementById("mainNav");
+if(menuToggle&&mainNav){menuToggle.addEventListener("click",function(){var open=mainNav.classList.toggle("open");menuToggle.setAttribute("aria-expanded",open?"true":"false");menuToggle.textContent=open?"✕":"☰"});mainNav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){mainNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰"})})}
+var buttons=document.querySelectorAll(".lang-btn"),items=document.querySelectorAll("[data-en],[data-es],[data-ht]"),supported=["en","es","ht"],key="maximaxLanguage";
+function applyLanguage(lang){if(supported.indexOf(lang)===-1)lang="en";document.documentElement.lang=lang==="ht"?"ht":lang;items.forEach(function(el){var t=el.getAttribute("data-"+lang);if(t!==null&&t!=="")el.textContent=t});buttons.forEach(function(b){var active=b.getAttribute("data-lang")===lang;b.classList.toggle("active",active);b.setAttribute("aria-pressed",active?"true":"false")});try{localStorage.setItem(key,lang)}catch(e){}}
+buttons.forEach(function(b){b.addEventListener("click",function(){applyLanguage(b.getAttribute("data-lang"))})});var saved="en";try{var s=localStorage.getItem(key);if(supported.indexOf(s)!==-1)saved=s}catch(e){}applyLanguage(saved);
+var video=document.getElementById("maximaxMainVideo"),sound=document.getElementById("maximaxSoundButton");if(video&&sound){video.muted=true;var p=video.play();if(p&&p.catch)p.catch(function(){});sound.addEventListener("click",function(){video.muted=!video.muted;var play=video.play();if(play&&play.catch)play.catch(function(){});sound.textContent=video.muted?"🔊 TURN SOUND ON":"🔇 MUTE SOUND"})}
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){var h=a.getAttribute("href");if(!h||h==="#")return;var t=document.querySelector(h);if(!t)return;e.preventDefault();var head=document.querySelector(".site-header"),off=head?head.offsetHeight+10:10;window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-off,behavior:"smooth"})})});
+window.addEventListener("resize",function(){if(window.innerWidth>850&&mainNav&&menuToggle){mainNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰"}});
+})();
+</script>
+</body>
+</html>
