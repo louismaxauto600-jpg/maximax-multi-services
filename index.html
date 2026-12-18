@@ -140,17 +140,14 @@ a{color:inherit;text-decoration:none}button{font:inherit}img{max-width:100%}.con
 <h2>MAXIMAX AI CENTER</h2>
 <p data-en="Use Maximax digital tools for guided assistance, forms, translation and intelligent support." data-es="Use las herramientas digitales de Maximax para asistencia guiada, formularios, traducción y soporte inteligente." data-ht="Sèvi ak zouti dijital Maximax pou asistans gide, fòm, tradiksyon ak sipò entèlijan.">Use Maximax digital tools for guided assistance, forms, translation and intelligent support.</p>
 <div class="ai-actions">
-<a class="btn btn-primary" href="#ai">OPEN AI CENTER</a>
+<a class="btn btn-primary" data-dmp-link href="https://bss1815pro-maxdmp.com/ai-center?project=maximax&amp;lang=en" target="_blank" rel="noopener noreferrer">OPEN AI CENTER</a>
 <a class="btn" href="./pages/form-helper.html">FORM HELPER</a>
 <a class="btn" href="./pages/try-ai.html">TRY AI</a>
 <a class="btn" href="./pages/credit-repair.html">AI CREDIT EDUCATION</a>
 </div>
-<div style="margin-top:22px;background:#000;border:2px solid #ff7900;border-radius:18px;padding:18px">
-<div id="maximaxAiChat" style="min-height:220px;max-height:420px;overflow-y:auto;color:#ffad4d;line-height:1.7;white-space:pre-wrap;text-align:left">Bonjou! Mwen se AI MAXIMAX MULTI SERVICES. Poze kesyon ou sou kredi, imigrasyon, taks, notè oswa nenpòt sèvis Maximax.</div>
-<div style="display:flex;gap:10px;margin-top:14px">
-<input id="maximaxAiInput" maxlength="8000" placeholder="Poze kesyon ou la..." style="flex:1;min-width:0;padding:14px;border-radius:12px;border:1px solid #ff7900;background:#000;color:#ffad4d;font-size:16px">
-<button id="maximaxAiSend" type="button" style="padding:13px 20px;border:2px solid #ff7900;border-radius:999px;background:linear-gradient(135deg,#ff7900,#ffad4d);color:#000;font-weight:1000;cursor:pointer">VOYE ▶</button>
-</div>
+<div data-dmp-panel style="width:100%;min-width:0;grid-column:1/-1;margin:18px auto;max-width:780px;text-align:center;box-sizing:border-box">
+<a data-dmp-link href="https://bss1815pro-maxdmp.com/ai-center?project=maximax&amp;lang=en" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#130900;color:#ffac57;border:1px solid #ff7900;border-radius:10px;padding:12px;font:bold 16px Arial;text-decoration:none">AI CENTER • PROF AVATAR ↗</a>
+<iframe title="BSS1815 AI — maximax" loading="lazy" referrerpolicy="no-referrer" src="https://bss1815pro-maxdmp.com/ai-center?project=maximax&amp;lang=en&amp;embed=1" style="display:block;width:100%;height:530px;max-width:100%;margin:12px auto 0;border:1px solid #ff7900;border-radius:15px;box-sizing:border-box;background:#000"></iframe>
 </div>
 </div>
 <div class="ai-symbol">🤖</div>
@@ -189,31 +186,19 @@ window.addEventListener("resize",function(){if(window.innerWidth>850&&mainNav&&m
 })();
 </script>
 <script>
-(function(){
-"use strict";
-var chat=document.getElementById("maximaxAiChat");
-var input=document.getElementById("maximaxAiInput");
-var send=document.getElementById("maximaxAiSend");
-if(!chat||!input||!send)return;
-var busy=false;
-function ask(){
-  var text=input.value.trim();
-  if(!text||busy)return;
-  busy=true;send.disabled=true;input.value="";
-  chat.textContent+="\n\nOU: "+text+"\n\nAI AP TRETE KESYON AN...";
-  chat.scrollTop=chat.scrollHeight;
-  fetch("/.netlify/functions/central-ai",{
-    method:"POST",
-    headers:{"Content-Type":"application/json"},
-    body:JSON.stringify({message:text,project:"maximax",language:document.documentElement.lang||"ht"})
-  })
-  .then(function(r){return r.json().then(function(data){if(!r.ok||!data.success)throw new Error(data.error||("HTTP "+r.status));return data;});})
-  .then(function(data){chat.textContent=chat.textContent.replace("AI AP TRETE KESYON AN...",data.answer);})
-  .catch(function(e){chat.textContent=chat.textContent.replace("AI AP TRETE KESYON AN...","KONEKSYON AI ECHWE — "+e.message);})
-  .finally(function(){busy=false;send.disabled=false;chat.scrollTop=chat.scrollHeight;});
-}
-send.addEventListener("click",ask);
-input.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();ask();}});
+(()=>{
+ const frame=document.querySelector('[data-dmp-panel] iframe');
+ const links=document.querySelectorAll('a[data-dmp-link]');
+ function syncLanguage(){
+   const lang=document.documentElement.lang.split('-')[0].toLowerCase();
+   if(!['en','ht','fr'].includes(lang))return;
+   for(const el of [...links,frame]){
+     const key=el===frame?'src':'href', url=new URL(el[key]);
+     if(url.searchParams.get('lang')!==lang){url.searchParams.set('lang',lang);el[key]=url.href;}
+   }
+ }
+ syncLanguage();
+ new MutationObserver(syncLanguage).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
 </script>
 </body>
